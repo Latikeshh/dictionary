@@ -1,140 +1,141 @@
 {
   "name": "Laki Keyboard Dictionary Repository",
-  "version": 1.0,
+  "version": 1.1,
+  "frequency_source": "HermitDave OpenSubtitles & Google Trillion Word Corpus",
   "total_english_words": 383455,
   "total_hinglish_words": 736,
   "english": {
     "core": "en/core_top10k.json",
     "letters": {
-      "a": {
-        "file": "en/a.json",
-        "count": 26389,
-        "md5": "4aa09f94644de4fc01a3679d857903e5"
-      },
-      "b": {
-        "file": "en/b.json",
-        "count": 19330,
-        "md5": "d10c8c42bf7b485059ce94689303f2b4"
-      },
-      "c": {
-        "file": "en/c.json",
-        "count": 33164,
-        "md5": "8bbe47bd0b8281a151d5c43505835bc9"
-      },
-      "d": {
-        "file": "en/d.json",
-        "count": 19486,
-        "md5": "bb556a0639c3a808b0f8805ebdd38aad"
-      },
-      "e": {
-        "file": "en/e.json",
-        "count": 14584,
-        "md5": "274bb3991ea65c81f2a22f6ed515b0dc"
-      },
-      "f": {
-        "file": "en/f.json",
-        "count": 12568,
-        "md5": "7218faae31465d909a4517cea9e18f5b"
-      },
-      "g": {
-        "file": "en/g.json",
-        "count": 11560,
-        "md5": "098849b3391b6874e92e373740665d1c"
-      },
-      "h": {
-        "file": "en/h.json",
-        "count": 14398,
-        "md5": "3d5a6212db8f9e59d782bb5760eaaf70"
-      },
-      "i": {
-        "file": "en/i.json",
-        "count": 13474,
-        "md5": "f0a5997e8437d9014f72551dbb1b5df0"
-      },
-      "y": {
-        "file": "en/y.json",
-        "count": 1256,
-        "md5": "5cb88f354f22e393148738df361e2828"
-      },
-      "j": {
-        "file": "en/j.json",
-        "count": 3245,
-        "md5": "789aa055234bec9d4706fb35f040f97c"
-      },
-      "k": {
-        "file": "en/k.json",
-        "count": 4782,
-        "md5": "6b491a98cc0eef30d27c23885a5aed4e"
-      },
-      "l": {
-        "file": "en/l.json",
-        "count": 10540,
-        "md5": "844653880b26172de097261dbc868556"
-      },
-      "m": {
-        "file": "en/m.json",
-        "count": 20888,
-        "md5": "1e6480b294eed8b0e3e18065f911ae4f"
+      "q": {
+        "file": "en/q.json",
+        "count": 1904,
+        "md5": "276bafbc275093ace9f0a9208c41e19d"
       },
       "n": {
         "file": "en/n.json",
         "count": 13755,
-        "md5": "04b10a854c6cd5d5b9b64f796c2d42d7"
-      },
-      "o": {
-        "file": "en/o.json",
-        "count": 12893,
-        "md5": "4569fd43fd0ea16ed3927d069cc783c4"
-      },
-      "p": {
-        "file": "en/p.json",
-        "count": 35478,
-        "md5": "6594cbd6091af03dd60e191255a904a7"
-      },
-      "q": {
-        "file": "en/q.json",
-        "count": 1904,
-        "md5": "7ca9c12225b7e5cd3e1afe718e72cf7f"
-      },
-      "r": {
-        "file": "en/r.json",
-        "count": 17210,
-        "md5": "ed05dd9f5753d466a6bf7fe8e76c508b"
+        "md5": "b9e622a039e755b870a453f6541f71ab"
       },
       "s": {
         "file": "en/s.json",
         "count": 39678,
-        "md5": "fc071396a22a2fff553544e7cb850e27"
+        "md5": "c05667c03483ebc529f9a23a3b69a932"
       },
-      "t": {
-        "file": "en/t.json",
-        "count": 19328,
-        "md5": "71e544d58056caabe7d60292c55a33bf"
+      "o": {
+        "file": "en/o.json",
+        "count": 12893,
+        "md5": "a9f9878c26414bf5c42ad958dfafb0a8"
       },
       "u": {
         "file": "en/u.json",
         "count": 22921,
-        "md5": "fe662ed426873f987f9e0fab17861980"
+        "md5": "e9a3d607d1e7e5f2c174f7335c5a07c0"
       },
-      "v": {
-        "file": "en/v.json",
-        "count": 5534,
-        "md5": "f974f2b1d264664e276776f7af1a438b"
-      },
-      "w": {
-        "file": "en/w.json",
-        "count": 6906,
-        "md5": "273055eba3e574d17d493755af2931b9"
+      "f": {
+        "file": "en/f.json",
+        "count": 12568,
+        "md5": "b42d6ae3ac48d041d208089466fa0abe"
       },
       "x": {
         "file": "en/x.json",
         "count": 661,
-        "md5": "ddede81738a69a906207c147e3a4b7d5"
+        "md5": "37ad2ab3313758c68a3515558fb47c0c"
+      },
+      "c": {
+        "file": "en/c.json",
+        "count": 33164,
+        "md5": "08bf87713f08329fe56e3859166c170a"
+      },
+      "i": {
+        "file": "en/i.json",
+        "count": 13474,
+        "md5": "b17c62c6afc011d451cd18e841d550be"
+      },
+      "r": {
+        "file": "en/r.json",
+        "count": 17210,
+        "md5": "e3564b0bd6284f922fd89beada20d12b"
+      },
+      "p": {
+        "file": "en/p.json",
+        "count": 35478,
+        "md5": "9285489e5a71f17fb89ebc6db0a5ad58"
+      },
+      "e": {
+        "file": "en/e.json",
+        "count": 14584,
+        "md5": "d85648e79c56c25a04093a2710865df6"
+      },
+      "a": {
+        "file": "en/a.json",
+        "count": 26389,
+        "md5": "2a0f3d34343a390492f703c7507b2b62"
+      },
+      "b": {
+        "file": "en/b.json",
+        "count": 19330,
+        "md5": "39df0a5e855edd884dc8f8d078cc64ca"
+      },
+      "h": {
+        "file": "en/h.json",
+        "count": 14398,
+        "md5": "a0d5cda7244a5e8dce045d6d852947fc"
+      },
+      "t": {
+        "file": "en/t.json",
+        "count": 19328,
+        "md5": "e3cf55bdc1ca71297a3bf06f9aee272d"
+      },
+      "d": {
+        "file": "en/d.json",
+        "count": 19486,
+        "md5": "5079a514ae6e021e432eb9f538fe1d73"
+      },
+      "j": {
+        "file": "en/j.json",
+        "count": 3245,
+        "md5": "381209997f2014dfdbb43a0f8fd58a5e"
+      },
+      "l": {
+        "file": "en/l.json",
+        "count": 10540,
+        "md5": "cc3b34990fa5a85107ab3bb2631ad8e7"
+      },
+      "m": {
+        "file": "en/m.json",
+        "count": 20888,
+        "md5": "c0e677cc4ddb82ac05f87d617974dbf7"
+      },
+      "k": {
+        "file": "en/k.json",
+        "count": 4782,
+        "md5": "6bbc1def3883eca64b02d8a791590a9c"
+      },
+      "w": {
+        "file": "en/w.json",
+        "count": 6906,
+        "md5": "b93348406c0722058b4ef57902e9a999"
+      },
+      "g": {
+        "file": "en/g.json",
+        "count": 11560,
+        "md5": "257c8e48c287c42f1f82af1238a0d425"
+      },
+      "v": {
+        "file": "en/v.json",
+        "count": 5534,
+        "md5": "fc57263e9818155a73be98466d594248"
       },
       "z": {
         "file": "en/z.json",
         "count": 1523,
-        "md5": "f0c26a5db43f0526f88c69bd81358dc4"
+        "md5": "3c75e745ee6e83115233cfabdd6a43fb"
+      },
+      "y": {
+        "file": "en/y.json",
+        "count": 1256,
+        "md5": "d58ca4e6fa531777c94b53ea299e6258"
       }
     }
   },
@@ -144,127 +145,127 @@
       "a": {
         "file": "hinglish/a.json",
         "count": 85,
-        "md5": "0bb05d9571a56037f50cd5a2cfedb01e"
+        "md5": "8b15c34f75b2effb2164fd937b50005d"
       },
       "b": {
         "file": "hinglish/b.json",
         "count": 77,
-        "md5": "d8178969bce3f4fbbc8a5008a52a1d23"
+        "md5": "764f2e4d3f2a1a96384f91d756f1b58a"
       },
       "c": {
         "file": "hinglish/c.json",
         "count": 87,
-        "md5": "ecf5d9695e7bb9d84394af88a1bf7983"
+        "md5": "2f477f45b37f2198c9e950de29f5fb8b"
       },
       "t": {
         "file": "hinglish/t.json",
         "count": 17,
-        "md5": "a42bb6899cd78bb86dd73ae2c3738fbf"
+        "md5": "d7a6a0426cc6ec704ca5c2721163a9e3"
       },
       "d": {
         "file": "hinglish/d.json",
         "count": 80,
-        "md5": "8c45e6068560f14fe48fe619d62e1cf0"
+        "md5": "c2f84f3ba4ebd601c0f64ce9de617125"
       },
       "e": {
         "file": "hinglish/e.json",
         "count": 68,
-        "md5": "7bd7aa743f345d551ad3327f6beedab3"
+        "md5": "d306e084223fa9eb38eee5c99fb7c819"
       },
       "f": {
         "file": "hinglish/f.json",
         "count": 56,
-        "md5": "d978bbb0527894f0075629da243a0a0d"
+        "md5": "3ba71acd9dd9019cf56e1ba0f94c27c7"
       },
       "g": {
         "file": "hinglish/g.json",
         "count": 17,
-        "md5": "985948a805707fdfb5b611e0d7c3db6c"
+        "md5": "be90277388cade414a08850dd9cd8834"
       },
       "h": {
         "file": "hinglish/h.json",
         "count": 15,
-        "md5": "b57c933f7ec50db725d14576c41801ea"
+        "md5": "528ecbb99b7b209430cd0941ce77c85c"
       },
       "i": {
         "file": "hinglish/i.json",
         "count": 11,
-        "md5": "b934cad1e7a634499840378988f5d508"
+        "md5": "68ea7f7a64814fb4713096a661adc48b"
       },
       "j": {
         "file": "hinglish/j.json",
         "count": 14,
-        "md5": "85098f25cd53a7517f28d94d1f6ed247"
+        "md5": "e05b1748d2b2126886747de763cf6b00"
       },
       "k": {
         "file": "hinglish/k.json",
         "count": 17,
-        "md5": "308771620ffee1cc906f30ed6aa2662d"
+        "md5": "06ed129c507797c9a6e4185974fe8b3d"
       },
       "l": {
         "file": "hinglish/l.json",
         "count": 19,
-        "md5": "6ef418bc87a797c8e3a33bf38cee6b7f"
+        "md5": "f72b40c51a5bb8b2abd43c3cb17c8e8d"
       },
       "m": {
         "file": "hinglish/m.json",
         "count": 16,
-        "md5": "62d28e3441203cd6c3d244d33a01bc2e"
+        "md5": "21580209f8c3a01f73b3784b71717326"
       },
       "n": {
         "file": "hinglish/n.json",
         "count": 16,
-        "md5": "b764b6d542b8b2f621be675ba29a2d67"
+        "md5": "079d77fcda0fd912d82ea15b138c4599"
       },
       "o": {
         "file": "hinglish/o.json",
         "count": 15,
-        "md5": "8f26a5156de370f03d08a9988e166316"
+        "md5": "544e8aa7deda661da8361ad831b8eff2"
       },
       "p": {
         "file": "hinglish/p.json",
         "count": 23,
-        "md5": "96d8933652900ec420ba365149eaedd3"
+        "md5": "c18a1687b302d3c7355cb9e36a7d1d90"
       },
       "q": {
         "file": "hinglish/q.json",
         "count": 3,
-        "md5": "ac3bd687bed66af45d382405d3cd5193"
+        "md5": "d7c31c3e717ccfb07ae9033bfacbb71c"
       },
       "r": {
         "file": "hinglish/r.json",
         "count": 16,
-        "md5": "09f012ee3592a9df6fc772ac6af617b0"
+        "md5": "8ca691efc315b545c5158fbb65c374de"
       },
       "s": {
         "file": "hinglish/s.json",
         "count": 16,
-        "md5": "87f251a87452b9937828b9ee19c3998f"
+        "md5": "649f16f591e8ac17ab9cb03be6ab0d13"
       },
       "u": {
         "file": "hinglish/u.json",
         "count": 14,
-        "md5": "24f1527d3335c856c73e868078ef0719"
+        "md5": "ec1322fcb4b77e72e17c88d5f12da42a"
       },
       "v": {
         "file": "hinglish/v.json",
         "count": 17,
-        "md5": "815c9723a0f4afb6ccd38d9fb5291895"
+        "md5": "6bb323827f780b2b7767b10192bc5a04"
       },
       "w": {
         "file": "hinglish/w.json",
         "count": 11,
-        "md5": "898acb1b433640d4eb17fe8dfe2c2187"
+        "md5": "01c11bad8754f65dad7b9834cba64b03"
       },
       "y": {
         "file": "hinglish/y.json",
         "count": 16,
-        "md5": "0e755783aaf6fe3261d9678254a92ff7"
+        "md5": "9a9214014e00ee2642a2c87b8bc374e9"
       },
       "z": {
         "file": "hinglish/z.json",
         "count": 10,
-        "md5": "26363ad7280f0bb5d26d27d24e14386e"
+        "md5": "a049e95482a3efa6dd8d851101b30897"
       }
     }
   }
