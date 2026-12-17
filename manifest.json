@@ -1,5 +1,5 @@
 {
-  "name": "Laki Keyboard Dictionary Repository",
+  "name": "Open Dictionary Repository",
   "version": 1.1,
   "frequency_source": "HermitDave OpenSubtitles & Google Trillion Word Corpus",
   "total_english_words": 383455,

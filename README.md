@@ -1,8 +1,8 @@
-# Laki Keyboard Dictionary Repository
+# Open Dictionary Repository
 
-Official dictionary repository for Laki Keyboard.
+Standalone, high-performance open dictionary dataset product.
 
-- **Total English Words**: 383455
+- **Total English Words**: 383,455
 - **Total Hinglish Words**: 736
 - **Frequency Data Source**: HermitDave OpenSubtitles Corpus + Google Web Trillion Word Corpus (Normalized 1..10000 range)
 - **Architecture**: Multi-file letter-partitioned JSON dictionary assets.
