@@ -268,5 +268,12 @@
         "md5": "a049e95482a3efa6dd8d851101b30897"
       }
     }
+  },
+  "database": {
+    "file": "dictionary.db",
+    "size_bytes": 22237184,
+    "size_mb": 21.21,
+    "md5": "fccf0cd940faabe5069935b85e8c32d1",
+    "total_words": 394927
   }
 }
