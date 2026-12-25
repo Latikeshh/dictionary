@@ -1,24 +1,32 @@
-# 📚 Open Dictionary & Word Frequency Dataset
+# 📚 Open Dictionary, Names & Chat Shortcuts Dataset
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Dataset Version](https://img.shields.io/badge/version-1.1-brightgreen.svg)](manifest.json)
-[![Words Count](https://img.shields.io/badge/English--Words-383%2C455-orange.svg)](en/core_top10k.json)
-[![Hinglish Count](https://img.shields.io/badge/Hinglish--Words-736-purple.svg)](hinglish/core_hinglish.json)
+[![English Words](https://img.shields.io/badge/English--Words-393%2C455-orange.svg)](en/core_top10k.json)
+[![Roman Hindi Words](https://img.shields.io/badge/Roman--Hindi-56%2C329-purple.svg)](hinglish/core_hinglish.json)
+[![Indian Names](https://img.shields.io/badge/Indian--Names-22%2C969-blue.svg)](names/core_names.json)
+[![Chat Shortcuts](https://img.shields.io/badge/Chat--Shortcuts-2%2C826-green.svg)](shortcuts/core_shortcuts.json)
+[![SQLite DB](https://img.shields.io/badge/SQLite--DB-557%2C703--words-blueviolet.svg)](dictionary.db)
 
-A lightweight, high-performance, letter-partitioned **Open Dictionary & Word Frequency Dataset** engineered for keyboards, NLP applications, search auto-complete engines, spellcheckers, and linguistic research.
+A lightweight, high-performance, letter-partitioned **Open Dictionary, Indian Person Names, and Chat Shortcuts Dataset** engineered for Android/iOS keyboards, NLP applications, search auto-complete engines, spellcheckers, and linguistic research.
 
 ---
 
 ## 💡 Overview
 
-This repository provides an ultra-fast, structured collection of over **383,000+ English words** and **Hinglish (Romanized Hindi) words**, paired with real-world occurrence frequencies derived from the **HermitDave OpenSubtitles Corpus (1.65M words)** and the **Google Web Trillion Word Corpus**.
+This repository provides a modular, letter-partitioned collection of over **557,000+ total entries** across four dedicated partitions:
+1. **English Vocabulary (393,455 words)**: Derived from the **HermitDave OpenSubtitles Corpus** and the **Google Web Trillion Word Corpus**.
+2. **Pure Roman Hindi Vocabulary (56,329 unique words)**: Verified single Roman Hindi words across Tatsama, Tadbhava, Deshaj, colloquial terms, and cultural vocabulary.
+3. **Indian Person Names (22,969 unique names)**: Comprehensive collection of Indian male names, female names, regional given names, and surnames.
+4. **English Chat Shortcuts & Acronyms (2,826 items)**: High-frequency chat shortcuts (`idk`, `idc`, `tbh`, `brb`, `btw`, `omg`, `smh`), tech acronyms (`api`, `ui`, `ux`, `pdf`), and digital India shortcuts (`upi`, `cvv`, `otp`) with full phrase description expansions in `"d"`.
 
 ### Key Highlights
-- 🚀 **Zero-Loss Vocabulary**: 383,455+ English words merged and deduplicated with 0% word loss.
-- ⚡ **Letter-Partitioned JSON Architecture**: Download only the letters or sub-dictionaries you need (`en/a.json` .. `en/z.json`) to minimize bandwidth and memory overhead.
-- 📊 **Real-World Frequency Scoring**: Every word includes a normalized frequency weight (`10` .. `10,000`) for SymSpell and edit-distance auto-correct algorithms.
-- 🌐 **Hinglish & Transliteration Metadata**: Hinglish entries include Devanagari transliteration pairs and associated emoji mappings.
-- 📱 **Client-Friendly**: Zero API keys or databases required — fetch directly via GitHub Raw URLs CDN.
+- 🚀 **Zero-Loss Vocabulary**: 557,703 total words cleanly partitioned and deduplicated.
+- ⚡ **Letter-Partitioned JSON Architecture**: Download only the specific letter files you need (`en/a.json`, `hinglish/b.json`, `names/s.json`, `shortcuts/i.json`) to minimize bandwidth and memory overhead.
+- 🗄️ **Pre-Built SQLite Database**: Download [dictionary.db](dictionary.db) (25.90 MB) for instant SQL queries in mobile apps and backend services.
+- 📊 **Normalized Frequency Scoring**: Entries include normalized frequency weights (`10` .. `10,000`) for SymSpell and edit-distance auto-correct algorithms.
+- 💬 **Smart Phrase Expansion**: Chat shortcuts carry full phrase descriptions in `"d"` (e.g. `"idk"` ➔ `"d": "I don't know"`) enabling keyboards to render phrase suggestions above the key bar.
+- 📱 **Client-Friendly**: Zero API keys required — fetch directly via GitHub Raw URLs CDN.
 
 ---
 
@@ -27,191 +35,129 @@ This repository provides an ultra-fast, structured collection of over **383,000+
 ```
 dictionary/
 ├── README.md                      # Documentation & Integration Guide
-├── manifest.json                  # Index manifest with counts, checksums & file paths
-├── en/                            # English Dictionary Partition
-│   ├── core_top10k.json           # Top 10,000 most common English words (~200KB)
+├── manifest.json                  # Master Index manifest with counts, checksums & file paths
+├── dictionary.db                  # Pre-compiled high-performance SQLite database (557,703 entries)
+├── build_sqlite.py                # Database compiler & manifest sync script
+├── check_uniqueness.py            # Dataset integrity & uniqueness validator tool
+├── en/                            # English Dictionary Partition (393,455 words)
+│   ├── core_top10k.json           # Top 10,000 most common English words
 │   ├── a.json                     # Words starting with 'A'
-│   ├── b.json                     # Words starting with 'B'
 │   └── ... z.json                 # Words starting with 'Z'
-└── hinglish/                      # Hinglish (Romanized Hindi) Partition
-    ├── core_hinglish.json         # Complete Hinglish dictionary dataset
-    ├── a.json                     # Hinglish words starting with 'A'
-    └── ... z.json                 # Hinglish words starting with 'Z'
+├── hinglish/                      # Pure Roman Hindi Partition (56,329 words)
+│   ├── core_hinglish.json         # Complete Roman Hindi dictionary
+│   ├── a.json                     # Words starting with 'A'
+│   └── ... z.json                 # Words starting with 'Z'
+├── names/                         # Indian Person Names Partition (22,969 names)
+│   ├── core_names.json            # Master Indian names index (given names & surnames)
+│   ├── a.json                     # Names starting with 'A'
+│   └── ... z.json                 # Names starting with 'Z'
+└── shortcuts/                     # English Chat Shortcuts & Acronyms (2,826 items)
+    ├── core_shortcuts.json        # Master shortcuts index with phrase descriptions
+    ├── a.json                     # Shortcuts starting with 'A'
+    └── ... z.json                 # Shortcuts starting with 'Z'
 ```
 
 ---
 
 ## 📄 JSON Data Schemas
 
-### 1. Index Manifest (`manifest.json`)
+### 1. Master Manifest (`manifest.json`)
 ```json
 {
   "name": "Open Dictionary Repository",
   "version": 1.1,
   "frequency_source": "HermitDave OpenSubtitles & Google Trillion Word Corpus",
-  "total_english_words": 383455,
-  "total_hinglish_words": 736,
-  "english": {
-    "core": "en/core_top10k.json",
-    "letters": {
-      "a": { "file": "en/a.json", "count": 25412, "md5": "..." }
-    }
+  "total_english_words": 393455,
+  "total_hinglish_words": 112658,
+  "total_names_words": 45938,
+  "total_shortcuts_words": 5652,
+  "english": { "core": "en/core_top10k.json", "letters": { ... } },
+  "hinglish": { "core": "hinglish/core_hinglish.json", "letters": { ... } },
+  "names": { "core": "names/core_names.json", "letters": { ... } },
+  "shortcuts": { "core": "shortcuts/core_shortcuts.json", "letters": { ... } },
+  "database": {
+    "file": "dictionary.db",
+    "size_bytes": 27156480,
+    "size_mb": 25.9,
+    "md5": "2ca538645c43d98213fc55bf60086a21",
+    "total_words": 557703
   }
 }
 ```
 
-### 2. English Dictionary File (`en/a.json`)
+### 2. Standard Letter JSON Schema (`shortcuts/i.json`)
 ```json
 {
   "version": 1.1,
-  "letter": "a",
-  "count": 25412,
+  "letter": "i",
+  "count": 113,
   "words": {
-    "a": 9600,
-    "about": 8595,
-    "after": 7741,
-    "again": 7758,
-    "apple": 6520
-  }
-}
-```
-
-### 3. Hinglish Dictionary File (`hinglish/b.json`)
-```json
-{
-  "version": 1.1,
-  "letter": "b",
-  "count": 94,
-  "words": {
-    "bhai": {
-      "f": 9500,
-      "d": "भाई",
-      "e": ["🤝", "❤️"],
-      "t": ["greeting", "slang"]
+    "idk": {
+      "f": 4500,
+      "d": "I don't know",
+      "e": []
     },
-    "badiya": {
-      "f": 8200,
-      "d": "बढ़िया",
-      "e": ["👍", "😄", "👌"],
-      "t": ["praise"]
+    "idc": {
+      "f": 4500,
+      "d": "I don't care",
+      "e": []
     }
   }
 }
 ```
 
-#### Field Glossary:
-- `f` (*Integer*): Frequency score (Range: `10` to `10000`). Higher means more common.
-- `d` (*String*): Devanagari transliteration script pair.
-- `e` (*Array of Strings*): Relevant emoji suggestions.
-- `t` (*Array of Strings*): Linguistic tags (`slang`, `greeting`, `praise`, etc.).
-
 ---
 
-## 🚀 How to Use / Integration Guide
+## 🗄️ SQLite Database Usage (`dictionary.db`)
 
-### 1. HTTP cURL / Direct Download (GitHub CDN Raw URL)
-Base URL: `https://raw.githubusercontent.com/Latikeshh/dictionary/main/`
+The pre-compiled SQLite database `dictionary.db` contains a single optimized `dictionary` table:
 
-```bash
-# Fetch Manifest
-curl -s https://raw.githubusercontent.com/Latikeshh/dictionary/main/manifest.json
+```sql
+CREATE TABLE dictionary (
+    word TEXT NOT NULL PRIMARY KEY,
+    frequency INTEGER NOT NULL,
+    lang TEXT NOT NULL,         -- 'en', 'hinglish', 'names', 'shortcuts'
+    first_char TEXT NOT NULL
+) WITHOUT ROWID;
 
-# Fetch Top 10,000 English Words
-curl -s https://raw.githubusercontent.com/Latikeshh/dictionary/main/en/core_top10k.json
-
-# Fetch English 'A' Words
-curl -s https://raw.githubusercontent.com/Latikeshh/dictionary/main/en/a.json
+CREATE INDEX idx_first_char ON dictionary(first_char);
+CREATE INDEX idx_first_char_lang ON dictionary(first_char, lang);
 ```
 
----
-
-### 2. Python Integration Example
-```python
-import urllib.request
-import json
-
-BASE_URL = "https://raw.githubusercontent.com/Latikeshh/dictionary/main/"
-
-def load_letter_dictionary(lang="en", letter="a"):
-    url = f"{BASE_URL}{lang}/{letter}.json"
-    req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
-    with urllib.request.urlopen(req) as response:
-        data = json.loads(response.read().decode('utf-8'))
-        return data["words"]
-
-# Fetch words starting with 'k'
-words_k = load_letter_dictionary("en", "k")
-print(f"Loaded {len(words_k)} words starting with 'k'")
-print("Frequency of 'keyboard':", words_k.get("keyboard"))
-```
-
----
-
-### 3. JavaScript / Node.js / Browser Example
-```javascript
-const BASE_URL = "https://raw.githubusercontent.com/Latikeshh/dictionary/main/";
-
-async function fetchTopWords() {
-  const response = await fetch(`${BASE_URL}en/core_top10k.json`);
-  const data = await response.json();
-  console.log("Top 10,000 words loaded:", Object.keys(data.words).slice(0, 10));
-}
-
-fetchTopWords();
-```
-
----
-
-### 4. Kotlin / Android Example
+### Android Kotlin Query Example:
 ```kotlin
-import java.net.URL
-import org.json.JSONObject
-
-fun fetchLetterDictionary(letter: Char): Map<String, Int> {
-    val url = "https://raw.githubusercontent.com/Latikeshh/dictionary/main/en/${letter.lowercaseChar()}.json"
-    val jsonString = URL(url).readText()
-    val jsonObject = JSONObject(jsonString).getJSONObject("words")
+fun getAutoSuggestions(prefix: String): List<String> {
+    val firstChar = prefix.lowercase().take(1)
+    val query = "SELECT word FROM dictionary WHERE first_char = ? AND word LIKE ? ORDER BY frequency DESC LIMIT 10"
     
-    val wordMap = mutableMapOf<String, Int>()
-    jsonObject.keys().forEach { key ->
-        wordMap[key] = jsonObject.getInt(key)
+    val cursor = db.rawQuery(query, arrayOf(firstChar, "$prefix%"))
+    val results = mutableListOf<String>()
+    while (cursor.moveToNext()) {
+        results.add(cursor.getString(0))
     }
-    return wordMap
+    cursor.close()
+    return results
 }
 ```
 
 ---
 
-## 🤝 How to Contribute
+## 🛠️ Maintenance & Builder Scripts
 
-We welcome contributions from developers, linguists, and researchers worldwide!
+- **Rebuild SQLite DB & Sync Manifest**:
+  ```bash
+  python build_sqlite.py
+  ```
 
-### Ways to Contribute:
-1. **Add New Words**: Submit missing English words, Hinglish terms, or regional slang.
-2. **Fix Word Frequencies**: Help fine-tune frequency scores for under-represented words.
-3. **Add Transliteration Pairs**: Expand Devanagari transliteration pairs and emoji associations for Hinglish terms.
-4. **Submit New Languages**: Propose new language datasets (e.g., `marathi/`, `spanish/`).
-
-### Pull Request Workflow:
-1. Fork this repository.
-2. Make your edits inside `en/*.json` or `hinglish/*.json`.
-3. Submit a Pull Request describing your additions.
-4. All submissions are validated for JSON syntax and clean formatting before merging.
+- **Verify Dataset Integrity & Uniqueness**:
+  ```bash
+  python check_uniqueness.py hinglish/
+  python check_uniqueness.py names/
+  python check_uniqueness.py shortcuts/
+  ```
 
 ---
 
-## 📜 License & Citation
+## 📜 License
 
-Distributed under the **MIT License**. See `LICENSE` for details.
-
-If you use this dataset in your research, app, keyboard, or NLP project, feel free to cite or link back to this repository:
-```bibtex
-@misc{opendictionary2025,
-  author = {Latikesh},
-  title = {Open Dictionary & Word Frequency Dataset},
-  year = {2025},
-  publisher = {GitHub},
-  journal = {GitHub repository},
-  howpublished = {\url{https://github.com/Latikeshh/dictionary}}
-}
-```
+This project is licensed under the **MIT License**. Free for commercial and non-commercial open-source applications.
