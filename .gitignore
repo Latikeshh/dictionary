@@ -1,0 +1,17 @@
+# SQLite compiled database binary (hosted on GitHub Releases)
+dictionary.db
+dictionary.db-journal
+dictionary.db-wal
+dictionary.db-shm
+
+# IDE & PyCache files
+.idea/
+.vscode/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# OS generated files
+.DS_Store
+Thumbs.db

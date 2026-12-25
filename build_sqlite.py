@@ -5,6 +5,8 @@ import hashlib
 import time
 from collections import OrderedDict
 
+RELEASE_DOWNLOAD_URL = "https://github.com/Latikeshh/dictionary/releases/download/v1.1/dictionary.db"
+
 def build_database():
     start_time = time.time()
     repo_dir = os.path.dirname(os.path.abspath(__file__))
@@ -237,6 +239,7 @@ def build_database():
         new_manifest["shortcuts"] = build_partition_metadata("shortcuts")
 
         new_manifest["database"] = {
+            "download_url": RELEASE_DOWNLOAD_URL,
             "file": "dictionary.db",
             "size_bytes": db_size_bytes,
             "size_mb": round(db_size_mb, 2),
@@ -246,7 +249,7 @@ def build_database():
 
         with open(manifest_path, "w", encoding="utf-8") as f:
             json.dump(new_manifest, f, indent=2, ensure_ascii=False)
-        print("Updated manifest.json cleanly with database section at the end.")
+        print("Updated manifest.json cleanly with database release URL.")
 
     elapsed = time.time() - start_time
     print(f"Build completed in {elapsed:.2f} seconds.")

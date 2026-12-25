@@ -547,10 +547,11 @@
     }
   },
   "database": {
+    "download_url": "https://github.com/Latikeshh/dictionary/releases/download/v1.1/dictionary.db",
     "file": "dictionary.db",
     "size_bytes": 27156480,
     "size_mb": 25.9,
-    "md5": "d8a5ff4ee5bac48e4bca2fdab0c4bc43",
+    "md5": "2ca538645c43d98213fc55bf60086a21",
     "total_words": 557703
   }
 }

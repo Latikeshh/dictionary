@@ -6,7 +6,7 @@
 [![Roman Hindi Words](https://img.shields.io/badge/Roman--Hindi-56%2C329-purple.svg)](hinglish/core_hinglish.json)
 [![Indian Names](https://img.shields.io/badge/Indian--Names-22%2C969-blue.svg)](names/core_names.json)
 [![Chat Shortcuts](https://img.shields.io/badge/Chat--Shortcuts-2%2C826-green.svg)](shortcuts/core_shortcuts.json)
-[![SQLite DB](https://img.shields.io/badge/SQLite--DB-557%2C703--words-blueviolet.svg)](dictionary.db)
+[![SQLite DB Release](https://img.shields.io/badge/SQLite--DB--Release-557%2C703--words-blueviolet.svg)](https://github.com/Latikeshh/dictionary/releases/download/v1.1/dictionary.db)
 
 A lightweight, high-performance, letter-partitioned **Open Dictionary, Indian Person Names, and Chat Shortcuts Dataset** engineered for Android/iOS keyboards, NLP applications, search auto-complete engines, spellcheckers, and linguistic research.
 
@@ -23,10 +23,10 @@ This repository provides a modular, letter-partitioned collection of over **557,
 ### Key Highlights
 - 🚀 **Zero-Loss Vocabulary**: 557,703 total words cleanly partitioned and deduplicated.
 - ⚡ **Letter-Partitioned JSON Architecture**: Download only the specific letter files you need (`en/a.json`, `hinglish/b.json`, `names/s.json`, `shortcuts/i.json`) to minimize bandwidth and memory overhead.
-- 🗄️ **Pre-Built SQLite Database**: Download [dictionary.db](dictionary.db) (25.90 MB) for instant SQL queries in mobile apps and backend services.
+- 🗄️ **Hosted SQLite Database**: Download the pre-compiled [dictionary.db](https://github.com/Latikeshh/dictionary/releases/download/v1.1/dictionary.db) asset (25.90 MB) directly from GitHub Releases for instant SQL queries in mobile apps.
 - 📊 **Normalized Frequency Scoring**: Entries include normalized frequency weights (`10` .. `10,000`) for SymSpell and edit-distance auto-correct algorithms.
 - 💬 **Smart Phrase Expansion**: Chat shortcuts carry full phrase descriptions in `"d"` (e.g. `"idk"` ➔ `"d": "I don't know"`) enabling keyboards to render phrase suggestions above the key bar.
-- 📱 **Client-Friendly**: Zero API keys required — fetch directly via GitHub Raw URLs CDN.
+- 📱 **Client-Friendly**: Zero API keys required — fetch directly via GitHub Raw URLs CDN or Release downloads.
 
 ---
 
@@ -36,25 +36,22 @@ This repository provides a modular, letter-partitioned collection of over **557,
 dictionary/
 ├── README.md                      # Documentation & Integration Guide
 ├── manifest.json                  # Master Index manifest with counts, checksums & file paths
-├── dictionary.db                  # Pre-compiled high-performance SQLite database (557,703 entries)
+├── .gitignore                     # Git ignore rules (dictionary.db binary excluded from git)
+├── .github/workflows/release.yml  # Automated GitHub Action to build DB & publish Releases
 ├── build_sqlite.py                # Database compiler & manifest sync script
 ├── check_uniqueness.py            # Dataset integrity & uniqueness validator tool
 ├── en/                            # English Dictionary Partition (393,455 words)
 │   ├── core_top10k.json           # Top 10,000 most common English words
-│   ├── a.json                     # Words starting with 'A'
-│   └── ... z.json                 # Words starting with 'Z'
+│   └── a.json .. z.json           # Letter partitions (A-Z)
 ├── hinglish/                      # Pure Roman Hindi Partition (56,329 words)
 │   ├── core_hinglish.json         # Complete Roman Hindi dictionary
-│   ├── a.json                     # Words starting with 'A'
-│   └── ... z.json                 # Words starting with 'Z'
+│   └── a.json .. z.json           # Letter partitions (A-Z)
 ├── names/                         # Indian Person Names Partition (22,969 names)
 │   ├── core_names.json            # Master Indian names index (given names & surnames)
-│   ├── a.json                     # Names starting with 'A'
-│   └── ... z.json                 # Names starting with 'Z'
+│   └── a.json .. z.json           # Letter partitions (A-Z)
 └── shortcuts/                     # English Chat Shortcuts & Acronyms (2,826 items)
     ├── core_shortcuts.json        # Master shortcuts index with phrase descriptions
-    ├── a.json                     # Shortcuts starting with 'A'
-    └── ... z.json                 # Shortcuts starting with 'Z'
+    └── a.json .. z.json           # Letter partitions (A-Z)
 ```
 
 ---
@@ -76,6 +73,7 @@ dictionary/
   "names": { "core": "names/core_names.json", "letters": { ... } },
   "shortcuts": { "core": "shortcuts/core_shortcuts.json", "letters": { ... } },
   "database": {
+    "download_url": "https://github.com/Latikeshh/dictionary/releases/download/v1.1/dictionary.db",
     "file": "dictionary.db",
     "size_bytes": 27156480,
     "size_mb": 25.9,
@@ -108,9 +106,9 @@ dictionary/
 
 ---
 
-## 🗄️ SQLite Database Usage (`dictionary.db`)
+## 🗄️ SQLite Database Release Asset (`dictionary.db`)
 
-The pre-compiled SQLite database `dictionary.db` contains a single optimized `dictionary` table:
+Download the official release binary from [GitHub Releases Assets](https://github.com/Latikeshh/dictionary/releases/download/v1.1/dictionary.db):
 
 ```sql
 CREATE TABLE dictionary (
