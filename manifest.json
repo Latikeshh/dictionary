@@ -3,7 +3,7 @@
   "version": 1.1,
   "frequency_source": "HermitDave OpenSubtitles & Google Trillion Word Corpus",
   "total_english_words": 383455,
-  "total_hinglish_words": 736,
+  "total_hinglish_words": 56329,
   "english": {
     "core": "en/core_top10k.json",
     "letters": {
@@ -144,136 +144,141 @@
     "letters": {
       "a": {
         "file": "hinglish/a.json",
-        "count": 85,
-        "md5": "8b15c34f75b2effb2164fd937b50005d"
+        "count": 3597,
+        "md5": "af1e2a64823fdc32b1eec4b038e704fd"
       },
       "b": {
         "file": "hinglish/b.json",
-        "count": 77,
-        "md5": "764f2e4d3f2a1a96384f91d756f1b58a"
+        "count": 14933,
+        "md5": "a7481ef5ffb63551382b8e11fb09d776"
       },
       "c": {
         "file": "hinglish/c.json",
-        "count": 87,
-        "md5": "2f477f45b37f2198c9e950de29f5fb8b"
-      },
-      "t": {
-        "file": "hinglish/t.json",
-        "count": 17,
-        "md5": "d7a6a0426cc6ec704ca5c2721163a9e3"
+        "count": 701,
+        "md5": "e9f1cb234e9d22818d9a5c47cba26042"
       },
       "d": {
         "file": "hinglish/d.json",
-        "count": 80,
-        "md5": "c2f84f3ba4ebd601c0f64ce9de617125"
+        "count": 781,
+        "md5": "9c0abd31e9719ead674388924b34d7c6"
       },
       "e": {
         "file": "hinglish/e.json",
-        "count": 68,
-        "md5": "d306e084223fa9eb38eee5c99fb7c819"
+        "count": 63,
+        "md5": "7f9eb2abc4840e5fdbc564688a39013d"
       },
       "f": {
         "file": "hinglish/f.json",
-        "count": 56,
-        "md5": "3ba71acd9dd9019cf56e1ba0f94c27c7"
+        "count": 118,
+        "md5": "6c2277b8aefc84c21bf44986ec053b39"
       },
       "g": {
         "file": "hinglish/g.json",
-        "count": 17,
-        "md5": "be90277388cade414a08850dd9cd8834"
+        "count": 475,
+        "md5": "e5510f9f247ffee3aced9d5701a4819a"
       },
       "h": {
         "file": "hinglish/h.json",
-        "count": 15,
-        "md5": "528ecbb99b7b209430cd0941ce77c85c"
+        "count": 1771,
+        "md5": "7755646ef714979fe9646368efb6190f"
       },
       "i": {
         "file": "hinglish/i.json",
-        "count": 11,
-        "md5": "68ea7f7a64814fb4713096a661adc48b"
+        "count": 740,
+        "md5": "7b3e4cc419e862326cc5a2303b2b7e87"
       },
       "j": {
         "file": "hinglish/j.json",
-        "count": 14,
-        "md5": "e05b1748d2b2126886747de763cf6b00"
+        "count": 1383,
+        "md5": "16720d8d5a249835bf2c658c2a60960f"
       },
       "k": {
         "file": "hinglish/k.json",
-        "count": 17,
-        "md5": "06ed129c507797c9a6e4185974fe8b3d"
+        "count": 5674,
+        "md5": "5667fa469970018e67a09070fb2122e7"
       },
       "l": {
         "file": "hinglish/l.json",
-        "count": 19,
-        "md5": "f72b40c51a5bb8b2abd43c3cb17c8e8d"
+        "count": 4014,
+        "md5": "59efefcc55133f90047e2864aea6bebb"
       },
       "m": {
         "file": "hinglish/m.json",
-        "count": 16,
-        "md5": "21580209f8c3a01f73b3784b71717326"
+        "count": 3362,
+        "md5": "32f38d77a3f72e0ff7a4d591c1fdd47f"
       },
       "n": {
         "file": "hinglish/n.json",
-        "count": 16,
-        "md5": "079d77fcda0fd912d82ea15b138c4599"
+        "count": 2313,
+        "md5": "7a140c990afb877f16af5982bd31a7fa"
       },
       "o": {
         "file": "hinglish/o.json",
-        "count": 15,
-        "md5": "544e8aa7deda661da8361ad831b8eff2"
+        "count": 272,
+        "md5": "42ec569b43c1d755c5f26661d389e6a5"
       },
       "p": {
         "file": "hinglish/p.json",
-        "count": 23,
-        "md5": "c18a1687b302d3c7355cb9e36a7d1d90"
+        "count": 2580,
+        "md5": "d3cccd94fb62d0c5e15197f956528f16"
       },
       "q": {
         "file": "hinglish/q.json",
-        "count": 3,
-        "md5": "d7c31c3e717ccfb07ae9033bfacbb71c"
+        "count": 268,
+        "md5": "874e9a34b3f90e14ccbd68c8c32ba540"
       },
       "r": {
         "file": "hinglish/r.json",
-        "count": 16,
-        "md5": "8ca691efc315b545c5158fbb65c374de"
+        "count": 2205,
+        "md5": "ed544cf0f6cca3132734087df7e8de23"
       },
       "s": {
         "file": "hinglish/s.json",
-        "count": 16,
-        "md5": "649f16f591e8ac17ab9cb03be6ab0d13"
+        "count": 2887,
+        "md5": "21d26a393357b8fb83e3b7be7e33c894"
+      },
+      "t": {
+        "file": "hinglish/t.json",
+        "count": 2587,
+        "md5": "00bec47719fc8ebc1ddc54e54b2aa3a6"
       },
       "u": {
         "file": "hinglish/u.json",
-        "count": 14,
-        "md5": "ec1322fcb4b77e72e17c88d5f12da42a"
+        "count": 1073,
+        "md5": "79fb16d87560704c044bd780bd590691"
       },
       "v": {
         "file": "hinglish/v.json",
-        "count": 17,
-        "md5": "6bb323827f780b2b7767b10192bc5a04"
+        "count": 1903,
+        "md5": "cd4040b3cd1d9c2477f93071e2688ace"
       },
       "w": {
         "file": "hinglish/w.json",
-        "count": 11,
-        "md5": "01c11bad8754f65dad7b9834cba64b03"
+        "count": 352,
+        "md5": "5825a5bb7606b397a93075f479d8176f"
+      },
+      "x": {
+        "file": "hinglish/x.json",
+        "count": 0,
+        "md5": "fb019f64baaf44fa2db3c44d09ef0598"
       },
       "y": {
         "file": "hinglish/y.json",
-        "count": 16,
-        "md5": "9a9214014e00ee2642a2c87b8bc374e9"
+        "count": 1127,
+        "md5": "a3e6ebd5662922b3a07d6b73e81e089a"
       },
       "z": {
         "file": "hinglish/z.json",
-        "count": 10,
-        "md5": "a049e95482a3efa6dd8d851101b30897"
+        "count": 1150,
+        "md5": "625af65f0fb348b87bb6c5d145d49f57"
       }
     }
   },
   "database": {
     "file": "dictionary.db",
-    "size_bytes": 22237184,
-    "size_mb": 21.21,
-    "md5": "fccf0cd940faabe5069935b85e8c32d1",
-    "total_words": 394927
+    "size_bytes": 25853952,
+    "size_mb": 24.66,
+    "md5": "b9339610021de01a59f58daaf82e3a71",
+    "total_words": 506113
   }
 }
