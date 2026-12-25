@@ -2,71 +2,13 @@
   "name": "Open Dictionary Repository",
   "version": 1.1,
   "frequency_source": "HermitDave OpenSubtitles & Google Trillion Word Corpus",
-  "total_english_words": 383455,
-  "total_hinglish_words": 56329,
+  "total_english_words": 393455,
+  "total_hinglish_words": 112658,
+  "total_names_words": 45938,
+  "total_shortcuts_words": 5652,
   "english": {
     "core": "en/core_top10k.json",
     "letters": {
-      "q": {
-        "file": "en/q.json",
-        "count": 1904,
-        "md5": "276bafbc275093ace9f0a9208c41e19d"
-      },
-      "n": {
-        "file": "en/n.json",
-        "count": 13755,
-        "md5": "b9e622a039e755b870a453f6541f71ab"
-      },
-      "s": {
-        "file": "en/s.json",
-        "count": 39678,
-        "md5": "c05667c03483ebc529f9a23a3b69a932"
-      },
-      "o": {
-        "file": "en/o.json",
-        "count": 12893,
-        "md5": "a9f9878c26414bf5c42ad958dfafb0a8"
-      },
-      "u": {
-        "file": "en/u.json",
-        "count": 22921,
-        "md5": "e9a3d607d1e7e5f2c174f7335c5a07c0"
-      },
-      "f": {
-        "file": "en/f.json",
-        "count": 12568,
-        "md5": "b42d6ae3ac48d041d208089466fa0abe"
-      },
-      "x": {
-        "file": "en/x.json",
-        "count": 661,
-        "md5": "37ad2ab3313758c68a3515558fb47c0c"
-      },
-      "c": {
-        "file": "en/c.json",
-        "count": 33164,
-        "md5": "08bf87713f08329fe56e3859166c170a"
-      },
-      "i": {
-        "file": "en/i.json",
-        "count": 13474,
-        "md5": "b17c62c6afc011d451cd18e841d550be"
-      },
-      "r": {
-        "file": "en/r.json",
-        "count": 17210,
-        "md5": "e3564b0bd6284f922fd89beada20d12b"
-      },
-      "p": {
-        "file": "en/p.json",
-        "count": 35478,
-        "md5": "9285489e5a71f17fb89ebc6db0a5ad58"
-      },
-      "e": {
-        "file": "en/e.json",
-        "count": 14584,
-        "md5": "d85648e79c56c25a04093a2710865df6"
-      },
       "a": {
         "file": "en/a.json",
         "count": 26389,
@@ -77,25 +19,50 @@
         "count": 19330,
         "md5": "39df0a5e855edd884dc8f8d078cc64ca"
       },
-      "h": {
-        "file": "en/h.json",
-        "count": 14398,
-        "md5": "a0d5cda7244a5e8dce045d6d852947fc"
-      },
-      "t": {
-        "file": "en/t.json",
-        "count": 19328,
-        "md5": "e3cf55bdc1ca71297a3bf06f9aee272d"
+      "c": {
+        "file": "en/c.json",
+        "count": 33164,
+        "md5": "08bf87713f08329fe56e3859166c170a"
       },
       "d": {
         "file": "en/d.json",
         "count": 19486,
         "md5": "5079a514ae6e021e432eb9f538fe1d73"
       },
+      "e": {
+        "file": "en/e.json",
+        "count": 14584,
+        "md5": "d85648e79c56c25a04093a2710865df6"
+      },
+      "f": {
+        "file": "en/f.json",
+        "count": 12568,
+        "md5": "b42d6ae3ac48d041d208089466fa0abe"
+      },
+      "g": {
+        "file": "en/g.json",
+        "count": 11560,
+        "md5": "257c8e48c287c42f1f82af1238a0d425"
+      },
+      "h": {
+        "file": "en/h.json",
+        "count": 14398,
+        "md5": "a0d5cda7244a5e8dce045d6d852947fc"
+      },
+      "i": {
+        "file": "en/i.json",
+        "count": 13474,
+        "md5": "b17c62c6afc011d451cd18e841d550be"
+      },
       "j": {
         "file": "en/j.json",
         "count": 3245,
         "md5": "381209997f2014dfdbb43a0f8fd58a5e"
+      },
+      "k": {
+        "file": "en/k.json",
+        "count": 4782,
+        "md5": "6bbc1def3883eca64b02d8a791590a9c"
       },
       "l": {
         "file": "en/l.json",
@@ -107,35 +74,70 @@
         "count": 20888,
         "md5": "c0e677cc4ddb82ac05f87d617974dbf7"
       },
-      "k": {
-        "file": "en/k.json",
-        "count": 4782,
-        "md5": "6bbc1def3883eca64b02d8a791590a9c"
+      "n": {
+        "file": "en/n.json",
+        "count": 13755,
+        "md5": "b9e622a039e755b870a453f6541f71ab"
       },
-      "w": {
-        "file": "en/w.json",
-        "count": 6906,
-        "md5": "b93348406c0722058b4ef57902e9a999"
+      "o": {
+        "file": "en/o.json",
+        "count": 12893,
+        "md5": "a9f9878c26414bf5c42ad958dfafb0a8"
       },
-      "g": {
-        "file": "en/g.json",
-        "count": 11560,
-        "md5": "257c8e48c287c42f1f82af1238a0d425"
+      "p": {
+        "file": "en/p.json",
+        "count": 35478,
+        "md5": "9285489e5a71f17fb89ebc6db0a5ad58"
+      },
+      "q": {
+        "file": "en/q.json",
+        "count": 1904,
+        "md5": "276bafbc275093ace9f0a9208c41e19d"
+      },
+      "r": {
+        "file": "en/r.json",
+        "count": 17210,
+        "md5": "e3564b0bd6284f922fd89beada20d12b"
+      },
+      "s": {
+        "file": "en/s.json",
+        "count": 39678,
+        "md5": "c05667c03483ebc529f9a23a3b69a932"
+      },
+      "t": {
+        "file": "en/t.json",
+        "count": 19328,
+        "md5": "e3cf55bdc1ca71297a3bf06f9aee272d"
+      },
+      "u": {
+        "file": "en/u.json",
+        "count": 22921,
+        "md5": "e9a3d607d1e7e5f2c174f7335c5a07c0"
       },
       "v": {
         "file": "en/v.json",
         "count": 5534,
         "md5": "fc57263e9818155a73be98466d594248"
       },
-      "z": {
-        "file": "en/z.json",
-        "count": 1523,
-        "md5": "3c75e745ee6e83115233cfabdd6a43fb"
+      "w": {
+        "file": "en/w.json",
+        "count": 6906,
+        "md5": "b93348406c0722058b4ef57902e9a999"
+      },
+      "x": {
+        "file": "en/x.json",
+        "count": 661,
+        "md5": "37ad2ab3313758c68a3515558fb47c0c"
       },
       "y": {
         "file": "en/y.json",
         "count": 1256,
         "md5": "d58ca4e6fa531777c94b53ea299e6258"
+      },
+      "z": {
+        "file": "en/z.json",
+        "count": 1523,
+        "md5": "3c75e745ee6e83115233cfabdd6a43fb"
       }
     }
   },
@@ -274,11 +276,281 @@
       }
     }
   },
+  "names": {
+    "core": "names/core_names.json",
+    "letters": {
+      "a": {
+        "file": "names/a.json",
+        "count": 4564,
+        "md5": "d43ba5c5912cff07e17489b1dc64cf7f"
+      },
+      "b": {
+        "file": "names/b.json",
+        "count": 10762,
+        "md5": "337344262c9b155129705a1b051aded6"
+      },
+      "c": {
+        "file": "names/c.json",
+        "count": 250,
+        "md5": "360af5e1f1814e52d8724012ac5617f4"
+      },
+      "d": {
+        "file": "names/d.json",
+        "count": 425,
+        "md5": "87a45919ccbd08111ae21f17822be0cd"
+      },
+      "e": {
+        "file": "names/e.json",
+        "count": 32,
+        "md5": "050d96d5e1848d29fc1165b30a03f247"
+      },
+      "f": {
+        "file": "names/f.json",
+        "count": 133,
+        "md5": "4ae2ce420a565bb431812ae31fce7bc9"
+      },
+      "g": {
+        "file": "names/g.json",
+        "count": 341,
+        "md5": "6defe9f03c005c8b7cb83c1fc9439e1f"
+      },
+      "h": {
+        "file": "names/h.json",
+        "count": 266,
+        "md5": "4fc9181a6e6c96dcda00941bc400859b"
+      },
+      "i": {
+        "file": "names/i.json",
+        "count": 123,
+        "md5": "63cc6e05ed4a848500366b250cf1736f"
+      },
+      "j": {
+        "file": "names/j.json",
+        "count": 396,
+        "md5": "74ca5b8eda82053d47fa6a4a82519c9e"
+      },
+      "k": {
+        "file": "names/k.json",
+        "count": 623,
+        "md5": "6e1bbad5f018ec1006d12d838c4026bd"
+      },
+      "l": {
+        "file": "names/l.json",
+        "count": 178,
+        "md5": "1f96b82bca8b04b1e44b0b0f537f0636"
+      },
+      "m": {
+        "file": "names/m.json",
+        "count": 783,
+        "md5": "81bed513ef0b2b0a153c50d43bcf1de9"
+      },
+      "n": {
+        "file": "names/n.json",
+        "count": 468,
+        "md5": "4101187d694937e3d4a65f8b39db8bcd"
+      },
+      "o": {
+        "file": "names/o.json",
+        "count": 47,
+        "md5": "9bccb735132012b5e0e71c0a24f6f406"
+      },
+      "p": {
+        "file": "names/p.json",
+        "count": 546,
+        "md5": "314041a44a7fe0309a57b4aa2725f7f7"
+      },
+      "q": {
+        "file": "names/q.json",
+        "count": 2,
+        "md5": "43b4657fa544aa49b43759cef9929f55"
+      },
+      "r": {
+        "file": "names/r.json",
+        "count": 668,
+        "md5": "ce72ddc8509731c9d2b02e17b3184e89"
+      },
+      "s": {
+        "file": "names/s.json",
+        "count": 1583,
+        "md5": "20620edd4075f6d99ef3ccadf598be75"
+      },
+      "t": {
+        "file": "names/t.json",
+        "count": 266,
+        "md5": "fc92964c852576bad5c9726629076095"
+      },
+      "u": {
+        "file": "names/u.json",
+        "count": 98,
+        "md5": "2317583e78c45e6af517d5fe391825ba"
+      },
+      "v": {
+        "file": "names/v.json",
+        "count": 269,
+        "md5": "7338184601ad7fb1b924fee60e59b399"
+      },
+      "w": {
+        "file": "names/w.json",
+        "count": 33,
+        "md5": "278df46f9f925e2342aac5296ee696cf"
+      },
+      "x": {
+        "file": "names/x.json",
+        "count": 1,
+        "md5": "24b153cbd6d8d8fab36df729dcb0cf7b"
+      },
+      "y": {
+        "file": "names/y.json",
+        "count": 79,
+        "md5": "d49b5b748eb1ae79a1943c5d65a88f4c"
+      },
+      "z": {
+        "file": "names/z.json",
+        "count": 33,
+        "md5": "2eef4c46d0baed9b8f8644bb5dd83af2"
+      }
+    }
+  },
+  "shortcuts": {
+    "core": "shortcuts/core_shortcuts.json",
+    "letters": {
+      "a": {
+        "file": "shortcuts/a.json",
+        "count": 122,
+        "md5": "2c5a408dacbe227cdbefd0f2caedf995"
+      },
+      "b": {
+        "file": "shortcuts/b.json",
+        "count": 117,
+        "md5": "7c325dacad4d7a508dfc3aca47fd94b5"
+      },
+      "c": {
+        "file": "shortcuts/c.json",
+        "count": 120,
+        "md5": "8711639859f62fd36403362ea730f512"
+      },
+      "d": {
+        "file": "shortcuts/d.json",
+        "count": 117,
+        "md5": "43530212af93a5c31c08f218c0bb5bf0"
+      },
+      "e": {
+        "file": "shortcuts/e.json",
+        "count": 113,
+        "md5": "f1a7dfec7010d99d51146ef52d519b02"
+      },
+      "f": {
+        "file": "shortcuts/f.json",
+        "count": 114,
+        "md5": "bc2f2da1e7fa02db571a8581328ba365"
+      },
+      "g": {
+        "file": "shortcuts/g.json",
+        "count": 118,
+        "md5": "623901af547eab56f3bc098fbf212dc0"
+      },
+      "h": {
+        "file": "shortcuts/h.json",
+        "count": 108,
+        "md5": "5a5eccc5bd14570ce96990b5ff041971"
+      },
+      "i": {
+        "file": "shortcuts/i.json",
+        "count": 113,
+        "md5": "c312f6bece48ce8b4db92050400d1a8c"
+      },
+      "j": {
+        "file": "shortcuts/j.json",
+        "count": 102,
+        "md5": "5dead56e2acec630e76024ffa12db720"
+      },
+      "k": {
+        "file": "shortcuts/k.json",
+        "count": 104,
+        "md5": "33db155b49fb8e85d2fd5f2b02ba8a14"
+      },
+      "l": {
+        "file": "shortcuts/l.json",
+        "count": 105,
+        "md5": "e71e1e7b12c9f49710173aed11204720"
+      },
+      "m": {
+        "file": "shortcuts/m.json",
+        "count": 111,
+        "md5": "b0f0af375146ed314572d1e67b0defe2"
+      },
+      "n": {
+        "file": "shortcuts/n.json",
+        "count": 116,
+        "md5": "de28362237b3e9cd0b52ee2dde80722a"
+      },
+      "o": {
+        "file": "shortcuts/o.json",
+        "count": 104,
+        "md5": "b103247197a6dee7b760952136d217c1"
+      },
+      "p": {
+        "file": "shortcuts/p.json",
+        "count": 117,
+        "md5": "52aaef5986ef05494cec86655eb67d0f"
+      },
+      "q": {
+        "file": "shortcuts/q.json",
+        "count": 97,
+        "md5": "a269898c6cd03c7c04880946699e9c02"
+      },
+      "r": {
+        "file": "shortcuts/r.json",
+        "count": 106,
+        "md5": "3186dce548dbb553174487837365b00b"
+      },
+      "s": {
+        "file": "shortcuts/s.json",
+        "count": 111,
+        "md5": "e4ca6d14c3d8bc4a3577bb91133863e1"
+      },
+      "t": {
+        "file": "shortcuts/t.json",
+        "count": 114,
+        "md5": "6c107e013085ce4a439d3312f512d8bf"
+      },
+      "u": {
+        "file": "shortcuts/u.json",
+        "count": 101,
+        "md5": "eeaa0734e750d37f6e07521ac6ccde46"
+      },
+      "v": {
+        "file": "shortcuts/v.json",
+        "count": 101,
+        "md5": "17500ceb810d27a45a4b8699f10130ab"
+      },
+      "w": {
+        "file": "shortcuts/w.json",
+        "count": 103,
+        "md5": "fcff023aac6df23fafec63450486df0c"
+      },
+      "x": {
+        "file": "shortcuts/x.json",
+        "count": 96,
+        "md5": "d6549793a5a31adfe7cbc57f142095dd"
+      },
+      "y": {
+        "file": "shortcuts/y.json",
+        "count": 99,
+        "md5": "39709b171ae5a342746f443d0846b2e4"
+      },
+      "z": {
+        "file": "shortcuts/z.json",
+        "count": 97,
+        "md5": "f619efc7ef443f601baa78dd4873094c"
+      }
+    }
+  },
   "database": {
     "file": "dictionary.db",
-    "size_bytes": 25853952,
-    "size_mb": 24.66,
-    "md5": "4b714af893fdcf4e469738996c0bdc80",
-    "total_words": 506113
+    "size_bytes": 27156480,
+    "size_mb": 25.9,
+    "md5": "2ca538645c43d98213fc55bf60086a21",
+    "total_words": 557703
   }
 }
