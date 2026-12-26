@@ -1,0 +1,745 @@
+{
+  "version": 1.1,
+  "letter": "r",
+  "count": 246,
+  "words": {
+    "raajya": {
+      "f": 7200
+    },
+    "raajyaat": {
+      "f": 8900
+    },
+    "raajyaatla": {
+      "f": 8900
+    },
+    "raajyaatle": {
+      "f": 8900
+    },
+    "raajyaatli": {
+      "f": 8900
+    },
+    "raajyaatlya": {
+      "f": 8900
+    },
+    "raajyabhar": {
+      "f": 8900
+    },
+    "raajyacha": {
+      "f": 8900
+    },
+    "raajyache": {
+      "f": 8900
+    },
+    "raajyachi": {
+      "f": 8900
+    },
+    "raajyachya": {
+      "f": 8900
+    },
+    "raajyahun": {
+      "f": 8900
+    },
+    "raajyakade": {
+      "f": 8900
+    },
+    "raajyala": {
+      "f": 8900
+    },
+    "raajyana": {
+      "f": 8900
+    },
+    "raajyat": {
+      "f": 8900
+    },
+    "raajyavar": {
+      "f": 8900
+    },
+    "raakha": {
+      "f": 8800
+    },
+    "raakhaat": {
+      "f": 8600
+    },
+    "raakhaatla": {
+      "f": 8600
+    },
+    "raakhaatle": {
+      "f": 8600
+    },
+    "raakhaatli": {
+      "f": 8600
+    },
+    "raakhaatlya": {
+      "f": 8600
+    },
+    "raakhabhar": {
+      "f": 8600
+    },
+    "raakhacha": {
+      "f": 8600
+    },
+    "raakhache": {
+      "f": 8600
+    },
+    "raakhachi": {
+      "f": 8600
+    },
+    "raakhachya": {
+      "f": 8600
+    },
+    "raakhahun": {
+      "f": 8600
+    },
+    "raakhakade": {
+      "f": 8600
+    },
+    "raakhala": {
+      "f": 8600
+    },
+    "raakhana": {
+      "f": 8600
+    },
+    "raakhat": {
+      "f": 8600
+    },
+    "raakhavar": {
+      "f": 8600
+    },
+    "raatra": {
+      "f": 9300
+    },
+    "rad": {
+      "f": 7000
+    },
+    "radat": {
+      "f": 8800
+    },
+    "radatana": {
+      "f": 8800
+    },
+    "radav": {
+      "f": 8800
+    },
+    "radavat": {
+      "f": 8700
+    },
+    "radavatana": {
+      "f": 8700
+    },
+    "radavaycha": {
+      "f": 8700
+    },
+    "radavayche": {
+      "f": 8700
+    },
+    "radavaychi": {
+      "f": 8700
+    },
+    "radave": {
+      "f": 6400
+    },
+    "radavla": {
+      "f": 8700
+    },
+    "radavle": {
+      "f": 8700
+    },
+    "radavli": {
+      "f": 8700
+    },
+    "radavlo": {
+      "f": 8700
+    },
+    "radavnar": {
+      "f": 8700
+    },
+    "radavne": {
+      "f": 8700
+    },
+    "radavta": {
+      "f": 8700
+    },
+    "radavte": {
+      "f": 8700
+    },
+    "radavto": {
+      "f": 8700
+    },
+    "radavun": {
+      "f": 8700
+    },
+    "radaycha": {
+      "f": 6280
+    },
+    "radayche": {
+      "f": 6300
+    },
+    "radaychi": {
+      "f": 6300
+    },
+    "radil": {
+      "f": 6250
+    },
+    "radla": {
+      "f": 6300
+    },
+    "radle": {
+      "f": 6320
+    },
+    "radli": {
+      "f": 6320
+    },
+    "radlo": {
+      "f": 6350
+    },
+    "radlya": {
+      "f": 6400
+    },
+    "radnar": {
+      "f": 6300
+    },
+    "radne": {
+      "f": 8800
+    },
+    "radrat": {
+      "f": 6200
+    },
+    "radratana": {
+      "f": 6350
+    },
+    "radta": {
+      "f": 6320
+    },
+    "radtat": {
+      "f": 6350
+    },
+    "radte": {
+      "f": 6300
+    },
+    "radto": {
+      "f": 6300
+    },
+    "radu": {
+      "f": 6300
+    },
+    "radun": {
+      "f": 6400
+    },
+    "raduy": {
+      "f": 6320
+    },
+    "rag": {
+      "f": 9100
+    },
+    "raja": {
+      "f": 9200
+    },
+    "rajaat": {
+      "f": 9000
+    },
+    "rajaatla": {
+      "f": 9000
+    },
+    "rajaatle": {
+      "f": 9000
+    },
+    "rajaatli": {
+      "f": 9000
+    },
+    "rajaatlya": {
+      "f": 9000
+    },
+    "rajabhar": {
+      "f": 9000
+    },
+    "rajacha": {
+      "f": 9000
+    },
+    "rajache": {
+      "f": 9000
+    },
+    "rajachi": {
+      "f": 9000
+    },
+    "rajachya": {
+      "f": 9000
+    },
+    "rajahun": {
+      "f": 9000
+    },
+    "rajakade": {
+      "f": 9000
+    },
+    "rajala": {
+      "f": 9000
+    },
+    "rajana": {
+      "f": 9000
+    },
+    "rajat": {
+      "f": 9000
+    },
+    "rajavar": {
+      "f": 9000
+    },
+    "rakh": {
+      "f": 8800
+    },
+    "rakhat": {
+      "f": 8700
+    },
+    "rakhatana": {
+      "f": 8700
+    },
+    "rakhaycha": {
+      "f": 8700
+    },
+    "rakhayche": {
+      "f": 8700
+    },
+    "rakhaychi": {
+      "f": 8700
+    },
+    "rakhla": {
+      "f": 8700
+    },
+    "rakhle": {
+      "f": 8700
+    },
+    "rakhli": {
+      "f": 8700
+    },
+    "rakhlo": {
+      "f": 8700
+    },
+    "rakhnar": {
+      "f": 8700
+    },
+    "rakhne": {
+      "f": 8700
+    },
+    "rakhta": {
+      "f": 8700
+    },
+    "rakhte": {
+      "f": 8700
+    },
+    "rakhto": {
+      "f": 8700
+    },
+    "rakhun": {
+      "f": 8700
+    },
+    "rakta": {
+      "f": 9100
+    },
+    "raktaat": {
+      "f": 8900
+    },
+    "raktaatla": {
+      "f": 8900
+    },
+    "raktaatle": {
+      "f": 8900
+    },
+    "raktaatli": {
+      "f": 8900
+    },
+    "raktaatlya": {
+      "f": 8900
+    },
+    "raktabhar": {
+      "f": 8900
+    },
+    "raktacha": {
+      "f": 8900
+    },
+    "raktache": {
+      "f": 8900
+    },
+    "raktachi": {
+      "f": 8900
+    },
+    "raktachya": {
+      "f": 8900
+    },
+    "raktahun": {
+      "f": 8900
+    },
+    "raktakade": {
+      "f": 8900
+    },
+    "raktala": {
+      "f": 8900
+    },
+    "raktana": {
+      "f": 8900
+    },
+    "raktat": {
+      "f": 8900
+    },
+    "raktavar": {
+      "f": 8900
+    },
+    "rangav": {
+      "f": 8900
+    },
+    "rangavat": {
+      "f": 8800
+    },
+    "rangavatana": {
+      "f": 8800
+    },
+    "rangavaycha": {
+      "f": 8800
+    },
+    "rangavayche": {
+      "f": 8800
+    },
+    "rangavaychi": {
+      "f": 8800
+    },
+    "rangavla": {
+      "f": 8800
+    },
+    "rangavle": {
+      "f": 8800
+    },
+    "rangavli": {
+      "f": 8800
+    },
+    "rangavlo": {
+      "f": 8800
+    },
+    "rangavnar": {
+      "f": 8800
+    },
+    "rangavne": {
+      "f": 8800
+    },
+    "rangavta": {
+      "f": 8800
+    },
+    "rangavte": {
+      "f": 8800
+    },
+    "rangavto": {
+      "f": 8800
+    },
+    "rangavun": {
+      "f": 8800
+    },
+    "rani": {
+      "f": 9200
+    },
+    "raniat": {
+      "f": 9000
+    },
+    "raniatla": {
+      "f": 9000
+    },
+    "raniatle": {
+      "f": 9000
+    },
+    "raniatli": {
+      "f": 9000
+    },
+    "raniatlya": {
+      "f": 9000
+    },
+    "ranibhar": {
+      "f": 9000
+    },
+    "ranicha": {
+      "f": 9000
+    },
+    "raniche": {
+      "f": 9000
+    },
+    "ranichi": {
+      "f": 9000
+    },
+    "ranichya": {
+      "f": 9000
+    },
+    "ranihun": {
+      "f": 9000
+    },
+    "ranikade": {
+      "f": 9000
+    },
+    "ranila": {
+      "f": 9000
+    },
+    "ranina": {
+      "f": 9000
+    },
+    "ranit": {
+      "f": 9000
+    },
+    "ranivar": {
+      "f": 9000
+    },
+    "rasta": {
+      "f": 7400
+    },
+    "rastaat": {
+      "f": 9100
+    },
+    "rastaatla": {
+      "f": 9100
+    },
+    "rastaatle": {
+      "f": 9100
+    },
+    "rastaatli": {
+      "f": 9100
+    },
+    "rastaatlya": {
+      "f": 9100
+    },
+    "rastabhar": {
+      "f": 9100
+    },
+    "rastacha": {
+      "f": 9100
+    },
+    "rastache": {
+      "f": 9100
+    },
+    "rastachi": {
+      "f": 9100
+    },
+    "rastachya": {
+      "f": 9100
+    },
+    "rastahun": {
+      "f": 9100
+    },
+    "rastakade": {
+      "f": 9100
+    },
+    "rastala": {
+      "f": 9100
+    },
+    "rastana": {
+      "f": 9100
+    },
+    "rastat": {
+      "f": 9100
+    },
+    "rastavar": {
+      "f": 9100
+    },
+    "ratra": {
+      "f": 9300
+    },
+    "ratraat": {
+      "f": 9100
+    },
+    "ratraatla": {
+      "f": 9100
+    },
+    "ratraatle": {
+      "f": 9100
+    },
+    "ratraatli": {
+      "f": 9100
+    },
+    "ratraatlya": {
+      "f": 9100
+    },
+    "ratrabhar": {
+      "f": 9100
+    },
+    "ratracha": {
+      "f": 9100
+    },
+    "ratrache": {
+      "f": 9100
+    },
+    "ratrachi": {
+      "f": 9100
+    },
+    "ratrachya": {
+      "f": 9100
+    },
+    "ratrahun": {
+      "f": 9100
+    },
+    "ratrakade": {
+      "f": 9100
+    },
+    "ratrala": {
+      "f": 9100
+    },
+    "ratrana": {
+      "f": 9100
+    },
+    "ratrat": {
+      "f": 9100
+    },
+    "ratravar": {
+      "f": 9100
+    },
+    "ratri": {
+      "f": 7400
+    },
+    "ravivar": {
+      "f": 9300
+    },
+    "ravivarat": {
+      "f": 9100
+    },
+    "ravivaratla": {
+      "f": 9100
+    },
+    "ravivaratle": {
+      "f": 9100
+    },
+    "ravivaratli": {
+      "f": 9100
+    },
+    "ravivaratlya": {
+      "f": 9100
+    },
+    "ravivarbhar": {
+      "f": 9100
+    },
+    "ravivarcha": {
+      "f": 9100
+    },
+    "ravivarche": {
+      "f": 9100
+    },
+    "ravivarchi": {
+      "f": 9100
+    },
+    "ravivarchya": {
+      "f": 9100
+    },
+    "ravivarhun": {
+      "f": 9100
+    },
+    "ravivarkade": {
+      "f": 9100
+    },
+    "ravivarla": {
+      "f": 9100
+    },
+    "ravivarna": {
+      "f": 9100
+    },
+    "ravivart": {
+      "f": 9100
+    },
+    "ravivarvar": {
+      "f": 9100
+    },
+    "re": {
+      "f": 9200
+    },
+    "result": {
+      "f": 9100
+    },
+    "resultat": {
+      "f": 8900
+    },
+    "resultatla": {
+      "f": 8900
+    },
+    "resultatle": {
+      "f": 8900
+    },
+    "resultatli": {
+      "f": 8900
+    },
+    "resultatlya": {
+      "f": 8900
+    },
+    "resultbhar": {
+      "f": 8900
+    },
+    "resultcha": {
+      "f": 8900
+    },
+    "resultche": {
+      "f": 8900
+    },
+    "resultchi": {
+      "f": 8900
+    },
+    "resultchya": {
+      "f": 8900
+    },
+    "resulthun": {
+      "f": 8900
+    },
+    "resultkade": {
+      "f": 8900
+    },
+    "resultla": {
+      "f": 8900
+    },
+    "resultna": {
+      "f": 8900
+    },
+    "resultt": {
+      "f": 8900
+    },
+    "resultvar": {
+      "f": 8900
+    },
+    "roap": {
+      "f": 8800
+    },
+    "roapat": {
+      "f": 8700
+    },
+    "roapatana": {
+      "f": 8700
+    },
+    "roapaycha": {
+      "f": 8700
+    },
+    "roapayche": {
+      "f": 8700
+    },
+    "roapaychi": {
+      "f": 8700
+    },
+    "roapla": {
+      "f": 8700
+    },
+    "roaple": {
+      "f": 8700
+    },
+    "roapli": {
+      "f": 8700
+    },
+    "roaplo": {
+      "f": 8700
+    },
+    "roapnar": {
+      "f": 8700
+    },
+    "roapne": {
+      "f": 8700
+    },
+    "roapta": {
+      "f": 8700
+    },
+    "roapte": {
+      "f": 8700
+    },
+    "roapto": {
+      "f": 8700
+    },
+    "roapun": {
+      "f": 8700
+    },
+    "rumal": {
+      "f": 9000
+    }
+  }
+}

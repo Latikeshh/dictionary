@@ -1,0 +1,1795 @@
+{
+  "version": 1.1,
+  "letter": "v",
+  "count": 596,
+  "words": {
+    "vaachne": {
+      "f": 8900
+    },
+    "vaara": {
+      "f": 9000
+    },
+    "vaaraat": {
+      "f": 8800
+    },
+    "vaaraatla": {
+      "f": 8800
+    },
+    "vaaraatle": {
+      "f": 8800
+    },
+    "vaaraatli": {
+      "f": 8800
+    },
+    "vaaraatlya": {
+      "f": 8800
+    },
+    "vaarabhar": {
+      "f": 8800
+    },
+    "vaaracha": {
+      "f": 8800
+    },
+    "vaarache": {
+      "f": 8800
+    },
+    "vaarachi": {
+      "f": 8800
+    },
+    "vaarachya": {
+      "f": 8800
+    },
+    "vaarahun": {
+      "f": 8800
+    },
+    "vaarakade": {
+      "f": 8800
+    },
+    "vaarala": {
+      "f": 8800
+    },
+    "vaarana": {
+      "f": 8800
+    },
+    "vaarat": {
+      "f": 8800
+    },
+    "vaaravar": {
+      "f": 8800
+    },
+    "vach": {
+      "f": 7100
+    },
+    "vachat": {
+      "f": 8900
+    },
+    "vachatana": {
+      "f": 8900
+    },
+    "vachave": {
+      "f": 6500
+    },
+    "vachaycha": {
+      "f": 6380
+    },
+    "vachayche": {
+      "f": 6400
+    },
+    "vachaychi": {
+      "f": 6400
+    },
+    "vachil": {
+      "f": 6350
+    },
+    "vachla": {
+      "f": 6400
+    },
+    "vachle": {
+      "f": 6420
+    },
+    "vachli": {
+      "f": 6420
+    },
+    "vachlo": {
+      "f": 6450
+    },
+    "vachlya": {
+      "f": 6500
+    },
+    "vachnar": {
+      "f": 6400
+    },
+    "vachne": {
+      "f": 8900
+    },
+    "vachrat": {
+      "f": 6300
+    },
+    "vachratana": {
+      "f": 6450
+    },
+    "vachta": {
+      "f": 6420
+    },
+    "vachtat": {
+      "f": 6450
+    },
+    "vachte": {
+      "f": 6400
+    },
+    "vachto": {
+      "f": 6400
+    },
+    "vachu": {
+      "f": 6400
+    },
+    "vachun": {
+      "f": 6500
+    },
+    "vachuy": {
+      "f": 6420
+    },
+    "vad": {
+      "f": 8900
+    },
+    "vada": {
+      "f": 9300
+    },
+    "vadaat": {
+      "f": 8800
+    },
+    "vadaatana": {
+      "f": 8800
+    },
+    "vadaaycha": {
+      "f": 8800
+    },
+    "vadaayche": {
+      "f": 8800
+    },
+    "vadaaychi": {
+      "f": 8800
+    },
+    "vadala": {
+      "f": 8800
+    },
+    "vadale": {
+      "f": 8800
+    },
+    "vadali": {
+      "f": 8800
+    },
+    "vadalo": {
+      "f": 8800
+    },
+    "vadanar": {
+      "f": 8800
+    },
+    "vadane": {
+      "f": 8800
+    },
+    "vadat": {
+      "f": 8800
+    },
+    "vadata": {
+      "f": 8800
+    },
+    "vadate": {
+      "f": 8800
+    },
+    "vadatla": {
+      "f": 8700
+    },
+    "vadatle": {
+      "f": 8700
+    },
+    "vadatli": {
+      "f": 8700
+    },
+    "vadatlya": {
+      "f": 8700
+    },
+    "vadato": {
+      "f": 8800
+    },
+    "vadaun": {
+      "f": 8800
+    },
+    "vadbhar": {
+      "f": 8700
+    },
+    "vadcha": {
+      "f": 8700
+    },
+    "vadche": {
+      "f": 8700
+    },
+    "vadchi": {
+      "f": 8700
+    },
+    "vadchya": {
+      "f": 8700
+    },
+    "vadh": {
+      "f": 7100
+    },
+    "vadhat": {
+      "f": 8800
+    },
+    "vadhatana": {
+      "f": 8800
+    },
+    "vadhatla": {
+      "f": 8700
+    },
+    "vadhatle": {
+      "f": 8700
+    },
+    "vadhatli": {
+      "f": 8700
+    },
+    "vadhatlya": {
+      "f": 8700
+    },
+    "vadhave": {
+      "f": 6500
+    },
+    "vadhaycha": {
+      "f": 6380
+    },
+    "vadhayche": {
+      "f": 6400
+    },
+    "vadhaychi": {
+      "f": 6400
+    },
+    "vadhbhar": {
+      "f": 8700
+    },
+    "vadhcha": {
+      "f": 8700
+    },
+    "vadhche": {
+      "f": 8700
+    },
+    "vadhchi": {
+      "f": 8700
+    },
+    "vadhchya": {
+      "f": 8700
+    },
+    "vadhhun": {
+      "f": 8700
+    },
+    "vadhil": {
+      "f": 6350
+    },
+    "vadhkade": {
+      "f": 8700
+    },
+    "vadhla": {
+      "f": 6400
+    },
+    "vadhle": {
+      "f": 6420
+    },
+    "vadhli": {
+      "f": 6420
+    },
+    "vadhlo": {
+      "f": 6450
+    },
+    "vadhlya": {
+      "f": 6500
+    },
+    "vadhna": {
+      "f": 8700
+    },
+    "vadhnar": {
+      "f": 6400
+    },
+    "vadhne": {
+      "f": 8800
+    },
+    "vadhrat": {
+      "f": 6300
+    },
+    "vadhratana": {
+      "f": 6450
+    },
+    "vadht": {
+      "f": 8700
+    },
+    "vadhta": {
+      "f": 6420
+    },
+    "vadhtat": {
+      "f": 6450
+    },
+    "vadhte": {
+      "f": 6400
+    },
+    "vadhto": {
+      "f": 6400
+    },
+    "vadhu": {
+      "f": 6400
+    },
+    "vadhun": {
+      "f": 6500
+    },
+    "vadhuy": {
+      "f": 6420
+    },
+    "vadhvar": {
+      "f": 8700
+    },
+    "vadi": {
+      "f": 7000
+    },
+    "vadiat": {
+      "f": 8600
+    },
+    "vadiatla": {
+      "f": 8600
+    },
+    "vadiatle": {
+      "f": 8600
+    },
+    "vadiatli": {
+      "f": 8600
+    },
+    "vadiatlya": {
+      "f": 8600
+    },
+    "vadibhar": {
+      "f": 8600
+    },
+    "vadicha": {
+      "f": 8600
+    },
+    "vadiche": {
+      "f": 8600
+    },
+    "vadichi": {
+      "f": 8600
+    },
+    "vadichya": {
+      "f": 8600
+    },
+    "vadihun": {
+      "f": 8600
+    },
+    "vadikade": {
+      "f": 8600
+    },
+    "vadila": {
+      "f": 8600
+    },
+    "vadina": {
+      "f": 8600
+    },
+    "vadit": {
+      "f": 6100
+    },
+    "vadivar": {
+      "f": 8600
+    },
+    "vadkade": {
+      "f": 8700
+    },
+    "vadla": {
+      "f": 8700
+    },
+    "vadna": {
+      "f": 8700
+    },
+    "vadt": {
+      "f": 8700
+    },
+    "vadvar": {
+      "f": 8700
+    },
+    "vagh": {
+      "f": 9100
+    },
+    "vahan": {
+      "f": 9000
+    },
+    "vahanat": {
+      "f": 8800
+    },
+    "vahanatla": {
+      "f": 8800
+    },
+    "vahanatle": {
+      "f": 8800
+    },
+    "vahanatli": {
+      "f": 8800
+    },
+    "vahanatlya": {
+      "f": 8800
+    },
+    "vahanbhar": {
+      "f": 8800
+    },
+    "vahancha": {
+      "f": 8800
+    },
+    "vahanche": {
+      "f": 8800
+    },
+    "vahanchi": {
+      "f": 8800
+    },
+    "vahanchya": {
+      "f": 8800
+    },
+    "vahanhun": {
+      "f": 8800
+    },
+    "vahankade": {
+      "f": 8800
+    },
+    "vahanla": {
+      "f": 8800
+    },
+    "vahanna": {
+      "f": 8800
+    },
+    "vahant": {
+      "f": 8800
+    },
+    "vahanvar": {
+      "f": 8800
+    },
+    "vahat": {
+      "f": 8800
+    },
+    "vahatat": {
+      "f": 8700
+    },
+    "vahatatana": {
+      "f": 8700
+    },
+    "vahataycha": {
+      "f": 8700
+    },
+    "vahatayche": {
+      "f": 8700
+    },
+    "vahataychi": {
+      "f": 8700
+    },
+    "vahatla": {
+      "f": 8700
+    },
+    "vahatle": {
+      "f": 8700
+    },
+    "vahatli": {
+      "f": 8700
+    },
+    "vahatlo": {
+      "f": 8700
+    },
+    "vahatnar": {
+      "f": 8700
+    },
+    "vahatne": {
+      "f": 8700
+    },
+    "vahatta": {
+      "f": 8700
+    },
+    "vahatte": {
+      "f": 8700
+    },
+    "vahatto": {
+      "f": 8700
+    },
+    "vahatun": {
+      "f": 8700
+    },
+    "vait": {
+      "f": 9100
+    },
+    "vajav": {
+      "f": 8900
+    },
+    "vajavat": {
+      "f": 8800
+    },
+    "vajavatana": {
+      "f": 8800
+    },
+    "vajavaycha": {
+      "f": 8800
+    },
+    "vajavayche": {
+      "f": 8800
+    },
+    "vajavaychi": {
+      "f": 8800
+    },
+    "vajavla": {
+      "f": 8800
+    },
+    "vajavle": {
+      "f": 8800
+    },
+    "vajavli": {
+      "f": 8800
+    },
+    "vajavlo": {
+      "f": 8800
+    },
+    "vajavnar": {
+      "f": 8800
+    },
+    "vajavne": {
+      "f": 8800
+    },
+    "vajavta": {
+      "f": 8800
+    },
+    "vajavte": {
+      "f": 8800
+    },
+    "vajavto": {
+      "f": 8800
+    },
+    "vajavun": {
+      "f": 8800
+    },
+    "vakya": {
+      "f": 9100
+    },
+    "vakyaat": {
+      "f": 8900
+    },
+    "vakyaatla": {
+      "f": 8900
+    },
+    "vakyaatle": {
+      "f": 8900
+    },
+    "vakyaatli": {
+      "f": 8900
+    },
+    "vakyaatlya": {
+      "f": 8900
+    },
+    "vakyabhar": {
+      "f": 8900
+    },
+    "vakyacha": {
+      "f": 8900
+    },
+    "vakyache": {
+      "f": 8900
+    },
+    "vakyachi": {
+      "f": 8900
+    },
+    "vakyachya": {
+      "f": 8900
+    },
+    "vakyahun": {
+      "f": 8900
+    },
+    "vakyakade": {
+      "f": 8900
+    },
+    "vakyala": {
+      "f": 8900
+    },
+    "vakyana": {
+      "f": 8900
+    },
+    "vakyat": {
+      "f": 8900
+    },
+    "vakyavar": {
+      "f": 8900
+    },
+    "valuch": {
+      "f": 8800
+    },
+    "valuchat": {
+      "f": 8600
+    },
+    "valuchatla": {
+      "f": 8600
+    },
+    "valuchatle": {
+      "f": 8600
+    },
+    "valuchatli": {
+      "f": 8600
+    },
+    "valuchatlya": {
+      "f": 8600
+    },
+    "valuchbhar": {
+      "f": 8600
+    },
+    "valuchcha": {
+      "f": 8600
+    },
+    "valuchche": {
+      "f": 8600
+    },
+    "valuchchi": {
+      "f": 8600
+    },
+    "valuchchya": {
+      "f": 8600
+    },
+    "valuchhun": {
+      "f": 8600
+    },
+    "valuchkade": {
+      "f": 8600
+    },
+    "valuchla": {
+      "f": 8600
+    },
+    "valuchna": {
+      "f": 8600
+    },
+    "valucht": {
+      "f": 8600
+    },
+    "valuchvar": {
+      "f": 8600
+    },
+    "vangi": {
+      "f": 9000
+    },
+    "vangiat": {
+      "f": 8800
+    },
+    "vangiatla": {
+      "f": 8800
+    },
+    "vangiatle": {
+      "f": 8800
+    },
+    "vangiatli": {
+      "f": 8800
+    },
+    "vangiatlya": {
+      "f": 8800
+    },
+    "vangibhar": {
+      "f": 8800
+    },
+    "vangicha": {
+      "f": 8800
+    },
+    "vangiche": {
+      "f": 8800
+    },
+    "vangichi": {
+      "f": 8800
+    },
+    "vangichya": {
+      "f": 8800
+    },
+    "vangihun": {
+      "f": 8800
+    },
+    "vangikade": {
+      "f": 8800
+    },
+    "vangila": {
+      "f": 8800
+    },
+    "vangina": {
+      "f": 8800
+    },
+    "vangit": {
+      "f": 8800
+    },
+    "vangivar": {
+      "f": 8800
+    },
+    "var": {
+      "f": 9400
+    },
+    "varsh": {
+      "f": 9200
+    },
+    "varshat": {
+      "f": 9000
+    },
+    "varshatla": {
+      "f": 9000
+    },
+    "varshatle": {
+      "f": 9000
+    },
+    "varshatli": {
+      "f": 9000
+    },
+    "varshatlya": {
+      "f": 9000
+    },
+    "varshbhar": {
+      "f": 9000
+    },
+    "varshcha": {
+      "f": 9000
+    },
+    "varshche": {
+      "f": 9000
+    },
+    "varshchi": {
+      "f": 9000
+    },
+    "varshchya": {
+      "f": 9000
+    },
+    "varshhun": {
+      "f": 9000
+    },
+    "varshkade": {
+      "f": 9000
+    },
+    "varshla": {
+      "f": 9000
+    },
+    "varshna": {
+      "f": 9000
+    },
+    "varsht": {
+      "f": 9000
+    },
+    "varshvar": {
+      "f": 9000
+    },
+    "veej": {
+      "f": 9100
+    },
+    "veejat": {
+      "f": 8900
+    },
+    "veejatla": {
+      "f": 8900
+    },
+    "veejatle": {
+      "f": 8900
+    },
+    "veejatli": {
+      "f": 8900
+    },
+    "veejatlya": {
+      "f": 8900
+    },
+    "veejbhar": {
+      "f": 8900
+    },
+    "veejcha": {
+      "f": 8900
+    },
+    "veejche": {
+      "f": 8900
+    },
+    "veejchi": {
+      "f": 8900
+    },
+    "veejchya": {
+      "f": 8900
+    },
+    "veejhun": {
+      "f": 8900
+    },
+    "veejkade": {
+      "f": 8900
+    },
+    "veejla": {
+      "f": 8900
+    },
+    "veejna": {
+      "f": 8900
+    },
+    "veejt": {
+      "f": 8900
+    },
+    "veejvar": {
+      "f": 8900
+    },
+    "vel": {
+      "f": 7900
+    },
+    "velat": {
+      "f": 9300
+    },
+    "velatla": {
+      "f": 9300
+    },
+    "velatle": {
+      "f": 9300
+    },
+    "velatli": {
+      "f": 9300
+    },
+    "velatlya": {
+      "f": 9300
+    },
+    "velbhar": {
+      "f": 9300
+    },
+    "velcha": {
+      "f": 9300
+    },
+    "velche": {
+      "f": 9300
+    },
+    "velchi": {
+      "f": 9300
+    },
+    "velchya": {
+      "f": 9300
+    },
+    "velhun": {
+      "f": 9300
+    },
+    "velkade": {
+      "f": 9300
+    },
+    "vella": {
+      "f": 9300
+    },
+    "velna": {
+      "f": 9300
+    },
+    "velover": {
+      "f": 8800
+    },
+    "velower": {
+      "f": 8800
+    },
+    "velt": {
+      "f": 7000
+    },
+    "velvar": {
+      "f": 9300
+    },
+    "vibhag": {
+      "f": 9100
+    },
+    "vibhagat": {
+      "f": 8900
+    },
+    "vibhagatla": {
+      "f": 8900
+    },
+    "vibhagatle": {
+      "f": 8900
+    },
+    "vibhagatli": {
+      "f": 8900
+    },
+    "vibhagatlya": {
+      "f": 8900
+    },
+    "vibhagbhar": {
+      "f": 8900
+    },
+    "vibhagcha": {
+      "f": 8900
+    },
+    "vibhagche": {
+      "f": 8900
+    },
+    "vibhagchi": {
+      "f": 8900
+    },
+    "vibhagchya": {
+      "f": 8900
+    },
+    "vibhaghun": {
+      "f": 8900
+    },
+    "vibhagkade": {
+      "f": 8900
+    },
+    "vibhagla": {
+      "f": 8900
+    },
+    "vibhagna": {
+      "f": 8900
+    },
+    "vibhagt": {
+      "f": 8900
+    },
+    "vibhagvar": {
+      "f": 8900
+    },
+    "vichaar": {
+      "f": 9300
+    },
+    "vichaarat": {
+      "f": 9100
+    },
+    "vichaaratana": {
+      "f": 9100
+    },
+    "vichaaraycha": {
+      "f": 9100
+    },
+    "vichaarayche": {
+      "f": 9100
+    },
+    "vichaaraychi": {
+      "f": 9100
+    },
+    "vichaarla": {
+      "f": 9100
+    },
+    "vichaarle": {
+      "f": 9100
+    },
+    "vichaarli": {
+      "f": 9100
+    },
+    "vichaarlo": {
+      "f": 9100
+    },
+    "vichaarnar": {
+      "f": 9100
+    },
+    "vichaarne": {
+      "f": 9100
+    },
+    "vichaarta": {
+      "f": 9100
+    },
+    "vichaarte": {
+      "f": 9100
+    },
+    "vichaarto": {
+      "f": 9100
+    },
+    "vichaarun": {
+      "f": 9100
+    },
+    "vichar": {
+      "f": 7400
+    },
+    "vicharave": {
+      "f": 6800
+    },
+    "vicharaycha": {
+      "f": 6680
+    },
+    "vicharayche": {
+      "f": 6700
+    },
+    "vicharaychi": {
+      "f": 6700
+    },
+    "vicharil": {
+      "f": 6650
+    },
+    "vicharla": {
+      "f": 6700
+    },
+    "vicharle": {
+      "f": 6720
+    },
+    "vicharli": {
+      "f": 6720
+    },
+    "vicharlo": {
+      "f": 6750
+    },
+    "vicharlya": {
+      "f": 6800
+    },
+    "vicharnar": {
+      "f": 6700
+    },
+    "vicharrat": {
+      "f": 6600
+    },
+    "vicharratana": {
+      "f": 6750
+    },
+    "vicharta": {
+      "f": 6720
+    },
+    "vichartat": {
+      "f": 6750
+    },
+    "vicharte": {
+      "f": 6700
+    },
+    "vicharto": {
+      "f": 6700
+    },
+    "vicharu": {
+      "f": 6700
+    },
+    "vicharun": {
+      "f": 6800
+    },
+    "vicharuy": {
+      "f": 6720
+    },
+    "vidnyan": {
+      "f": 9000
+    },
+    "vidnyanat": {
+      "f": 8800
+    },
+    "vidnyanatla": {
+      "f": 8800
+    },
+    "vidnyanatle": {
+      "f": 8800
+    },
+    "vidnyanatli": {
+      "f": 8800
+    },
+    "vidnyanatlya": {
+      "f": 8800
+    },
+    "vidnyanbhar": {
+      "f": 8800
+    },
+    "vidnyancha": {
+      "f": 8800
+    },
+    "vidnyanche": {
+      "f": 8800
+    },
+    "vidnyanchi": {
+      "f": 8800
+    },
+    "vidnyanchya": {
+      "f": 8800
+    },
+    "vidnyanhun": {
+      "f": 8800
+    },
+    "vidnyankade": {
+      "f": 8800
+    },
+    "vidnyanla": {
+      "f": 8800
+    },
+    "vidnyanna": {
+      "f": 8800
+    },
+    "vidnyant": {
+      "f": 8800
+    },
+    "vidnyanvar": {
+      "f": 8800
+    },
+    "vidya": {
+      "f": 9100
+    },
+    "vidyaat": {
+      "f": 8900
+    },
+    "vidyaatla": {
+      "f": 8900
+    },
+    "vidyaatle": {
+      "f": 8900
+    },
+    "vidyaatli": {
+      "f": 8900
+    },
+    "vidyaatlya": {
+      "f": 8900
+    },
+    "vidyabhar": {
+      "f": 8900
+    },
+    "vidyacha": {
+      "f": 8900
+    },
+    "vidyache": {
+      "f": 8900
+    },
+    "vidyachi": {
+      "f": 8900
+    },
+    "vidyachya": {
+      "f": 8900
+    },
+    "vidyahun": {
+      "f": 8900
+    },
+    "vidyakade": {
+      "f": 8900
+    },
+    "vidyala": {
+      "f": 8900
+    },
+    "vidyana": {
+      "f": 8900
+    },
+    "vidyapeeth": {
+      "f": 9000
+    },
+    "vidyapeethat": {
+      "f": 8800
+    },
+    "vidyapeethla": {
+      "f": 8800
+    },
+    "vidyapeethna": {
+      "f": 8800
+    },
+    "vidyapeetht": {
+      "f": 8800
+    },
+    "vidyat": {
+      "f": 8900
+    },
+    "vidyavar": {
+      "f": 8900
+    },
+    "vij": {
+      "f": 8700
+    },
+    "vijat": {
+      "f": 8600
+    },
+    "vijatana": {
+      "f": 8600
+    },
+    "vijay": {
+      "f": 9200
+    },
+    "vijayat": {
+      "f": 9000
+    },
+    "vijayatla": {
+      "f": 9000
+    },
+    "vijayatle": {
+      "f": 9000
+    },
+    "vijayatli": {
+      "f": 9000
+    },
+    "vijayatlya": {
+      "f": 9000
+    },
+    "vijaybhar": {
+      "f": 9000
+    },
+    "vijaycha": {
+      "f": 8600
+    },
+    "vijayche": {
+      "f": 8600
+    },
+    "vijaychi": {
+      "f": 8600
+    },
+    "vijaychya": {
+      "f": 9000
+    },
+    "vijayhun": {
+      "f": 9000
+    },
+    "vijaykade": {
+      "f": 9000
+    },
+    "vijayla": {
+      "f": 9000
+    },
+    "vijayna": {
+      "f": 9000
+    },
+    "vijayt": {
+      "f": 9000
+    },
+    "vijayvar": {
+      "f": 9000
+    },
+    "vijla": {
+      "f": 8600
+    },
+    "vijle": {
+      "f": 8600
+    },
+    "vijli": {
+      "f": 8600
+    },
+    "vijlo": {
+      "f": 8600
+    },
+    "vijnar": {
+      "f": 8600
+    },
+    "vijne": {
+      "f": 8600
+    },
+    "vijta": {
+      "f": 8600
+    },
+    "vijte": {
+      "f": 8600
+    },
+    "vijto": {
+      "f": 8600
+    },
+    "vijun": {
+      "f": 8600
+    },
+    "vik": {
+      "f": 8900
+    },
+    "vikat": {
+      "f": 8800
+    },
+    "vikatana": {
+      "f": 8800
+    },
+    "vikatat": {
+      "f": 8900
+    },
+    "vikatatana": {
+      "f": 8900
+    },
+    "vikataycha": {
+      "f": 8900
+    },
+    "vikatayche": {
+      "f": 8900
+    },
+    "vikataychi": {
+      "f": 8900
+    },
+    "vikatla": {
+      "f": 8900
+    },
+    "vikatle": {
+      "f": 8900
+    },
+    "vikatli": {
+      "f": 8900
+    },
+    "vikatlo": {
+      "f": 8900
+    },
+    "vikatnar": {
+      "f": 8900
+    },
+    "vikatne": {
+      "f": 8900
+    },
+    "vikatta": {
+      "f": 8900
+    },
+    "vikatte": {
+      "f": 8900
+    },
+    "vikatto": {
+      "f": 8900
+    },
+    "vikatun": {
+      "f": 8900
+    },
+    "vikaycha": {
+      "f": 8800
+    },
+    "vikayche": {
+      "f": 8800
+    },
+    "vikaychi": {
+      "f": 8800
+    },
+    "vikla": {
+      "f": 8800
+    },
+    "vikle": {
+      "f": 8800
+    },
+    "vikli": {
+      "f": 8800
+    },
+    "viklo": {
+      "f": 8800
+    },
+    "viknar": {
+      "f": 8800
+    },
+    "vikne": {
+      "f": 8800
+    },
+    "vikta": {
+      "f": 8800
+    },
+    "vikte": {
+      "f": 8800
+    },
+    "vikto": {
+      "f": 8800
+    },
+    "vikun": {
+      "f": 8800
+    },
+    "vilas": {
+      "f": 8800
+    },
+    "vilasat": {
+      "f": 8600
+    },
+    "vilasatla": {
+      "f": 8600
+    },
+    "vilasatle": {
+      "f": 8600
+    },
+    "vilasatli": {
+      "f": 8600
+    },
+    "vilasatlya": {
+      "f": 8600
+    },
+    "vilasbhar": {
+      "f": 8600
+    },
+    "vilascha": {
+      "f": 8600
+    },
+    "vilasche": {
+      "f": 8600
+    },
+    "vilaschi": {
+      "f": 8600
+    },
+    "vilaschya": {
+      "f": 8600
+    },
+    "vilashun": {
+      "f": 8600
+    },
+    "vilaskade": {
+      "f": 8600
+    },
+    "vilasla": {
+      "f": 8600
+    },
+    "vilasna": {
+      "f": 8600
+    },
+    "vilast": {
+      "f": 8600
+    },
+    "vilasvar": {
+      "f": 8600
+    },
+    "vinanti": {
+      "f": 9200
+    },
+    "vinantiat": {
+      "f": 9000
+    },
+    "vinantiatla": {
+      "f": 9000
+    },
+    "vinantiatle": {
+      "f": 9000
+    },
+    "vinantiatli": {
+      "f": 9000
+    },
+    "vinantiatlya": {
+      "f": 9000
+    },
+    "vinantibhar": {
+      "f": 9000
+    },
+    "vinanticha": {
+      "f": 9000
+    },
+    "vinantiche": {
+      "f": 9000
+    },
+    "vinantichi": {
+      "f": 9000
+    },
+    "vinantichya": {
+      "f": 9000
+    },
+    "vinantihun": {
+      "f": 9000
+    },
+    "vinantikade": {
+      "f": 9000
+    },
+    "vinantila": {
+      "f": 9000
+    },
+    "vinantina": {
+      "f": 9000
+    },
+    "vinantit": {
+      "f": 9000
+    },
+    "vinantivar": {
+      "f": 9000
+    },
+    "viram": {
+      "f": 8800
+    },
+    "viramat": {
+      "f": 8700
+    },
+    "viramatana": {
+      "f": 8700
+    },
+    "viramaycha": {
+      "f": 8700
+    },
+    "viramayche": {
+      "f": 8700
+    },
+    "viramaychi": {
+      "f": 8700
+    },
+    "viramla": {
+      "f": 8700
+    },
+    "viramle": {
+      "f": 8700
+    },
+    "viramli": {
+      "f": 8700
+    },
+    "viramlo": {
+      "f": 8700
+    },
+    "viramnar": {
+      "f": 8700
+    },
+    "viramne": {
+      "f": 8700
+    },
+    "viramta": {
+      "f": 8700
+    },
+    "viramte": {
+      "f": 8700
+    },
+    "viramto": {
+      "f": 8700
+    },
+    "viramun": {
+      "f": 8700
+    },
+    "vis": {
+      "f": 9100
+    },
+    "visar": {
+      "f": 7100
+    },
+    "visarat": {
+      "f": 8900
+    },
+    "visaratana": {
+      "f": 8900
+    },
+    "visarave": {
+      "f": 6500
+    },
+    "visaraycha": {
+      "f": 6380
+    },
+    "visarayche": {
+      "f": 6400
+    },
+    "visaraychi": {
+      "f": 6400
+    },
+    "visaril": {
+      "f": 6350
+    },
+    "visarla": {
+      "f": 6400
+    },
+    "visarle": {
+      "f": 6420
+    },
+    "visarli": {
+      "f": 6420
+    },
+    "visarlo": {
+      "f": 6450
+    },
+    "visarlya": {
+      "f": 6500
+    },
+    "visarnar": {
+      "f": 6400
+    },
+    "visarne": {
+      "f": 8900
+    },
+    "visarrat": {
+      "f": 6300
+    },
+    "visarratana": {
+      "f": 6450
+    },
+    "visarta": {
+      "f": 6420
+    },
+    "visartat": {
+      "f": 6450
+    },
+    "visarte": {
+      "f": 6400
+    },
+    "visarto": {
+      "f": 6400
+    },
+    "visaru": {
+      "f": 6400
+    },
+    "visarun": {
+      "f": 6500
+    },
+    "visaruy": {
+      "f": 6420
+    },
+    "vishwa": {
+      "f": 9100
+    },
+    "vishwaat": {
+      "f": 8900
+    },
+    "vishwaatla": {
+      "f": 8900
+    },
+    "vishwaatle": {
+      "f": 8900
+    },
+    "vishwaatli": {
+      "f": 8900
+    },
+    "vishwaatlya": {
+      "f": 8900
+    },
+    "vishwabhar": {
+      "f": 8900
+    },
+    "vishwacha": {
+      "f": 8900
+    },
+    "vishwache": {
+      "f": 8900
+    },
+    "vishwachi": {
+      "f": 8900
+    },
+    "vishwachya": {
+      "f": 8900
+    },
+    "vishwahun": {
+      "f": 8900
+    },
+    "vishwakade": {
+      "f": 8900
+    },
+    "vishwala": {
+      "f": 8900
+    },
+    "vishwana": {
+      "f": 8900
+    },
+    "vishwat": {
+      "f": 8900
+    },
+    "vishwavar": {
+      "f": 8900
+    },
+    "visvas": {
+      "f": 9100
+    },
+    "visvasat": {
+      "f": 9000
+    },
+    "visvasatana": {
+      "f": 9000
+    },
+    "visvasaycha": {
+      "f": 9000
+    },
+    "visvasayche": {
+      "f": 9000
+    },
+    "visvasaychi": {
+      "f": 9000
+    },
+    "visvasla": {
+      "f": 9000
+    },
+    "visvasle": {
+      "f": 9000
+    },
+    "visvasli": {
+      "f": 9000
+    },
+    "visvaslo": {
+      "f": 9000
+    },
+    "visvasnar": {
+      "f": 9000
+    },
+    "visvasne": {
+      "f": 9000
+    },
+    "visvasta": {
+      "f": 9000
+    },
+    "visvaste": {
+      "f": 9000
+    },
+    "visvasto": {
+      "f": 9000
+    },
+    "visvasun": {
+      "f": 9000
+    },
+    "vith": {
+      "f": 8500
+    },
+    "vithat": {
+      "f": 8400
+    },
+    "vithatana": {
+      "f": 8400
+    },
+    "vithaycha": {
+      "f": 8400
+    },
+    "vithayche": {
+      "f": 8400
+    },
+    "vithaychi": {
+      "f": 8400
+    },
+    "vithla": {
+      "f": 8400
+    },
+    "vithle": {
+      "f": 8400
+    },
+    "vithli": {
+      "f": 8400
+    },
+    "vithlo": {
+      "f": 8400
+    },
+    "vithnar": {
+      "f": 8400
+    },
+    "vithne": {
+      "f": 8400
+    },
+    "vithta": {
+      "f": 8400
+    },
+    "vithte": {
+      "f": 8400
+    },
+    "vithto": {
+      "f": 8400
+    },
+    "vithun": {
+      "f": 8400
+    },
+    "vruttant": {
+      "f": 8800
+    },
+    "vruttantat": {
+      "f": 8600
+    },
+    "vruttantatla": {
+      "f": 8600
+    },
+    "vruttantatle": {
+      "f": 8600
+    },
+    "vruttantatli": {
+      "f": 8600
+    },
+    "vruttantbhar": {
+      "f": 8600
+    },
+    "vruttantcha": {
+      "f": 8600
+    },
+    "vruttantche": {
+      "f": 8600
+    },
+    "vruttantchi": {
+      "f": 8600
+    },
+    "vruttantchya": {
+      "f": 8600
+    },
+    "vruttanthun": {
+      "f": 8600
+    },
+    "vruttantkade": {
+      "f": 8600
+    },
+    "vruttantla": {
+      "f": 8600
+    },
+    "vruttantna": {
+      "f": 8600
+    },
+    "vruttantt": {
+      "f": 8600
+    },
+    "vruttantvar": {
+      "f": 8600
+    },
+    "vyapari": {
+      "f": 9000
+    },
+    "vyapariat": {
+      "f": 8800
+    },
+    "vyapariatla": {
+      "f": 8800
+    },
+    "vyapariatle": {
+      "f": 8800
+    },
+    "vyapariatli": {
+      "f": 8800
+    },
+    "vyapariatlya": {
+      "f": 8800
+    },
+    "vyaparibhar": {
+      "f": 8800
+    },
+    "vyaparicha": {
+      "f": 8800
+    },
+    "vyapariche": {
+      "f": 8800
+    },
+    "vyaparichi": {
+      "f": 8800
+    },
+    "vyaparichya": {
+      "f": 8800
+    },
+    "vyaparihun": {
+      "f": 8800
+    },
+    "vyaparikade": {
+      "f": 8800
+    },
+    "vyaparila": {
+      "f": 8800
+    },
+    "vyaparina": {
+      "f": 8800
+    },
+    "vyaparit": {
+      "f": 8800
+    },
+    "vyaparivar": {
+      "f": 8800
+    }
+  }
+}

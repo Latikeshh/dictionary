@@ -1,0 +1,1024 @@
+{
+  "version": 1.1,
+  "letter": "j",
+  "count": 339,
+  "words": {
+    "ja": {
+      "f": 7700
+    },
+    "jaahir": {
+      "f": 8900
+    },
+    "jaahirat": {
+      "f": 8700
+    },
+    "jaahiratla": {
+      "f": 8700
+    },
+    "jaahiratle": {
+      "f": 8700
+    },
+    "jaahiratli": {
+      "f": 8700
+    },
+    "jaahiratlya": {
+      "f": 8700
+    },
+    "jaahirbhar": {
+      "f": 8700
+    },
+    "jaahircha": {
+      "f": 8700
+    },
+    "jaahirche": {
+      "f": 8700
+    },
+    "jaahirchi": {
+      "f": 8700
+    },
+    "jaahirchya": {
+      "f": 8700
+    },
+    "jaahirhun": {
+      "f": 8700
+    },
+    "jaahirkade": {
+      "f": 8700
+    },
+    "jaahirla": {
+      "f": 8700
+    },
+    "jaahirna": {
+      "f": 8700
+    },
+    "jaahirt": {
+      "f": 8700
+    },
+    "jaahirvar": {
+      "f": 8700
+    },
+    "jaanar": {
+      "f": 9300
+    },
+    "jaane": {
+      "f": 9400
+    },
+    "jaaoon": {
+      "f": 9000
+    },
+    "jaast": {
+      "f": 9050
+    },
+    "jaasta": {
+      "f": 9200
+    },
+    "jaat": {
+      "f": 9400
+    },
+    "jaata": {
+      "f": 9200
+    },
+    "jaatana": {
+      "f": 9400
+    },
+    "jaate": {
+      "f": 9300
+    },
+    "jaato": {
+      "f": 9300
+    },
+    "jaave": {
+      "f": 7100
+    },
+    "jaaycha": {
+      "f": 6980
+    },
+    "jaayche": {
+      "f": 7000
+    },
+    "jaaychi": {
+      "f": 7000
+    },
+    "jag": {
+      "f": 9300
+    },
+    "jaga": {
+      "f": 9000
+    },
+    "jagaat": {
+      "f": 8900
+    },
+    "jagaatana": {
+      "f": 8900
+    },
+    "jagaaycha": {
+      "f": 8900
+    },
+    "jagaayche": {
+      "f": 8900
+    },
+    "jagaaychi": {
+      "f": 8900
+    },
+    "jagala": {
+      "f": 8900
+    },
+    "jagale": {
+      "f": 8900
+    },
+    "jagali": {
+      "f": 8900
+    },
+    "jagalo": {
+      "f": 8900
+    },
+    "jaganar": {
+      "f": 8900
+    },
+    "jagane": {
+      "f": 8900
+    },
+    "jagat": {
+      "f": 9100
+    },
+    "jagata": {
+      "f": 8900
+    },
+    "jagatat": {
+      "f": 8900
+    },
+    "jagatatla": {
+      "f": 8900
+    },
+    "jagatatle": {
+      "f": 8900
+    },
+    "jagatatli": {
+      "f": 8900
+    },
+    "jagatatlya": {
+      "f": 8900
+    },
+    "jagatbhar": {
+      "f": 8900
+    },
+    "jagatcha": {
+      "f": 8900
+    },
+    "jagatche": {
+      "f": 8900
+    },
+    "jagatchi": {
+      "f": 8900
+    },
+    "jagatchya": {
+      "f": 8900
+    },
+    "jagate": {
+      "f": 8900
+    },
+    "jagathun": {
+      "f": 8900
+    },
+    "jagatkade": {
+      "f": 8900
+    },
+    "jagatla": {
+      "f": 9100
+    },
+    "jagatle": {
+      "f": 9100
+    },
+    "jagatli": {
+      "f": 9100
+    },
+    "jagatlya": {
+      "f": 9100
+    },
+    "jagatna": {
+      "f": 8900
+    },
+    "jagato": {
+      "f": 8900
+    },
+    "jagatt": {
+      "f": 8900
+    },
+    "jagatvar": {
+      "f": 8900
+    },
+    "jagaun": {
+      "f": 8900
+    },
+    "jagbhar": {
+      "f": 9100
+    },
+    "jagcha": {
+      "f": 9100
+    },
+    "jagche": {
+      "f": 9100
+    },
+    "jagchi": {
+      "f": 9100
+    },
+    "jagchya": {
+      "f": 9100
+    },
+    "jaghun": {
+      "f": 9100
+    },
+    "jagkade": {
+      "f": 9100
+    },
+    "jagla": {
+      "f": 9100
+    },
+    "jagna": {
+      "f": 9100
+    },
+    "jagt": {
+      "f": 9100
+    },
+    "jagvar": {
+      "f": 9100
+    },
+    "jail": {
+      "f": 6950
+    },
+    "jal": {
+      "f": 8900
+    },
+    "jala": {
+      "f": 7000
+    },
+    "jalat": {
+      "f": 8800
+    },
+    "jalatana": {
+      "f": 8800
+    },
+    "jalaycha": {
+      "f": 8800
+    },
+    "jalayche": {
+      "f": 8800
+    },
+    "jalaychi": {
+      "f": 8800
+    },
+    "jale": {
+      "f": 7020
+    },
+    "jali": {
+      "f": 7020
+    },
+    "jalla": {
+      "f": 8800
+    },
+    "jalle": {
+      "f": 8800
+    },
+    "jalli": {
+      "f": 8800
+    },
+    "jallo": {
+      "f": 8800
+    },
+    "jalnar": {
+      "f": 8800
+    },
+    "jalne": {
+      "f": 8800
+    },
+    "jalo": {
+      "f": 7050
+    },
+    "jalta": {
+      "f": 8800
+    },
+    "jalte": {
+      "f": 8800
+    },
+    "jalto": {
+      "f": 8800
+    },
+    "jalun": {
+      "f": 8800
+    },
+    "jalya": {
+      "f": 7100
+    },
+    "jambhla": {
+      "f": 8800
+    },
+    "janar": {
+      "f": 7000
+    },
+    "janav": {
+      "f": 9000
+    },
+    "janavat": {
+      "f": 8900
+    },
+    "janavatana": {
+      "f": 8900
+    },
+    "janavaycha": {
+      "f": 8900
+    },
+    "janavayche": {
+      "f": 8900
+    },
+    "janavaychi": {
+      "f": 8900
+    },
+    "janavla": {
+      "f": 8900
+    },
+    "janavle": {
+      "f": 8900
+    },
+    "janavli": {
+      "f": 8900
+    },
+    "janavlo": {
+      "f": 8900
+    },
+    "janavnar": {
+      "f": 8900
+    },
+    "janavne": {
+      "f": 8900
+    },
+    "janavta": {
+      "f": 8900
+    },
+    "janavte": {
+      "f": 8900
+    },
+    "janavto": {
+      "f": 8900
+    },
+    "janavun": {
+      "f": 8900
+    },
+    "jane": {
+      "f": 9400
+    },
+    "jangal": {
+      "f": 9000
+    },
+    "jangalat": {
+      "f": 8800
+    },
+    "jangalatla": {
+      "f": 8800
+    },
+    "jangalatle": {
+      "f": 8800
+    },
+    "jangalatli": {
+      "f": 8800
+    },
+    "jangalatlya": {
+      "f": 8800
+    },
+    "jangalbhar": {
+      "f": 8800
+    },
+    "jangalcha": {
+      "f": 8800
+    },
+    "jangalche": {
+      "f": 8800
+    },
+    "jangalchi": {
+      "f": 8800
+    },
+    "jangalchya": {
+      "f": 8800
+    },
+    "jangalhun": {
+      "f": 8800
+    },
+    "jangalkade": {
+      "f": 8800
+    },
+    "jangalla": {
+      "f": 8800
+    },
+    "jangalna": {
+      "f": 8800
+    },
+    "jangalt": {
+      "f": 8800
+    },
+    "jangalvar": {
+      "f": 8800
+    },
+    "jangle": {
+      "f": 7000
+    },
+    "janglet": {
+      "f": 6100
+    },
+    "jar": {
+      "f": 9300
+    },
+    "jarat": {
+      "f": 6900
+    },
+    "jaratana": {
+      "f": 7050
+    },
+    "jari": {
+      "f": 9100
+    },
+    "jast": {
+      "f": 9100
+    },
+    "jasta": {
+      "f": 9200
+    },
+    "jata": {
+      "f": 7020
+    },
+    "jatat": {
+      "f": 7050
+    },
+    "jate": {
+      "f": 7000
+    },
+    "jato": {
+      "f": 7000
+    },
+    "jatra": {
+      "f": 9100
+    },
+    "jatraat": {
+      "f": 8900
+    },
+    "jatraatla": {
+      "f": 8900
+    },
+    "jatraatle": {
+      "f": 8900
+    },
+    "jatraatli": {
+      "f": 8900
+    },
+    "jatraatlya": {
+      "f": 8900
+    },
+    "jatrabhar": {
+      "f": 8900
+    },
+    "jatracha": {
+      "f": 8900
+    },
+    "jatrache": {
+      "f": 8900
+    },
+    "jatrachi": {
+      "f": 8900
+    },
+    "jatrachya": {
+      "f": 8900
+    },
+    "jatrahun": {
+      "f": 8900
+    },
+    "jatrakade": {
+      "f": 8900
+    },
+    "jatrala": {
+      "f": 8900
+    },
+    "jatrana": {
+      "f": 8900
+    },
+    "jatrat": {
+      "f": 8900
+    },
+    "jatravar": {
+      "f": 8900
+    },
+    "jau": {
+      "f": 7000
+    },
+    "jaun": {
+      "f": 7100
+    },
+    "jauy": {
+      "f": 7020
+    },
+    "jawal": {
+      "f": 9200
+    },
+    "je": {
+      "f": 8950
+    },
+    "jeebh": {
+      "f": 9000
+    },
+    "jeebhat": {
+      "f": 8800
+    },
+    "jeebhatla": {
+      "f": 8800
+    },
+    "jeebhatle": {
+      "f": 8800
+    },
+    "jeebhatli": {
+      "f": 8800
+    },
+    "jeebhatlya": {
+      "f": 8800
+    },
+    "jeebhbhar": {
+      "f": 8800
+    },
+    "jeebhcha": {
+      "f": 8800
+    },
+    "jeebhche": {
+      "f": 8800
+    },
+    "jeebhchi": {
+      "f": 8800
+    },
+    "jeebhchya": {
+      "f": 8800
+    },
+    "jeebhhun": {
+      "f": 8800
+    },
+    "jeebhkade": {
+      "f": 8800
+    },
+    "jeebhla": {
+      "f": 8800
+    },
+    "jeebhna": {
+      "f": 8800
+    },
+    "jeebht": {
+      "f": 8800
+    },
+    "jeebhvar": {
+      "f": 8800
+    },
+    "jeere": {
+      "f": 9000
+    },
+    "jeereat": {
+      "f": 8800
+    },
+    "jeereatla": {
+      "f": 8800
+    },
+    "jeereatle": {
+      "f": 8800
+    },
+    "jeereatli": {
+      "f": 8800
+    },
+    "jeereatlya": {
+      "f": 8800
+    },
+    "jeerebhar": {
+      "f": 8800
+    },
+    "jeerecha": {
+      "f": 8800
+    },
+    "jeereche": {
+      "f": 8800
+    },
+    "jeerechi": {
+      "f": 8800
+    },
+    "jeerechya": {
+      "f": 8800
+    },
+    "jeerehun": {
+      "f": 8800
+    },
+    "jeerekade": {
+      "f": 8800
+    },
+    "jeerela": {
+      "f": 8800
+    },
+    "jeerena": {
+      "f": 8800
+    },
+    "jeeret": {
+      "f": 8800
+    },
+    "jeerevar": {
+      "f": 8800
+    },
+    "jevan": {
+      "f": 7800
+    },
+    "jevanat": {
+      "f": 9300
+    },
+    "jevanatla": {
+      "f": 9300
+    },
+    "jevanatle": {
+      "f": 9300
+    },
+    "jevanatli": {
+      "f": 9300
+    },
+    "jevanatlya": {
+      "f": 9300
+    },
+    "jevanbhar": {
+      "f": 9300
+    },
+    "jevancha": {
+      "f": 9300
+    },
+    "jevanche": {
+      "f": 9300
+    },
+    "jevanchi": {
+      "f": 9300
+    },
+    "jevanchya": {
+      "f": 9300
+    },
+    "jevanhun": {
+      "f": 9300
+    },
+    "jevankade": {
+      "f": 9300
+    },
+    "jevanla": {
+      "f": 9300
+    },
+    "jevanna": {
+      "f": 9300
+    },
+    "jevant": {
+      "f": 6900
+    },
+    "jevanthan": {
+      "f": 8700
+    },
+    "jevanvar": {
+      "f": 9300
+    },
+    "jhala": {
+      "f": 9300
+    },
+    "jhale": {
+      "f": 9150
+    },
+    "jhali": {
+      "f": 9200
+    },
+    "jhop": {
+      "f": 9100
+    },
+    "jhopat": {
+      "f": 9000
+    },
+    "jhopatana": {
+      "f": 9000
+    },
+    "jhopaycha": {
+      "f": 9000
+    },
+    "jhopayche": {
+      "f": 9000
+    },
+    "jhopaychi": {
+      "f": 9000
+    },
+    "jhopla": {
+      "f": 9100
+    },
+    "jhople": {
+      "f": 9100
+    },
+    "jhopli": {
+      "f": 9100
+    },
+    "jhoplo": {
+      "f": 9000
+    },
+    "jhopnar": {
+      "f": 8900
+    },
+    "jhopne": {
+      "f": 9000
+    },
+    "jhopta": {
+      "f": 9000
+    },
+    "jhopte": {
+      "f": 8900
+    },
+    "jhopto": {
+      "f": 8900
+    },
+    "jhopun": {
+      "f": 8800
+    },
+    "ji": {
+      "f": 8950
+    },
+    "jilha": {
+      "f": 9000
+    },
+    "jilhaat": {
+      "f": 8800
+    },
+    "jilhaatla": {
+      "f": 8800
+    },
+    "jilhaatle": {
+      "f": 8800
+    },
+    "jilhaatli": {
+      "f": 8800
+    },
+    "jilhaatlya": {
+      "f": 8800
+    },
+    "jilhabhar": {
+      "f": 8800
+    },
+    "jilhacha": {
+      "f": 8800
+    },
+    "jilhache": {
+      "f": 8800
+    },
+    "jilhachi": {
+      "f": 8800
+    },
+    "jilhachya": {
+      "f": 8800
+    },
+    "jilhahun": {
+      "f": 8800
+    },
+    "jilhakade": {
+      "f": 8800
+    },
+    "jilhala": {
+      "f": 8800
+    },
+    "jilhana": {
+      "f": 8800
+    },
+    "jilhat": {
+      "f": 8800
+    },
+    "jilhavar": {
+      "f": 8800
+    },
+    "jinga": {
+      "f": 8900
+    },
+    "jingaat": {
+      "f": 8700
+    },
+    "jingaatla": {
+      "f": 8700
+    },
+    "jingaatle": {
+      "f": 8700
+    },
+    "jingaatli": {
+      "f": 8700
+    },
+    "jingaatlya": {
+      "f": 8700
+    },
+    "jingabhar": {
+      "f": 8700
+    },
+    "jingacha": {
+      "f": 8700
+    },
+    "jingache": {
+      "f": 8700
+    },
+    "jingachi": {
+      "f": 8700
+    },
+    "jingachya": {
+      "f": 8700
+    },
+    "jingahun": {
+      "f": 8700
+    },
+    "jingakade": {
+      "f": 8700
+    },
+    "jingala": {
+      "f": 8700
+    },
+    "jingana": {
+      "f": 8700
+    },
+    "jingat": {
+      "f": 8700
+    },
+    "jingavar": {
+      "f": 8700
+    },
+    "jink": {
+      "f": 7200
+    },
+    "jinkat": {
+      "f": 9000
+    },
+    "jinkatana": {
+      "f": 9000
+    },
+    "jinkave": {
+      "f": 6600
+    },
+    "jinkaycha": {
+      "f": 6480
+    },
+    "jinkayche": {
+      "f": 6500
+    },
+    "jinkaychi": {
+      "f": 6500
+    },
+    "jinkil": {
+      "f": 6450
+    },
+    "jinkla": {
+      "f": 6500
+    },
+    "jinkle": {
+      "f": 6520
+    },
+    "jinkli": {
+      "f": 6520
+    },
+    "jinklo": {
+      "f": 6550
+    },
+    "jinklya": {
+      "f": 6600
+    },
+    "jinknar": {
+      "f": 6500
+    },
+    "jinkne": {
+      "f": 9000
+    },
+    "jinkrat": {
+      "f": 6400
+    },
+    "jinkratana": {
+      "f": 6550
+    },
+    "jinkta": {
+      "f": 6520
+    },
+    "jinktat": {
+      "f": 6550
+    },
+    "jinkte": {
+      "f": 6500
+    },
+    "jinkto": {
+      "f": 6500
+    },
+    "jinku": {
+      "f": 6500
+    },
+    "jinkun": {
+      "f": 6600
+    },
+    "jinkuy": {
+      "f": 6520
+    },
+    "jo": {
+      "f": 9000
+    },
+    "jod": {
+      "f": 8900
+    },
+    "jodat": {
+      "f": 8800
+    },
+    "jodatana": {
+      "f": 8800
+    },
+    "jodaycha": {
+      "f": 8800
+    },
+    "jodayche": {
+      "f": 8800
+    },
+    "jodaychi": {
+      "f": 8800
+    },
+    "jodla": {
+      "f": 8800
+    },
+    "jodle": {
+      "f": 8800
+    },
+    "jodli": {
+      "f": 8800
+    },
+    "jodlo": {
+      "f": 8800
+    },
+    "jodnar": {
+      "f": 8800
+    },
+    "jodne": {
+      "f": 8800
+    },
+    "jodta": {
+      "f": 8800
+    },
+    "jodte": {
+      "f": 8800
+    },
+    "jodto": {
+      "f": 8800
+    },
+    "jodun": {
+      "f": 8800
+    },
+    "jop": {
+      "f": 8700
+    },
+    "jopat": {
+      "f": 8600
+    },
+    "jopatana": {
+      "f": 8600
+    },
+    "jopaycha": {
+      "f": 8600
+    },
+    "jopayche": {
+      "f": 8600
+    },
+    "jopaychi": {
+      "f": 8600
+    },
+    "jopla": {
+      "f": 8600
+    },
+    "jople": {
+      "f": 8600
+    },
+    "jopli": {
+      "f": 8600
+    },
+    "joplo": {
+      "f": 8600
+    },
+    "jopnar": {
+      "f": 8600
+    },
+    "jopne": {
+      "f": 8600
+    },
+    "jopta": {
+      "f": 8600
+    },
+    "jopte": {
+      "f": 8600
+    },
+    "jopto": {
+      "f": 8600
+    },
+    "jopun": {
+      "f": 8600
+    },
+    "juna": {
+      "f": 9200
+    },
+    "june": {
+      "f": 9200
+    },
+    "juni": {
+      "f": 9200
+    },
+    "jya": {
+      "f": 8900
+    }
+  }
+}

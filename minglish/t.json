@@ -1,0 +1,1579 @@
+{
+  "version": 1.1,
+  "letter": "t",
+  "count": 524,
+  "words": {
+    "taai": {
+      "f": 9300
+    },
+    "taal": {
+      "f": 8900
+    },
+    "taalat": {
+      "f": 8700
+    },
+    "taalatla": {
+      "f": 8700
+    },
+    "taalatle": {
+      "f": 8700
+    },
+    "taalatli": {
+      "f": 8700
+    },
+    "taalatlya": {
+      "f": 8700
+    },
+    "taalbhar": {
+      "f": 8700
+    },
+    "taalcha": {
+      "f": 8700
+    },
+    "taalche": {
+      "f": 8700
+    },
+    "taalchi": {
+      "f": 8700
+    },
+    "taalchya": {
+      "f": 8700
+    },
+    "taalhun": {
+      "f": 8700
+    },
+    "taalkade": {
+      "f": 8700
+    },
+    "taalla": {
+      "f": 8700
+    },
+    "taalna": {
+      "f": 8700
+    },
+    "taalt": {
+      "f": 8700
+    },
+    "taalvar": {
+      "f": 8700
+    },
+    "taara": {
+      "f": 9100
+    },
+    "taaraat": {
+      "f": 8900
+    },
+    "taaraatla": {
+      "f": 8900
+    },
+    "taaraatle": {
+      "f": 8900
+    },
+    "taaraatli": {
+      "f": 8900
+    },
+    "taaraatlya": {
+      "f": 8900
+    },
+    "taarabhar": {
+      "f": 8900
+    },
+    "taaracha": {
+      "f": 8900
+    },
+    "taarache": {
+      "f": 8900
+    },
+    "taarachi": {
+      "f": 8900
+    },
+    "taarachya": {
+      "f": 8900
+    },
+    "taarahun": {
+      "f": 8900
+    },
+    "taarakade": {
+      "f": 8900
+    },
+    "taarala": {
+      "f": 8900
+    },
+    "taarana": {
+      "f": 8900
+    },
+    "taarat": {
+      "f": 8900
+    },
+    "taaravar": {
+      "f": 8900
+    },
+    "taare": {
+      "f": 9000
+    },
+    "tabel": {
+      "f": 9000
+    },
+    "tai": {
+      "f": 9400
+    },
+    "tal": {
+      "f": 8900
+    },
+    "talat": {
+      "f": 8800
+    },
+    "talatana": {
+      "f": 8800
+    },
+    "talathi": {
+      "f": 9000
+    },
+    "talathiat": {
+      "f": 8800
+    },
+    "talathiatla": {
+      "f": 8800
+    },
+    "talathiatle": {
+      "f": 8800
+    },
+    "talathiatli": {
+      "f": 8800
+    },
+    "talathiatlya": {
+      "f": 8800
+    },
+    "talathibhar": {
+      "f": 8800
+    },
+    "talathicha": {
+      "f": 8800
+    },
+    "talathiche": {
+      "f": 8800
+    },
+    "talathichi": {
+      "f": 8800
+    },
+    "talathichya": {
+      "f": 8800
+    },
+    "talathihun": {
+      "f": 8800
+    },
+    "talathikade": {
+      "f": 8800
+    },
+    "talathila": {
+      "f": 8800
+    },
+    "talathina": {
+      "f": 8800
+    },
+    "talathit": {
+      "f": 8800
+    },
+    "talathivar": {
+      "f": 8800
+    },
+    "talaycha": {
+      "f": 8800
+    },
+    "talayche": {
+      "f": 8800
+    },
+    "talaychi": {
+      "f": 8800
+    },
+    "tali": {
+      "f": 8800
+    },
+    "taliat": {
+      "f": 8700
+    },
+    "taliatana": {
+      "f": 8700
+    },
+    "taliaycha": {
+      "f": 8700
+    },
+    "taliayche": {
+      "f": 8700
+    },
+    "taliaychi": {
+      "f": 8700
+    },
+    "talila": {
+      "f": 8700
+    },
+    "talile": {
+      "f": 8700
+    },
+    "talili": {
+      "f": 8700
+    },
+    "talilo": {
+      "f": 8700
+    },
+    "talinar": {
+      "f": 8700
+    },
+    "taline": {
+      "f": 8700
+    },
+    "talita": {
+      "f": 8700
+    },
+    "talite": {
+      "f": 8700
+    },
+    "talito": {
+      "f": 8700
+    },
+    "taliun": {
+      "f": 8700
+    },
+    "talla": {
+      "f": 8800
+    },
+    "talle": {
+      "f": 8800
+    },
+    "talli": {
+      "f": 8800
+    },
+    "tallo": {
+      "f": 8800
+    },
+    "talnar": {
+      "f": 8800
+    },
+    "talne": {
+      "f": 8800
+    },
+    "talta": {
+      "f": 8800
+    },
+    "talte": {
+      "f": 8800
+    },
+    "talto": {
+      "f": 8800
+    },
+    "taluka": {
+      "f": 8900
+    },
+    "talukaat": {
+      "f": 8700
+    },
+    "talukaatla": {
+      "f": 8700
+    },
+    "talukaatle": {
+      "f": 8700
+    },
+    "talukaatli": {
+      "f": 8700
+    },
+    "talukaatlya": {
+      "f": 8700
+    },
+    "talukabhar": {
+      "f": 8700
+    },
+    "talukacha": {
+      "f": 8700
+    },
+    "talukache": {
+      "f": 8700
+    },
+    "talukachi": {
+      "f": 8700
+    },
+    "talukachya": {
+      "f": 8700
+    },
+    "talukahun": {
+      "f": 8700
+    },
+    "talukakade": {
+      "f": 8700
+    },
+    "talukala": {
+      "f": 8700
+    },
+    "talukana": {
+      "f": 8700
+    },
+    "talukat": {
+      "f": 8700
+    },
+    "talukavar": {
+      "f": 8700
+    },
+    "talun": {
+      "f": 8800
+    },
+    "tamatra": {
+      "f": 9100
+    },
+    "tamatraat": {
+      "f": 8900
+    },
+    "tamatraatla": {
+      "f": 8900
+    },
+    "tamatraatle": {
+      "f": 8900
+    },
+    "tamatraatli": {
+      "f": 8900
+    },
+    "tamatraatlya": {
+      "f": 8900
+    },
+    "tamatrabhar": {
+      "f": 8900
+    },
+    "tamatracha": {
+      "f": 8900
+    },
+    "tamatrache": {
+      "f": 8900
+    },
+    "tamatrachi": {
+      "f": 8900
+    },
+    "tamatrachya": {
+      "f": 8900
+    },
+    "tamatrahun": {
+      "f": 8900
+    },
+    "tamatrakade": {
+      "f": 8900
+    },
+    "tamatrala": {
+      "f": 8900
+    },
+    "tamatrana": {
+      "f": 8900
+    },
+    "tamatrat": {
+      "f": 8900
+    },
+    "tamatravar": {
+      "f": 8900
+    },
+    "tantranyan": {
+      "f": 9000
+    },
+    "tantranyanat": {
+      "f": 8800
+    },
+    "tantranyanla": {
+      "f": 8800
+    },
+    "tantranyanna": {
+      "f": 8800
+    },
+    "tantranyant": {
+      "f": 8800
+    },
+    "tapak": {
+      "f": 8600
+    },
+    "tapakat": {
+      "f": 8500
+    },
+    "tapakatana": {
+      "f": 8500
+    },
+    "tapakaycha": {
+      "f": 8500
+    },
+    "tapakayche": {
+      "f": 8500
+    },
+    "tapakaychi": {
+      "f": 8500
+    },
+    "tapakla": {
+      "f": 8500
+    },
+    "tapakle": {
+      "f": 8500
+    },
+    "tapakli": {
+      "f": 8500
+    },
+    "tapaklo": {
+      "f": 8500
+    },
+    "tapaknar": {
+      "f": 8500
+    },
+    "tapakne": {
+      "f": 8500
+    },
+    "tapakta": {
+      "f": 8500
+    },
+    "tapakte": {
+      "f": 8500
+    },
+    "tapakto": {
+      "f": 8500
+    },
+    "tapakun": {
+      "f": 8500
+    },
+    "tapas": {
+      "f": 9000
+    },
+    "tapasat": {
+      "f": 8900
+    },
+    "tapasatana": {
+      "f": 8900
+    },
+    "tapasaycha": {
+      "f": 8900
+    },
+    "tapasayche": {
+      "f": 8900
+    },
+    "tapasaychi": {
+      "f": 8900
+    },
+    "tapasla": {
+      "f": 8900
+    },
+    "tapasle": {
+      "f": 8900
+    },
+    "tapasli": {
+      "f": 8900
+    },
+    "tapaslo": {
+      "f": 8900
+    },
+    "tapasnar": {
+      "f": 8900
+    },
+    "tapasne": {
+      "f": 8900
+    },
+    "tapasta": {
+      "f": 8900
+    },
+    "tapaste": {
+      "f": 8900
+    },
+    "tapasto": {
+      "f": 8900
+    },
+    "tapasun": {
+      "f": 8900
+    },
+    "tar": {
+      "f": 8900
+    },
+    "taral": {
+      "f": 8700
+    },
+    "taralat": {
+      "f": 8600
+    },
+    "taralatana": {
+      "f": 8600
+    },
+    "taralaycha": {
+      "f": 8600
+    },
+    "taralayche": {
+      "f": 8600
+    },
+    "taralaychi": {
+      "f": 8600
+    },
+    "taralla": {
+      "f": 8600
+    },
+    "taralle": {
+      "f": 8600
+    },
+    "taralli": {
+      "f": 8600
+    },
+    "tarallo": {
+      "f": 8600
+    },
+    "taralnar": {
+      "f": 8600
+    },
+    "taralne": {
+      "f": 8600
+    },
+    "taralta": {
+      "f": 8600
+    },
+    "taralte": {
+      "f": 8600
+    },
+    "taralto": {
+      "f": 8600
+    },
+    "taralun": {
+      "f": 8600
+    },
+    "tarat": {
+      "f": 8600
+    },
+    "taratana": {
+      "f": 8600
+    },
+    "taraycha": {
+      "f": 8600
+    },
+    "tarayche": {
+      "f": 8600
+    },
+    "taraychi": {
+      "f": 8600
+    },
+    "tari": {
+      "f": 8700
+    },
+    "tariat": {
+      "f": 8600
+    },
+    "tariatana": {
+      "f": 8600
+    },
+    "tariaycha": {
+      "f": 8600
+    },
+    "tariayche": {
+      "f": 8600
+    },
+    "tariaychi": {
+      "f": 8600
+    },
+    "tarila": {
+      "f": 8600
+    },
+    "tarile": {
+      "f": 8600
+    },
+    "tarili": {
+      "f": 8600
+    },
+    "tarilo": {
+      "f": 8600
+    },
+    "tarinar": {
+      "f": 8600
+    },
+    "tarine": {
+      "f": 8600
+    },
+    "tarita": {
+      "f": 8600
+    },
+    "tarite": {
+      "f": 8600
+    },
+    "tarito": {
+      "f": 8600
+    },
+    "tariun": {
+      "f": 8600
+    },
+    "tarla": {
+      "f": 8600
+    },
+    "tarle": {
+      "f": 8600
+    },
+    "tarli": {
+      "f": 8600
+    },
+    "tarlo": {
+      "f": 8600
+    },
+    "tarnar": {
+      "f": 8600
+    },
+    "tarne": {
+      "f": 8600
+    },
+    "tarta": {
+      "f": 8600
+    },
+    "tarte": {
+      "f": 8600
+    },
+    "tarto": {
+      "f": 8600
+    },
+    "tarun": {
+      "f": 8600
+    },
+    "tass": {
+      "f": 9100
+    },
+    "tast": {
+      "f": 8700
+    },
+    "tastat": {
+      "f": 8600
+    },
+    "tastatana": {
+      "f": 8600
+    },
+    "tastaycha": {
+      "f": 8600
+    },
+    "tastayche": {
+      "f": 8600
+    },
+    "tastaychi": {
+      "f": 8600
+    },
+    "tastla": {
+      "f": 8600
+    },
+    "tastle": {
+      "f": 8600
+    },
+    "tastli": {
+      "f": 8600
+    },
+    "tastlo": {
+      "f": 8600
+    },
+    "tastnar": {
+      "f": 8600
+    },
+    "tastne": {
+      "f": 8600
+    },
+    "tastta": {
+      "f": 8600
+    },
+    "tastte": {
+      "f": 8600
+    },
+    "tastto": {
+      "f": 8600
+    },
+    "tastun": {
+      "f": 8600
+    },
+    "te": {
+      "f": 9050
+    },
+    "teen": {
+      "f": 9400
+    },
+    "teerth": {
+      "f": 9000
+    },
+    "teerthat": {
+      "f": 8800
+    },
+    "teerthatla": {
+      "f": 8800
+    },
+    "teerthatle": {
+      "f": 8800
+    },
+    "teerthatli": {
+      "f": 8800
+    },
+    "teerthatlya": {
+      "f": 8800
+    },
+    "teerthbhar": {
+      "f": 8800
+    },
+    "teerthcha": {
+      "f": 8800
+    },
+    "teerthche": {
+      "f": 8800
+    },
+    "teerthchi": {
+      "f": 8800
+    },
+    "teerthchya": {
+      "f": 8800
+    },
+    "teerthhun": {
+      "f": 8800
+    },
+    "teerthkade": {
+      "f": 8800
+    },
+    "teerthla": {
+      "f": 8800
+    },
+    "teerthna": {
+      "f": 8800
+    },
+    "teertht": {
+      "f": 8800
+    },
+    "teerthvar": {
+      "f": 8800
+    },
+    "thak": {
+      "f": 8900
+    },
+    "thakat": {
+      "f": 8800
+    },
+    "thakatana": {
+      "f": 8800
+    },
+    "thakaycha": {
+      "f": 8800
+    },
+    "thakayche": {
+      "f": 8800
+    },
+    "thakaychi": {
+      "f": 8800
+    },
+    "thakla": {
+      "f": 8800
+    },
+    "thakle": {
+      "f": 8800
+    },
+    "thakli": {
+      "f": 8800
+    },
+    "thaklo": {
+      "f": 8800
+    },
+    "thaknar": {
+      "f": 8800
+    },
+    "thakne": {
+      "f": 8800
+    },
+    "thakta": {
+      "f": 8800
+    },
+    "thakte": {
+      "f": 8800
+    },
+    "thakto": {
+      "f": 8800
+    },
+    "thakun": {
+      "f": 8800
+    },
+    "thamb": {
+      "f": 7200
+    },
+    "thambat": {
+      "f": 9100
+    },
+    "thambatana": {
+      "f": 9100
+    },
+    "thambave": {
+      "f": 6600
+    },
+    "thambaycha": {
+      "f": 6480
+    },
+    "thambayche": {
+      "f": 6500
+    },
+    "thambaychi": {
+      "f": 6500
+    },
+    "thambil": {
+      "f": 6450
+    },
+    "thambla": {
+      "f": 6500
+    },
+    "thamble": {
+      "f": 6520
+    },
+    "thambli": {
+      "f": 6520
+    },
+    "thamblo": {
+      "f": 6550
+    },
+    "thamblya": {
+      "f": 6600
+    },
+    "thambnar": {
+      "f": 6500
+    },
+    "thambne": {
+      "f": 9100
+    },
+    "thambrat": {
+      "f": 6400
+    },
+    "thambratana": {
+      "f": 6550
+    },
+    "thambta": {
+      "f": 6520
+    },
+    "thambtat": {
+      "f": 6550
+    },
+    "thambte": {
+      "f": 6500
+    },
+    "thambto": {
+      "f": 6500
+    },
+    "thambu": {
+      "f": 6500
+    },
+    "thambun": {
+      "f": 6600
+    },
+    "thambuy": {
+      "f": 6520
+    },
+    "thanda": {
+      "f": 9200
+    },
+    "thandaat": {
+      "f": 9000
+    },
+    "thandaatla": {
+      "f": 9000
+    },
+    "thandaatle": {
+      "f": 9000
+    },
+    "thandaatli": {
+      "f": 9000
+    },
+    "thandaatlya": {
+      "f": 9000
+    },
+    "thandabhar": {
+      "f": 9000
+    },
+    "thandacha": {
+      "f": 9000
+    },
+    "thandache": {
+      "f": 9000
+    },
+    "thandachi": {
+      "f": 9000
+    },
+    "thandachya": {
+      "f": 9000
+    },
+    "thandahun": {
+      "f": 9000
+    },
+    "thandakade": {
+      "f": 9000
+    },
+    "thandala": {
+      "f": 9000
+    },
+    "thandana": {
+      "f": 9000
+    },
+    "thandat": {
+      "f": 9000
+    },
+    "thandavar": {
+      "f": 9000
+    },
+    "thandi": {
+      "f": 9200
+    },
+    "thandiat": {
+      "f": 9000
+    },
+    "thandiatla": {
+      "f": 9000
+    },
+    "thandiatle": {
+      "f": 9000
+    },
+    "thandiatli": {
+      "f": 9000
+    },
+    "thandiatlya": {
+      "f": 9000
+    },
+    "thandibhar": {
+      "f": 9000
+    },
+    "thandicha": {
+      "f": 9000
+    },
+    "thandiche": {
+      "f": 9000
+    },
+    "thandichi": {
+      "f": 9000
+    },
+    "thandichya": {
+      "f": 9000
+    },
+    "thandihun": {
+      "f": 9000
+    },
+    "thandikade": {
+      "f": 9000
+    },
+    "thandila": {
+      "f": 9000
+    },
+    "thandina": {
+      "f": 9000
+    },
+    "thandit": {
+      "f": 9000
+    },
+    "thandivar": {
+      "f": 9000
+    },
+    "thev": {
+      "f": 7300
+    },
+    "thevat": {
+      "f": 9000
+    },
+    "thevatana": {
+      "f": 9000
+    },
+    "thevave": {
+      "f": 6700
+    },
+    "thevaycha": {
+      "f": 6580
+    },
+    "thevayche": {
+      "f": 6600
+    },
+    "thevaychi": {
+      "f": 6600
+    },
+    "thevil": {
+      "f": 6550
+    },
+    "thevla": {
+      "f": 6600
+    },
+    "thevle": {
+      "f": 6620
+    },
+    "thevli": {
+      "f": 6620
+    },
+    "thevlo": {
+      "f": 6650
+    },
+    "thevlya": {
+      "f": 6700
+    },
+    "thevnar": {
+      "f": 6600
+    },
+    "thevne": {
+      "f": 9000
+    },
+    "thevrat": {
+      "f": 6500
+    },
+    "thevratana": {
+      "f": 6650
+    },
+    "thevta": {
+      "f": 6620
+    },
+    "thevtat": {
+      "f": 6650
+    },
+    "thevte": {
+      "f": 6600
+    },
+    "thevto": {
+      "f": 6600
+    },
+    "thevu": {
+      "f": 6600
+    },
+    "thevun": {
+      "f": 6700
+    },
+    "thevuy": {
+      "f": 6620
+    },
+    "this": {
+      "f": 9000
+    },
+    "thobad": {
+      "f": 8600
+    },
+    "thobadat": {
+      "f": 8500
+    },
+    "thobadatana": {
+      "f": 8500
+    },
+    "thobadaycha": {
+      "f": 8500
+    },
+    "thobadayche": {
+      "f": 8500
+    },
+    "thobadaychi": {
+      "f": 8500
+    },
+    "thobadla": {
+      "f": 8500
+    },
+    "thobadle": {
+      "f": 8500
+    },
+    "thobadli": {
+      "f": 8500
+    },
+    "thobadlo": {
+      "f": 8500
+    },
+    "thobadnar": {
+      "f": 8500
+    },
+    "thobadne": {
+      "f": 8500
+    },
+    "thobadta": {
+      "f": 8500
+    },
+    "thobadte": {
+      "f": 8500
+    },
+    "thobadto": {
+      "f": 8500
+    },
+    "thobadun": {
+      "f": 8500
+    },
+    "thoda": {
+      "f": 9200
+    },
+    "thode": {
+      "f": 9200
+    },
+    "thodi": {
+      "f": 9200
+    },
+    "thok": {
+      "f": 8800
+    },
+    "thokat": {
+      "f": 8700
+    },
+    "thokatana": {
+      "f": 8700
+    },
+    "thokaycha": {
+      "f": 8700
+    },
+    "thokayche": {
+      "f": 8700
+    },
+    "thokaychi": {
+      "f": 8700
+    },
+    "thokla": {
+      "f": 8700
+    },
+    "thokle": {
+      "f": 8700
+    },
+    "thokli": {
+      "f": 8700
+    },
+    "thoklo": {
+      "f": 8700
+    },
+    "thoknar": {
+      "f": 8700
+    },
+    "thokne": {
+      "f": 8700
+    },
+    "thokta": {
+      "f": 8700
+    },
+    "thokte": {
+      "f": 8700
+    },
+    "thokto": {
+      "f": 8700
+    },
+    "thokun": {
+      "f": 8700
+    },
+    "thunk": {
+      "f": 8600
+    },
+    "thunkat": {
+      "f": 8500
+    },
+    "thunkatana": {
+      "f": 8500
+    },
+    "thunkaycha": {
+      "f": 8500
+    },
+    "thunkayche": {
+      "f": 8500
+    },
+    "thunkaychi": {
+      "f": 8500
+    },
+    "thunkla": {
+      "f": 8500
+    },
+    "thunkle": {
+      "f": 8500
+    },
+    "thunkli": {
+      "f": 8500
+    },
+    "thunklo": {
+      "f": 8500
+    },
+    "thunknar": {
+      "f": 8500
+    },
+    "thunkne": {
+      "f": 8500
+    },
+    "thunkta": {
+      "f": 8500
+    },
+    "thunkte": {
+      "f": 8500
+    },
+    "thunkto": {
+      "f": 8500
+    },
+    "thunkun": {
+      "f": 8500
+    },
+    "ti": {
+      "f": 9100
+    },
+    "ticha": {
+      "f": 8900
+    },
+    "tiche": {
+      "f": 8900
+    },
+    "tichi": {
+      "f": 8900
+    },
+    "tikde": {
+      "f": 9300
+    },
+    "tila": {
+      "f": 8200
+    },
+    "tithe": {
+      "f": 9300
+    },
+    "to": {
+      "f": 9200
+    },
+    "tod": {
+      "f": 8900
+    },
+    "todat": {
+      "f": 8800
+    },
+    "todatana": {
+      "f": 8800
+    },
+    "todaycha": {
+      "f": 8800
+    },
+    "todayche": {
+      "f": 8800
+    },
+    "todaychi": {
+      "f": 8800
+    },
+    "todla": {
+      "f": 8800
+    },
+    "todle": {
+      "f": 8800
+    },
+    "todli": {
+      "f": 8800
+    },
+    "todlo": {
+      "f": 8800
+    },
+    "todnar": {
+      "f": 8800
+    },
+    "todne": {
+      "f": 8800
+    },
+    "todta": {
+      "f": 8800
+    },
+    "todte": {
+      "f": 8800
+    },
+    "todto": {
+      "f": 8800
+    },
+    "todun": {
+      "f": 8800
+    },
+    "tond": {
+      "f": 9200
+    },
+    "tondat": {
+      "f": 9000
+    },
+    "tondatla": {
+      "f": 9000
+    },
+    "tondatle": {
+      "f": 9000
+    },
+    "tondatli": {
+      "f": 9000
+    },
+    "tondatlya": {
+      "f": 9000
+    },
+    "tondbhar": {
+      "f": 9000
+    },
+    "tondcha": {
+      "f": 9000
+    },
+    "tondche": {
+      "f": 9000
+    },
+    "tondchi": {
+      "f": 9000
+    },
+    "tondchya": {
+      "f": 9000
+    },
+    "tondhun": {
+      "f": 9000
+    },
+    "tondkade": {
+      "f": 9000
+    },
+    "tondla": {
+      "f": 9000
+    },
+    "tondna": {
+      "f": 9000
+    },
+    "tondt": {
+      "f": 9000
+    },
+    "tondvar": {
+      "f": 9000
+    },
+    "tri": {
+      "f": 9200
+    },
+    "tsat": {
+      "f": 8500
+    },
+    "tsatat": {
+      "f": 8400
+    },
+    "tsatatana": {
+      "f": 8400
+    },
+    "tsataycha": {
+      "f": 8400
+    },
+    "tsatayche": {
+      "f": 8400
+    },
+    "tsataychi": {
+      "f": 8400
+    },
+    "tsatla": {
+      "f": 8400
+    },
+    "tsatle": {
+      "f": 8400
+    },
+    "tsatli": {
+      "f": 8400
+    },
+    "tsatlo": {
+      "f": 8400
+    },
+    "tsatnar": {
+      "f": 8400
+    },
+    "tsatne": {
+      "f": 8400
+    },
+    "tsatta": {
+      "f": 8400
+    },
+    "tsatte": {
+      "f": 8400
+    },
+    "tsatto": {
+      "f": 8400
+    },
+    "tsatun": {
+      "f": 8400
+    },
+    "tujha": {
+      "f": 7700
+    },
+    "tujhe": {
+      "f": 7600
+    },
+    "tujhi": {
+      "f": 7650
+    },
+    "tula": {
+      "f": 8400
+    },
+    "tumcha": {
+      "f": 7400
+    },
+    "tumche": {
+      "f": 9000
+    },
+    "tumchi": {
+      "f": 9000
+    },
+    "tumha": {
+      "f": 7400
+    },
+    "tumhala": {
+      "f": 9100
+    },
+    "tumhi": {
+      "f": 7700
+    },
+    "tup": {
+      "f": 9000
+    },
+    "tupat": {
+      "f": 8800
+    },
+    "tupatla": {
+      "f": 8800
+    },
+    "tupatle": {
+      "f": 8800
+    },
+    "tupatli": {
+      "f": 8800
+    },
+    "tupatlya": {
+      "f": 8800
+    },
+    "tupbhar": {
+      "f": 8800
+    },
+    "tupcha": {
+      "f": 8800
+    },
+    "tupche": {
+      "f": 8800
+    },
+    "tupchi": {
+      "f": 8800
+    },
+    "tupchya": {
+      "f": 8800
+    },
+    "tuphun": {
+      "f": 8800
+    },
+    "tupkade": {
+      "f": 8800
+    },
+    "tupla": {
+      "f": 8800
+    },
+    "tupna": {
+      "f": 8800
+    },
+    "tupt": {
+      "f": 8800
+    },
+    "tupvar": {
+      "f": 8800
+    },
+    "tuza": {
+      "f": 9100
+    },
+    "tuze": {
+      "f": 9100
+    },
+    "tuzi": {
+      "f": 9100
+    },
+    "twacha": {
+      "f": 8900
+    },
+    "twachaat": {
+      "f": 8700
+    },
+    "twachaatla": {
+      "f": 8700
+    },
+    "twachaatle": {
+      "f": 8700
+    },
+    "twachaatli": {
+      "f": 8700
+    },
+    "twachaatlya": {
+      "f": 8700
+    },
+    "twachabhar": {
+      "f": 8700
+    },
+    "twachacha": {
+      "f": 8700
+    },
+    "twachache": {
+      "f": 8700
+    },
+    "twachachi": {
+      "f": 8700
+    },
+    "twachachya": {
+      "f": 8700
+    },
+    "twachahun": {
+      "f": 8700
+    },
+    "twachakade": {
+      "f": 8700
+    },
+    "twachala": {
+      "f": 8700
+    },
+    "twachana": {
+      "f": 8700
+    },
+    "twachat": {
+      "f": 8700
+    },
+    "twachavar": {
+      "f": 8700
+    },
+    "tya": {
+      "f": 9000
+    },
+    "tyacha": {
+      "f": 8900
+    },
+    "tyache": {
+      "f": 8900
+    },
+    "tyachi": {
+      "f": 8900
+    },
+    "tyala": {
+      "f": 8300
+    },
+    "tyamule": {
+      "f": 9200
+    },
+    "tyana": {
+      "f": 9000
+    },
+    "tyancha": {
+      "f": 8800
+    },
+    "tyanche": {
+      "f": 8800
+    },
+    "tyanchi": {
+      "f": 8800
+    },
+    "tyohar": {
+      "f": 9100
+    },
+    "tyoharat": {
+      "f": 8900
+    },
+    "tyoharatla": {
+      "f": 8900
+    },
+    "tyoharatle": {
+      "f": 8900
+    },
+    "tyoharatli": {
+      "f": 8900
+    },
+    "tyoharatlya": {
+      "f": 8900
+    },
+    "tyoharbhar": {
+      "f": 8900
+    },
+    "tyoharcha": {
+      "f": 8900
+    },
+    "tyoharche": {
+      "f": 8900
+    },
+    "tyoharchi": {
+      "f": 8900
+    },
+    "tyoharchya": {
+      "f": 8900
+    },
+    "tyoharhun": {
+      "f": 8900
+    },
+    "tyoharkade": {
+      "f": 8900
+    },
+    "tyoharla": {
+      "f": 8900
+    },
+    "tyoharna": {
+      "f": 8900
+    },
+    "tyohart": {
+      "f": 8900
+    },
+    "tyoharvar": {
+      "f": 8900
+    }
+  }
+}

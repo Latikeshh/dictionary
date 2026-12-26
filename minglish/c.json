@@ -1,0 +1,1114 @@
+{
+  "version": 1.1,
+  "letter": "c",
+  "count": 369,
+  "words": {
+    "chaar": {
+      "f": 9400
+    },
+    "chadh": {
+      "f": 9000
+    },
+    "chadhat": {
+      "f": 8900
+    },
+    "chadhatana": {
+      "f": 8900
+    },
+    "chadhaycha": {
+      "f": 8900
+    },
+    "chadhayche": {
+      "f": 8900
+    },
+    "chadhaychi": {
+      "f": 8900
+    },
+    "chadhla": {
+      "f": 8900
+    },
+    "chadhle": {
+      "f": 8900
+    },
+    "chadhli": {
+      "f": 8900
+    },
+    "chadhlo": {
+      "f": 8900
+    },
+    "chadhnar": {
+      "f": 8900
+    },
+    "chadhne": {
+      "f": 8900
+    },
+    "chadhta": {
+      "f": 8900
+    },
+    "chadhte": {
+      "f": 8900
+    },
+    "chadhto": {
+      "f": 8900
+    },
+    "chadhun": {
+      "f": 8900
+    },
+    "chaha": {
+      "f": 7900
+    },
+    "chahaat": {
+      "f": 9200
+    },
+    "chahaatla": {
+      "f": 9200
+    },
+    "chahaatle": {
+      "f": 9200
+    },
+    "chahaatli": {
+      "f": 9200
+    },
+    "chahaatlya": {
+      "f": 9200
+    },
+    "chahabhar": {
+      "f": 9200
+    },
+    "chahacha": {
+      "f": 9200
+    },
+    "chahache": {
+      "f": 9200
+    },
+    "chahachi": {
+      "f": 9200
+    },
+    "chahachya": {
+      "f": 9200
+    },
+    "chahahun": {
+      "f": 9200
+    },
+    "chahakade": {
+      "f": 9200
+    },
+    "chahala": {
+      "f": 9200
+    },
+    "chahana": {
+      "f": 9200
+    },
+    "chahapani": {
+      "f": 8900
+    },
+    "chahat": {
+      "f": 9200
+    },
+    "chahavar": {
+      "f": 9200
+    },
+    "chal": {
+      "f": 7300
+    },
+    "chalana": {
+      "f": 8900
+    },
+    "chalanaat": {
+      "f": 8700
+    },
+    "chalanaatla": {
+      "f": 8700
+    },
+    "chalanaatle": {
+      "f": 8700
+    },
+    "chalanaatli": {
+      "f": 8700
+    },
+    "chalanaatlya": {
+      "f": 8700
+    },
+    "chalanabhar": {
+      "f": 8700
+    },
+    "chalanacha": {
+      "f": 8700
+    },
+    "chalanache": {
+      "f": 8700
+    },
+    "chalanachi": {
+      "f": 8700
+    },
+    "chalanachya": {
+      "f": 8700
+    },
+    "chalanahun": {
+      "f": 8700
+    },
+    "chalanakade": {
+      "f": 8700
+    },
+    "chalanala": {
+      "f": 8700
+    },
+    "chalanana": {
+      "f": 8700
+    },
+    "chalanat": {
+      "f": 8700
+    },
+    "chalanavar": {
+      "f": 8700
+    },
+    "chalat": {
+      "f": 9100
+    },
+    "chalatana": {
+      "f": 9100
+    },
+    "chalave": {
+      "f": 6700
+    },
+    "chalaycha": {
+      "f": 6580
+    },
+    "chalayche": {
+      "f": 6600
+    },
+    "chalaychi": {
+      "f": 6600
+    },
+    "chalil": {
+      "f": 6550
+    },
+    "chalis": {
+      "f": 8900
+    },
+    "challa": {
+      "f": 6600
+    },
+    "challe": {
+      "f": 6620
+    },
+    "challi": {
+      "f": 6620
+    },
+    "challo": {
+      "f": 6650
+    },
+    "challya": {
+      "f": 6700
+    },
+    "chalnar": {
+      "f": 6600
+    },
+    "chalne": {
+      "f": 9100
+    },
+    "chalrat": {
+      "f": 6500
+    },
+    "chalratana": {
+      "f": 6650
+    },
+    "chalta": {
+      "f": 6620
+    },
+    "chaltat": {
+      "f": 6650
+    },
+    "chalte": {
+      "f": 6600
+    },
+    "chalto": {
+      "f": 6600
+    },
+    "chalu": {
+      "f": 6600
+    },
+    "chaluat": {
+      "f": 9200
+    },
+    "chaluatana": {
+      "f": 9200
+    },
+    "chaluaycha": {
+      "f": 9200
+    },
+    "chaluayche": {
+      "f": 9200
+    },
+    "chaluaychi": {
+      "f": 9200
+    },
+    "chalula": {
+      "f": 9200
+    },
+    "chalule": {
+      "f": 9200
+    },
+    "chaluli": {
+      "f": 9200
+    },
+    "chalulo": {
+      "f": 9200
+    },
+    "chalun": {
+      "f": 6700
+    },
+    "chalunar": {
+      "f": 9200
+    },
+    "chalune": {
+      "f": 9200
+    },
+    "chaluta": {
+      "f": 9200
+    },
+    "chalute": {
+      "f": 9200
+    },
+    "chaluto": {
+      "f": 9200
+    },
+    "chaluun": {
+      "f": 9200
+    },
+    "chaluy": {
+      "f": 6620
+    },
+    "chand": {
+      "f": 7100
+    },
+    "chandoba": {
+      "f": 9100
+    },
+    "chandra": {
+      "f": 9100
+    },
+    "chandraat": {
+      "f": 8900
+    },
+    "chandraatla": {
+      "f": 8900
+    },
+    "chandraatle": {
+      "f": 8900
+    },
+    "chandraatli": {
+      "f": 8900
+    },
+    "chandraatlya": {
+      "f": 8900
+    },
+    "chandrabhar": {
+      "f": 8900
+    },
+    "chandracha": {
+      "f": 8900
+    },
+    "chandrache": {
+      "f": 8900
+    },
+    "chandrachi": {
+      "f": 8900
+    },
+    "chandrachya": {
+      "f": 8900
+    },
+    "chandrahun": {
+      "f": 8900
+    },
+    "chandrakade": {
+      "f": 8900
+    },
+    "chandrala": {
+      "f": 8900
+    },
+    "chandrana": {
+      "f": 8900
+    },
+    "chandrat": {
+      "f": 8900
+    },
+    "chandravar": {
+      "f": 8900
+    },
+    "chandt": {
+      "f": 6200
+    },
+    "changla": {
+      "f": 9400
+    },
+    "changle": {
+      "f": 9400
+    },
+    "changli": {
+      "f": 9400
+    },
+    "chapati": {
+      "f": 9300
+    },
+    "chappal": {
+      "f": 9100
+    },
+    "chasma": {
+      "f": 9000
+    },
+    "chav": {
+      "f": 8800
+    },
+    "chavat": {
+      "f": 8700
+    },
+    "chavatana": {
+      "f": 8700
+    },
+    "chavaycha": {
+      "f": 8700
+    },
+    "chavayche": {
+      "f": 8700
+    },
+    "chavaychi": {
+      "f": 8700
+    },
+    "chavla": {
+      "f": 8700
+    },
+    "chavle": {
+      "f": 8700
+    },
+    "chavli": {
+      "f": 8700
+    },
+    "chavlo": {
+      "f": 8700
+    },
+    "chavnar": {
+      "f": 8700
+    },
+    "chavne": {
+      "f": 8700
+    },
+    "chavta": {
+      "f": 8700
+    },
+    "chavte": {
+      "f": 8700
+    },
+    "chavto": {
+      "f": 8700
+    },
+    "chavun": {
+      "f": 8700
+    },
+    "cheed": {
+      "f": 8800
+    },
+    "cheedat": {
+      "f": 8700
+    },
+    "cheedatana": {
+      "f": 8700
+    },
+    "cheedaycha": {
+      "f": 8700
+    },
+    "cheedayche": {
+      "f": 8700
+    },
+    "cheedaychi": {
+      "f": 8700
+    },
+    "cheedla": {
+      "f": 8700
+    },
+    "cheedle": {
+      "f": 8700
+    },
+    "cheedli": {
+      "f": 8700
+    },
+    "cheedlo": {
+      "f": 8700
+    },
+    "cheednar": {
+      "f": 8700
+    },
+    "cheedne": {
+      "f": 8700
+    },
+    "cheedta": {
+      "f": 8700
+    },
+    "cheedte": {
+      "f": 8700
+    },
+    "cheedto": {
+      "f": 8700
+    },
+    "cheedun": {
+      "f": 8700
+    },
+    "chep": {
+      "f": 8700
+    },
+    "chepat": {
+      "f": 8600
+    },
+    "chepatana": {
+      "f": 8600
+    },
+    "chepaycha": {
+      "f": 8600
+    },
+    "chepayche": {
+      "f": 8600
+    },
+    "chepaychi": {
+      "f": 8600
+    },
+    "chepla": {
+      "f": 8600
+    },
+    "cheple": {
+      "f": 8600
+    },
+    "chepli": {
+      "f": 8600
+    },
+    "cheplo": {
+      "f": 8600
+    },
+    "chepnar": {
+      "f": 8600
+    },
+    "chepne": {
+      "f": 8600
+    },
+    "chepta": {
+      "f": 8600
+    },
+    "chepte": {
+      "f": 8600
+    },
+    "chepto": {
+      "f": 8600
+    },
+    "chepun": {
+      "f": 8600
+    },
+    "chhal": {
+      "f": 8700
+    },
+    "chhalat": {
+      "f": 8500
+    },
+    "chhalatla": {
+      "f": 8500
+    },
+    "chhalatle": {
+      "f": 8500
+    },
+    "chhalatli": {
+      "f": 8500
+    },
+    "chhalatlya": {
+      "f": 8500
+    },
+    "chhalbhar": {
+      "f": 8500
+    },
+    "chhalcha": {
+      "f": 8500
+    },
+    "chhalche": {
+      "f": 8500
+    },
+    "chhalchi": {
+      "f": 8500
+    },
+    "chhalchya": {
+      "f": 8500
+    },
+    "chhalhun": {
+      "f": 8500
+    },
+    "chhalkade": {
+      "f": 8500
+    },
+    "chhalla": {
+      "f": 8500
+    },
+    "chhalna": {
+      "f": 8500
+    },
+    "chhalt": {
+      "f": 8500
+    },
+    "chhalvar": {
+      "f": 8500
+    },
+    "chhan": {
+      "f": 9400
+    },
+    "chhap": {
+      "f": 8900
+    },
+    "chhapat": {
+      "f": 8800
+    },
+    "chhapatana": {
+      "f": 8800
+    },
+    "chhapaycha": {
+      "f": 8800
+    },
+    "chhapayche": {
+      "f": 8800
+    },
+    "chhapaychi": {
+      "f": 8800
+    },
+    "chhapla": {
+      "f": 8800
+    },
+    "chhaple": {
+      "f": 8800
+    },
+    "chhapli": {
+      "f": 8800
+    },
+    "chhaplo": {
+      "f": 8800
+    },
+    "chhapnar": {
+      "f": 8800
+    },
+    "chhapne": {
+      "f": 8800
+    },
+    "chhapta": {
+      "f": 8800
+    },
+    "chhapte": {
+      "f": 8800
+    },
+    "chhapto": {
+      "f": 8800
+    },
+    "chhapun": {
+      "f": 8800
+    },
+    "chhat": {
+      "f": 7000
+    },
+    "chhatat": {
+      "f": 8700
+    },
+    "chhatatla": {
+      "f": 8700
+    },
+    "chhatatle": {
+      "f": 8700
+    },
+    "chhatatli": {
+      "f": 8700
+    },
+    "chhatatlya": {
+      "f": 8700
+    },
+    "chhatbhar": {
+      "f": 8700
+    },
+    "chhatcha": {
+      "f": 8700
+    },
+    "chhatche": {
+      "f": 8700
+    },
+    "chhatchi": {
+      "f": 8700
+    },
+    "chhatchya": {
+      "f": 8700
+    },
+    "chhathun": {
+      "f": 8700
+    },
+    "chhati": {
+      "f": 9000
+    },
+    "chhatiat": {
+      "f": 8800
+    },
+    "chhatiatla": {
+      "f": 8800
+    },
+    "chhatiatle": {
+      "f": 8800
+    },
+    "chhatiatli": {
+      "f": 8800
+    },
+    "chhatiatlya": {
+      "f": 8800
+    },
+    "chhatibhar": {
+      "f": 8800
+    },
+    "chhaticha": {
+      "f": 8800
+    },
+    "chhatiche": {
+      "f": 8800
+    },
+    "chhatichi": {
+      "f": 8800
+    },
+    "chhatichya": {
+      "f": 8800
+    },
+    "chhatihun": {
+      "f": 8800
+    },
+    "chhatikade": {
+      "f": 8800
+    },
+    "chhatila": {
+      "f": 8800
+    },
+    "chhatina": {
+      "f": 8800
+    },
+    "chhatit": {
+      "f": 8800
+    },
+    "chhativar": {
+      "f": 8800
+    },
+    "chhatkade": {
+      "f": 8700
+    },
+    "chhatla": {
+      "f": 8700
+    },
+    "chhatna": {
+      "f": 8700
+    },
+    "chhatt": {
+      "f": 6100
+    },
+    "chhatvar": {
+      "f": 8700
+    },
+    "chicken": {
+      "f": 9200
+    },
+    "chiku": {
+      "f": 9000
+    },
+    "chikuat": {
+      "f": 8800
+    },
+    "chikuatla": {
+      "f": 8800
+    },
+    "chikuatle": {
+      "f": 8800
+    },
+    "chikuatli": {
+      "f": 8800
+    },
+    "chikuatlya": {
+      "f": 8800
+    },
+    "chikubhar": {
+      "f": 8800
+    },
+    "chikucha": {
+      "f": 8800
+    },
+    "chikuche": {
+      "f": 8800
+    },
+    "chikuchi": {
+      "f": 8800
+    },
+    "chikuchya": {
+      "f": 8800
+    },
+    "chikuhun": {
+      "f": 8800
+    },
+    "chikukade": {
+      "f": 8800
+    },
+    "chikula": {
+      "f": 8800
+    },
+    "chikuna": {
+      "f": 8800
+    },
+    "chikut": {
+      "f": 8800
+    },
+    "chikuvar": {
+      "f": 8800
+    },
+    "chimni": {
+      "f": 9100
+    },
+    "chint": {
+      "f": 8800
+    },
+    "chintan": {
+      "f": 8800
+    },
+    "chintanat": {
+      "f": 8600
+    },
+    "chintanatla": {
+      "f": 8600
+    },
+    "chintanatle": {
+      "f": 8600
+    },
+    "chintanatli": {
+      "f": 8600
+    },
+    "chintanatlya": {
+      "f": 8600
+    },
+    "chintanbhar": {
+      "f": 8600
+    },
+    "chintancha": {
+      "f": 8600
+    },
+    "chintanche": {
+      "f": 8600
+    },
+    "chintanchi": {
+      "f": 8600
+    },
+    "chintanchya": {
+      "f": 8600
+    },
+    "chintanhun": {
+      "f": 8600
+    },
+    "chintankade": {
+      "f": 8600
+    },
+    "chintanla": {
+      "f": 8600
+    },
+    "chintanna": {
+      "f": 8600
+    },
+    "chintant": {
+      "f": 8600
+    },
+    "chintanvar": {
+      "f": 8600
+    },
+    "chintat": {
+      "f": 8700
+    },
+    "chintatana": {
+      "f": 8700
+    },
+    "chintaycha": {
+      "f": 8700
+    },
+    "chintayche": {
+      "f": 8700
+    },
+    "chintaychi": {
+      "f": 8700
+    },
+    "chintla": {
+      "f": 8700
+    },
+    "chintle": {
+      "f": 8700
+    },
+    "chintli": {
+      "f": 8700
+    },
+    "chintlo": {
+      "f": 8700
+    },
+    "chintnar": {
+      "f": 8700
+    },
+    "chintne": {
+      "f": 8700
+    },
+    "chintta": {
+      "f": 8700
+    },
+    "chintte": {
+      "f": 8700
+    },
+    "chintto": {
+      "f": 8700
+    },
+    "chintun": {
+      "f": 8700
+    },
+    "chir": {
+      "f": 8800
+    },
+    "chirat": {
+      "f": 8700
+    },
+    "chiratana": {
+      "f": 8700
+    },
+    "chiraycha": {
+      "f": 8700
+    },
+    "chirayche": {
+      "f": 8700
+    },
+    "chiraychi": {
+      "f": 8700
+    },
+    "chirla": {
+      "f": 8700
+    },
+    "chirle": {
+      "f": 8700
+    },
+    "chirli": {
+      "f": 8700
+    },
+    "chirlo": {
+      "f": 8700
+    },
+    "chirnar": {
+      "f": 8700
+    },
+    "chirne": {
+      "f": 8700
+    },
+    "chirta": {
+      "f": 8700
+    },
+    "chirte": {
+      "f": 8700
+    },
+    "chirto": {
+      "f": 8700
+    },
+    "chirun": {
+      "f": 8700
+    },
+    "chithi": {
+      "f": 9000
+    },
+    "chithiat": {
+      "f": 8800
+    },
+    "chithiatla": {
+      "f": 8800
+    },
+    "chithiatle": {
+      "f": 8800
+    },
+    "chithiatli": {
+      "f": 8800
+    },
+    "chithiatlya": {
+      "f": 8800
+    },
+    "chithibhar": {
+      "f": 8800
+    },
+    "chithicha": {
+      "f": 8800
+    },
+    "chithiche": {
+      "f": 8800
+    },
+    "chithichi": {
+      "f": 8800
+    },
+    "chithichya": {
+      "f": 8800
+    },
+    "chithihun": {
+      "f": 8800
+    },
+    "chithikade": {
+      "f": 8800
+    },
+    "chithila": {
+      "f": 8800
+    },
+    "chithina": {
+      "f": 8800
+    },
+    "chithit": {
+      "f": 8800
+    },
+    "chithivar": {
+      "f": 8800
+    },
+    "chitra": {
+      "f": 9100
+    },
+    "chitraat": {
+      "f": 8900
+    },
+    "chitraatla": {
+      "f": 8900
+    },
+    "chitraatle": {
+      "f": 8900
+    },
+    "chitraatli": {
+      "f": 8900
+    },
+    "chitraatlya": {
+      "f": 8900
+    },
+    "chitrabhar": {
+      "f": 8900
+    },
+    "chitracha": {
+      "f": 8900
+    },
+    "chitrache": {
+      "f": 8900
+    },
+    "chitrachi": {
+      "f": 8900
+    },
+    "chitrachya": {
+      "f": 8900
+    },
+    "chitrahun": {
+      "f": 8900
+    },
+    "chitrakade": {
+      "f": 8900
+    },
+    "chitrakar": {
+      "f": 8900
+    },
+    "chitrakarat": {
+      "f": 8700
+    },
+    "chitrakarcha": {
+      "f": 8700
+    },
+    "chitrakarche": {
+      "f": 8700
+    },
+    "chitrakarchi": {
+      "f": 8700
+    },
+    "chitrakarhun": {
+      "f": 8700
+    },
+    "chitrakarla": {
+      "f": 8700
+    },
+    "chitrakarna": {
+      "f": 8700
+    },
+    "chitrakart": {
+      "f": 8700
+    },
+    "chitrakarvar": {
+      "f": 8700
+    },
+    "chitrala": {
+      "f": 8900
+    },
+    "chitrana": {
+      "f": 8900
+    },
+    "chitrat": {
+      "f": 8900
+    },
+    "chitravar": {
+      "f": 8900
+    },
+    "chivda": {
+      "f": 9000
+    },
+    "chook": {
+      "f": 7200
+    },
+    "chota": {
+      "f": 9300
+    },
+    "chote": {
+      "f": 9300
+    },
+    "choti": {
+      "f": 9300
+    },
+    "chouk": {
+      "f": 7100
+    },
+    "choukat": {
+      "f": 8700
+    },
+    "choukatla": {
+      "f": 8700
+    },
+    "choukatle": {
+      "f": 8700
+    },
+    "choukatli": {
+      "f": 8700
+    },
+    "choukatlya": {
+      "f": 8700
+    },
+    "choukbhar": {
+      "f": 8700
+    },
+    "choukcha": {
+      "f": 8700
+    },
+    "choukche": {
+      "f": 8700
+    },
+    "choukchi": {
+      "f": 8700
+    },
+    "choukchya": {
+      "f": 8700
+    },
+    "choukhun": {
+      "f": 8700
+    },
+    "choukkade": {
+      "f": 8700
+    },
+    "choukla": {
+      "f": 8700
+    },
+    "choukna": {
+      "f": 8700
+    },
+    "choukt": {
+      "f": 6200
+    },
+    "choukvar": {
+      "f": 8700
+    },
+    "college": {
+      "f": 9300
+    }
+  }
+}

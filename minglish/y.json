@@ -1,0 +1,334 @@
+{
+  "version": 1.1,
+  "letter": "y",
+  "count": 109,
+  "words": {
+    "yantra": {
+      "f": 9000
+    },
+    "yantraat": {
+      "f": 8800
+    },
+    "yantraatla": {
+      "f": 8800
+    },
+    "yantraatle": {
+      "f": 8800
+    },
+    "yantraatli": {
+      "f": 8800
+    },
+    "yantraatlya": {
+      "f": 8800
+    },
+    "yantrabhar": {
+      "f": 8800
+    },
+    "yantracha": {
+      "f": 8800
+    },
+    "yantrache": {
+      "f": 8800
+    },
+    "yantrachi": {
+      "f": 8800
+    },
+    "yantrachya": {
+      "f": 8800
+    },
+    "yantrahun": {
+      "f": 8800
+    },
+    "yantrakade": {
+      "f": 8800
+    },
+    "yantrala": {
+      "f": 8800
+    },
+    "yantrana": {
+      "f": 8800
+    },
+    "yantrat": {
+      "f": 8800
+    },
+    "yantravar": {
+      "f": 8800
+    },
+    "yash": {
+      "f": 7200
+    },
+    "yashat": {
+      "f": 9100
+    },
+    "yashatla": {
+      "f": 9100
+    },
+    "yashatle": {
+      "f": 9100
+    },
+    "yashatli": {
+      "f": 9100
+    },
+    "yashatlya": {
+      "f": 9100
+    },
+    "yashbhar": {
+      "f": 9100
+    },
+    "yashcha": {
+      "f": 9100
+    },
+    "yashche": {
+      "f": 9100
+    },
+    "yashchi": {
+      "f": 9100
+    },
+    "yashchya": {
+      "f": 9100
+    },
+    "yashhun": {
+      "f": 9100
+    },
+    "yashkade": {
+      "f": 9100
+    },
+    "yashla": {
+      "f": 9100
+    },
+    "yashna": {
+      "f": 9100
+    },
+    "yasht": {
+      "f": 9100
+    },
+    "yashvar": {
+      "f": 9100
+    },
+    "yatra": {
+      "f": 9000
+    },
+    "yatraat": {
+      "f": 8800
+    },
+    "yatraatla": {
+      "f": 8800
+    },
+    "yatraatle": {
+      "f": 8800
+    },
+    "yatraatli": {
+      "f": 8800
+    },
+    "yatraatlya": {
+      "f": 8800
+    },
+    "yatrabhar": {
+      "f": 8800
+    },
+    "yatracha": {
+      "f": 8800
+    },
+    "yatrache": {
+      "f": 8800
+    },
+    "yatrachi": {
+      "f": 8800
+    },
+    "yatrachya": {
+      "f": 8800
+    },
+    "yatrahun": {
+      "f": 8800
+    },
+    "yatrakade": {
+      "f": 8800
+    },
+    "yatrala": {
+      "f": 8800
+    },
+    "yatrana": {
+      "f": 8800
+    },
+    "yatrat": {
+      "f": 8800
+    },
+    "yatravar": {
+      "f": 8800
+    },
+    "ye": {
+      "f": 7800
+    },
+    "yeat": {
+      "f": 9400
+    },
+    "yeatana": {
+      "f": 9400
+    },
+    "yeave": {
+      "f": 7200
+    },
+    "yeaycha": {
+      "f": 7080
+    },
+    "yeayche": {
+      "f": 7100
+    },
+    "yeaychi": {
+      "f": 7100
+    },
+    "yeil": {
+      "f": 7050
+    },
+    "yela": {
+      "f": 7100
+    },
+    "yele": {
+      "f": 7120
+    },
+    "yeli": {
+      "f": 7120
+    },
+    "yelo": {
+      "f": 7150
+    },
+    "yelya": {
+      "f": 7200
+    },
+    "yenar": {
+      "f": 7100
+    },
+    "yene": {
+      "f": 9400
+    },
+    "yerat": {
+      "f": 7000
+    },
+    "yeratana": {
+      "f": 7150
+    },
+    "yeta": {
+      "f": 7120
+    },
+    "yetat": {
+      "f": 7150
+    },
+    "yete": {
+      "f": 7100
+    },
+    "yeto": {
+      "f": 7100
+    },
+    "yeu": {
+      "f": 7100
+    },
+    "yeun": {
+      "f": 7200
+    },
+    "yeuy": {
+      "f": 7120
+    },
+    "yojana": {
+      "f": 9100
+    },
+    "yojanaat": {
+      "f": 8900
+    },
+    "yojanaatla": {
+      "f": 8900
+    },
+    "yojanaatle": {
+      "f": 8900
+    },
+    "yojanaatli": {
+      "f": 8900
+    },
+    "yojanaatlya": {
+      "f": 8900
+    },
+    "yojanabhar": {
+      "f": 8900
+    },
+    "yojanacha": {
+      "f": 8900
+    },
+    "yojanache": {
+      "f": 8900
+    },
+    "yojanachi": {
+      "f": 8900
+    },
+    "yojanachya": {
+      "f": 8900
+    },
+    "yojanahun": {
+      "f": 8900
+    },
+    "yojanakade": {
+      "f": 8900
+    },
+    "yojanala": {
+      "f": 8900
+    },
+    "yojanana": {
+      "f": 8900
+    },
+    "yojanat": {
+      "f": 8900
+    },
+    "yojanavar": {
+      "f": 8900
+    },
+    "yuddh": {
+      "f": 9000
+    },
+    "yuddhat": {
+      "f": 8800
+    },
+    "yuddhatla": {
+      "f": 8800
+    },
+    "yuddhatle": {
+      "f": 8800
+    },
+    "yuddhatli": {
+      "f": 8800
+    },
+    "yuddhatlya": {
+      "f": 8800
+    },
+    "yuddhbhar": {
+      "f": 8800
+    },
+    "yuddhcha": {
+      "f": 8800
+    },
+    "yuddhche": {
+      "f": 8800
+    },
+    "yuddhchi": {
+      "f": 8800
+    },
+    "yuddhchya": {
+      "f": 8800
+    },
+    "yuddhhun": {
+      "f": 8800
+    },
+    "yuddhkade": {
+      "f": 8800
+    },
+    "yuddhla": {
+      "f": 8800
+    },
+    "yuddhna": {
+      "f": 8800
+    },
+    "yuddht": {
+      "f": 8800
+    },
+    "yuddhvar": {
+      "f": 8800
+    }
+  }
+}

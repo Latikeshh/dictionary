@@ -1,0 +1,1879 @@
+{
+  "version": 1.1,
+  "letter": "d",
+  "count": 624,
+  "words": {
+    "d ढ": {
+      "f": 9000
+    },
+    "daath": {
+      "f": 9000
+    },
+    "daathat": {
+      "f": 8800
+    },
+    "daathatla": {
+      "f": 8800
+    },
+    "daathatle": {
+      "f": 8800
+    },
+    "daathatli": {
+      "f": 8800
+    },
+    "daathatlya": {
+      "f": 8800
+    },
+    "daathbhar": {
+      "f": 8800
+    },
+    "daathcha": {
+      "f": 8800
+    },
+    "daathche": {
+      "f": 8800
+    },
+    "daathchi": {
+      "f": 8800
+    },
+    "daathchya": {
+      "f": 8800
+    },
+    "daathhun": {
+      "f": 8800
+    },
+    "daathkade": {
+      "f": 8800
+    },
+    "daathla": {
+      "f": 8800
+    },
+    "daathna": {
+      "f": 8800
+    },
+    "daatht": {
+      "f": 8800
+    },
+    "daathvar": {
+      "f": 8800
+    },
+    "dab": {
+      "f": 8900
+    },
+    "dabat": {
+      "f": 8800
+    },
+    "dabatana": {
+      "f": 8800
+    },
+    "dabaycha": {
+      "f": 8800
+    },
+    "dabayche": {
+      "f": 8800
+    },
+    "dabaychi": {
+      "f": 8800
+    },
+    "dabla": {
+      "f": 8800
+    },
+    "dable": {
+      "f": 8800
+    },
+    "dabli": {
+      "f": 8800
+    },
+    "dablo": {
+      "f": 8800
+    },
+    "dabnar": {
+      "f": 8800
+    },
+    "dabne": {
+      "f": 8800
+    },
+    "dabta": {
+      "f": 8800
+    },
+    "dabte": {
+      "f": 8800
+    },
+    "dabto": {
+      "f": 8800
+    },
+    "dabun": {
+      "f": 8800
+    },
+    "dada": {
+      "f": 9350
+    },
+    "dagad": {
+      "f": 7000
+    },
+    "dagadat": {
+      "f": 8800
+    },
+    "dagadatla": {
+      "f": 8800
+    },
+    "dagadatle": {
+      "f": 8800
+    },
+    "dagadatli": {
+      "f": 8800
+    },
+    "dagadatlya": {
+      "f": 8800
+    },
+    "dagadbhar": {
+      "f": 8800
+    },
+    "dagadcha": {
+      "f": 8800
+    },
+    "dagadche": {
+      "f": 8800
+    },
+    "dagadchi": {
+      "f": 8800
+    },
+    "dagadchya": {
+      "f": 8800
+    },
+    "dagadhun": {
+      "f": 8800
+    },
+    "dagadkade": {
+      "f": 8800
+    },
+    "dagadla": {
+      "f": 8800
+    },
+    "dagadna": {
+      "f": 8800
+    },
+    "dagadt": {
+      "f": 6100
+    },
+    "dagadvar": {
+      "f": 8800
+    },
+    "daha": {
+      "f": 9300
+    },
+    "dahi": {
+      "f": 9100
+    },
+    "dahiat": {
+      "f": 8900
+    },
+    "dahiatla": {
+      "f": 8900
+    },
+    "dahiatle": {
+      "f": 8900
+    },
+    "dahiatli": {
+      "f": 8900
+    },
+    "dahiatlya": {
+      "f": 8900
+    },
+    "dahibhar": {
+      "f": 8900
+    },
+    "dahicha": {
+      "f": 8900
+    },
+    "dahiche": {
+      "f": 8900
+    },
+    "dahichi": {
+      "f": 8900
+    },
+    "dahichya": {
+      "f": 8900
+    },
+    "dahihun": {
+      "f": 8900
+    },
+    "dahikade": {
+      "f": 8900
+    },
+    "dahila": {
+      "f": 8900
+    },
+    "dahina": {
+      "f": 8900
+    },
+    "dahit": {
+      "f": 8900
+    },
+    "dahivar": {
+      "f": 8900
+    },
+    "dakhva": {
+      "f": 9000
+    },
+    "dakhvaat": {
+      "f": 8900
+    },
+    "dakhvaatana": {
+      "f": 8900
+    },
+    "dakhvaaycha": {
+      "f": 8900
+    },
+    "dakhvaayche": {
+      "f": 8900
+    },
+    "dakhvaaychi": {
+      "f": 8900
+    },
+    "dakhvala": {
+      "f": 8900
+    },
+    "dakhvale": {
+      "f": 8900
+    },
+    "dakhvali": {
+      "f": 8900
+    },
+    "dakhvalo": {
+      "f": 8900
+    },
+    "dakhvanar": {
+      "f": 8900
+    },
+    "dakhvane": {
+      "f": 8900
+    },
+    "dakhvata": {
+      "f": 8900
+    },
+    "dakhvate": {
+      "f": 8900
+    },
+    "dakhvato": {
+      "f": 8900
+    },
+    "dakhvaun": {
+      "f": 8900
+    },
+    "dal": {
+      "f": 8700
+    },
+    "dalat": {
+      "f": 8600
+    },
+    "dalatana": {
+      "f": 8600
+    },
+    "dalaycha": {
+      "f": 8600
+    },
+    "dalayche": {
+      "f": 8600
+    },
+    "dalaychi": {
+      "f": 8600
+    },
+    "dalchini": {
+      "f": 8900
+    },
+    "dalchiniat": {
+      "f": 8700
+    },
+    "dalchiniatla": {
+      "f": 8700
+    },
+    "dalchiniatle": {
+      "f": 8700
+    },
+    "dalchiniatli": {
+      "f": 8700
+    },
+    "dalchinibhar": {
+      "f": 8700
+    },
+    "dalchinicha": {
+      "f": 8700
+    },
+    "dalchiniche": {
+      "f": 8700
+    },
+    "dalchinichi": {
+      "f": 8700
+    },
+    "dalchinichya": {
+      "f": 8700
+    },
+    "dalchinihun": {
+      "f": 8700
+    },
+    "dalchinikade": {
+      "f": 8700
+    },
+    "dalchinila": {
+      "f": 8700
+    },
+    "dalchinina": {
+      "f": 8700
+    },
+    "dalchinit": {
+      "f": 8700
+    },
+    "dalchinivar": {
+      "f": 8700
+    },
+    "dalimb": {
+      "f": 9000
+    },
+    "dalimbat": {
+      "f": 8800
+    },
+    "dalimbatla": {
+      "f": 8800
+    },
+    "dalimbatle": {
+      "f": 8800
+    },
+    "dalimbatli": {
+      "f": 8800
+    },
+    "dalimbatlya": {
+      "f": 8800
+    },
+    "dalimbbhar": {
+      "f": 8800
+    },
+    "dalimbcha": {
+      "f": 8800
+    },
+    "dalimbche": {
+      "f": 8800
+    },
+    "dalimbchi": {
+      "f": 8800
+    },
+    "dalimbchya": {
+      "f": 8800
+    },
+    "dalimbhun": {
+      "f": 8800
+    },
+    "dalimbkade": {
+      "f": 8800
+    },
+    "dalimbla": {
+      "f": 8800
+    },
+    "dalimbna": {
+      "f": 8800
+    },
+    "dalimbt": {
+      "f": 8800
+    },
+    "dalimbvar": {
+      "f": 8800
+    },
+    "dalla": {
+      "f": 8600
+    },
+    "dalle": {
+      "f": 8600
+    },
+    "dalli": {
+      "f": 8600
+    },
+    "dallo": {
+      "f": 8600
+    },
+    "dalnar": {
+      "f": 8600
+    },
+    "dalne": {
+      "f": 8600
+    },
+    "dalta": {
+      "f": 8600
+    },
+    "dalte": {
+      "f": 8600
+    },
+    "dalto": {
+      "f": 8600
+    },
+    "dalun": {
+      "f": 8600
+    },
+    "dar": {
+      "f": 9000
+    },
+    "darat": {
+      "f": 8800
+    },
+    "daratla": {
+      "f": 8800
+    },
+    "daratle": {
+      "f": 8800
+    },
+    "daratli": {
+      "f": 8800
+    },
+    "daratlya": {
+      "f": 8800
+    },
+    "darbhar": {
+      "f": 8800
+    },
+    "darcha": {
+      "f": 8800
+    },
+    "darche": {
+      "f": 8800
+    },
+    "darchi": {
+      "f": 8800
+    },
+    "darchya": {
+      "f": 8800
+    },
+    "darhun": {
+      "f": 8800
+    },
+    "darkade": {
+      "f": 8800
+    },
+    "darla": {
+      "f": 8800
+    },
+    "darna": {
+      "f": 8800
+    },
+    "darroj": {
+      "f": 7200
+    },
+    "dart": {
+      "f": 8800
+    },
+    "darvar": {
+      "f": 8800
+    },
+    "darwaja": {
+      "f": 7200
+    },
+    "darwajaat": {
+      "f": 8900
+    },
+    "darwajaatla": {
+      "f": 8900
+    },
+    "darwajaatle": {
+      "f": 8900
+    },
+    "darwajaatli": {
+      "f": 8900
+    },
+    "darwajaatlya": {
+      "f": 8900
+    },
+    "darwajabhar": {
+      "f": 8900
+    },
+    "darwajacha": {
+      "f": 8900
+    },
+    "darwajache": {
+      "f": 8900
+    },
+    "darwajachi": {
+      "f": 8900
+    },
+    "darwajachya": {
+      "f": 8900
+    },
+    "darwajahun": {
+      "f": 8900
+    },
+    "darwajakade": {
+      "f": 8900
+    },
+    "darwajala": {
+      "f": 8900
+    },
+    "darwajana": {
+      "f": 8900
+    },
+    "darwajat": {
+      "f": 8900
+    },
+    "darwajavar": {
+      "f": 8900
+    },
+    "de": {
+      "f": 7600
+    },
+    "deat": {
+      "f": 9300
+    },
+    "deatana": {
+      "f": 9300
+    },
+    "deave": {
+      "f": 7000
+    },
+    "deaycha": {
+      "f": 6880
+    },
+    "deayche": {
+      "f": 6900
+    },
+    "deaychi": {
+      "f": 6900
+    },
+    "deil": {
+      "f": 6850
+    },
+    "dela": {
+      "f": 6900
+    },
+    "dele": {
+      "f": 6920
+    },
+    "deli": {
+      "f": 6920
+    },
+    "delo": {
+      "f": 6950
+    },
+    "delya": {
+      "f": 7000
+    },
+    "denar": {
+      "f": 6900
+    },
+    "dene": {
+      "f": 9300
+    },
+    "derat": {
+      "f": 6800
+    },
+    "deratana": {
+      "f": 6950
+    },
+    "desh": {
+      "f": 7400
+    },
+    "deshat": {
+      "f": 9100
+    },
+    "deshatla": {
+      "f": 9100
+    },
+    "deshatle": {
+      "f": 9100
+    },
+    "deshatli": {
+      "f": 9100
+    },
+    "deshatlya": {
+      "f": 9100
+    },
+    "deshbhar": {
+      "f": 9100
+    },
+    "deshcha": {
+      "f": 9100
+    },
+    "deshche": {
+      "f": 9100
+    },
+    "deshchi": {
+      "f": 9100
+    },
+    "deshchya": {
+      "f": 9100
+    },
+    "deshhun": {
+      "f": 9100
+    },
+    "deshkade": {
+      "f": 9100
+    },
+    "deshla": {
+      "f": 9100
+    },
+    "deshna": {
+      "f": 9100
+    },
+    "desht": {
+      "f": 6500
+    },
+    "deshvar": {
+      "f": 9100
+    },
+    "deta": {
+      "f": 6920
+    },
+    "detat": {
+      "f": 6950
+    },
+    "dete": {
+      "f": 6900
+    },
+    "deto": {
+      "f": 6900
+    },
+    "deu": {
+      "f": 6900
+    },
+    "deun": {
+      "f": 7000
+    },
+    "deuy": {
+      "f": 6920
+    },
+    "dhadak": {
+      "f": 8700
+    },
+    "dhadakat": {
+      "f": 8600
+    },
+    "dhadakatana": {
+      "f": 8600
+    },
+    "dhadakaycha": {
+      "f": 8600
+    },
+    "dhadakayche": {
+      "f": 8600
+    },
+    "dhadakaychi": {
+      "f": 8600
+    },
+    "dhadakla": {
+      "f": 8600
+    },
+    "dhadakle": {
+      "f": 8600
+    },
+    "dhadakli": {
+      "f": 8600
+    },
+    "dhadaklo": {
+      "f": 8600
+    },
+    "dhadaknar": {
+      "f": 8600
+    },
+    "dhadakne": {
+      "f": 8600
+    },
+    "dhadakta": {
+      "f": 8600
+    },
+    "dhadakte": {
+      "f": 8600
+    },
+    "dhadakto": {
+      "f": 8600
+    },
+    "dhadakun": {
+      "f": 8600
+    },
+    "dhag": {
+      "f": 9000
+    },
+    "dhakal": {
+      "f": 8900
+    },
+    "dhakalat": {
+      "f": 8800
+    },
+    "dhakalatana": {
+      "f": 8800
+    },
+    "dhakalaycha": {
+      "f": 8800
+    },
+    "dhakalayche": {
+      "f": 8800
+    },
+    "dhakalaychi": {
+      "f": 8800
+    },
+    "dhakalla": {
+      "f": 8800
+    },
+    "dhakalle": {
+      "f": 8800
+    },
+    "dhakalli": {
+      "f": 8800
+    },
+    "dhakallo": {
+      "f": 8800
+    },
+    "dhakalnar": {
+      "f": 8800
+    },
+    "dhakalne": {
+      "f": 8800
+    },
+    "dhakalta": {
+      "f": 8800
+    },
+    "dhakalte": {
+      "f": 8800
+    },
+    "dhakalto": {
+      "f": 8800
+    },
+    "dhakalun": {
+      "f": 8800
+    },
+    "dham": {
+      "f": 8900
+    },
+    "dhamat": {
+      "f": 8700
+    },
+    "dhamatla": {
+      "f": 8700
+    },
+    "dhamatle": {
+      "f": 8700
+    },
+    "dhamatli": {
+      "f": 8700
+    },
+    "dhamatlya": {
+      "f": 8700
+    },
+    "dhambhar": {
+      "f": 8700
+    },
+    "dhamcha": {
+      "f": 8700
+    },
+    "dhamche": {
+      "f": 8700
+    },
+    "dhamchi": {
+      "f": 8700
+    },
+    "dhamchya": {
+      "f": 8700
+    },
+    "dhamhun": {
+      "f": 8700
+    },
+    "dhamkade": {
+      "f": 8700
+    },
+    "dhamla": {
+      "f": 8700
+    },
+    "dhamna": {
+      "f": 8700
+    },
+    "dhamt": {
+      "f": 8700
+    },
+    "dhamvar": {
+      "f": 8700
+    },
+    "dhania": {
+      "f": 9000
+    },
+    "dhaniaat": {
+      "f": 8800
+    },
+    "dhaniaatla": {
+      "f": 8800
+    },
+    "dhaniaatle": {
+      "f": 8800
+    },
+    "dhaniaatli": {
+      "f": 8800
+    },
+    "dhaniaatlya": {
+      "f": 8800
+    },
+    "dhaniabhar": {
+      "f": 8800
+    },
+    "dhaniacha": {
+      "f": 8800
+    },
+    "dhaniache": {
+      "f": 8800
+    },
+    "dhaniachi": {
+      "f": 8800
+    },
+    "dhaniachya": {
+      "f": 8800
+    },
+    "dhaniahun": {
+      "f": 8800
+    },
+    "dhaniakade": {
+      "f": 8800
+    },
+    "dhaniala": {
+      "f": 8800
+    },
+    "dhaniana": {
+      "f": 8800
+    },
+    "dhaniat": {
+      "f": 8800
+    },
+    "dhaniavar": {
+      "f": 8800
+    },
+    "dhanyavaad": {
+      "f": 9300
+    },
+    "dhar": {
+      "f": 7100
+    },
+    "dharat": {
+      "f": 7000
+    },
+    "dharatana": {
+      "f": 8900
+    },
+    "dharatt": {
+      "f": 6100
+    },
+    "dharave": {
+      "f": 6500
+    },
+    "dharaycha": {
+      "f": 6380
+    },
+    "dharayche": {
+      "f": 6400
+    },
+    "dharaychi": {
+      "f": 6400
+    },
+    "dharil": {
+      "f": 6350
+    },
+    "dharla": {
+      "f": 6400
+    },
+    "dharle": {
+      "f": 6420
+    },
+    "dharli": {
+      "f": 6420
+    },
+    "dharlo": {
+      "f": 6450
+    },
+    "dharlya": {
+      "f": 6500
+    },
+    "dharma": {
+      "f": 9100
+    },
+    "dharmaat": {
+      "f": 8900
+    },
+    "dharmaatla": {
+      "f": 8900
+    },
+    "dharmaatle": {
+      "f": 8900
+    },
+    "dharmaatli": {
+      "f": 8900
+    },
+    "dharmaatlya": {
+      "f": 8900
+    },
+    "dharmabhar": {
+      "f": 8900
+    },
+    "dharmacha": {
+      "f": 8900
+    },
+    "dharmache": {
+      "f": 8900
+    },
+    "dharmachi": {
+      "f": 8900
+    },
+    "dharmachya": {
+      "f": 8900
+    },
+    "dharmahun": {
+      "f": 8900
+    },
+    "dharmakade": {
+      "f": 8900
+    },
+    "dharmala": {
+      "f": 8900
+    },
+    "dharmana": {
+      "f": 8900
+    },
+    "dharmat": {
+      "f": 8900
+    },
+    "dharmavar": {
+      "f": 8900
+    },
+    "dharnar": {
+      "f": 6400
+    },
+    "dharne": {
+      "f": 8900
+    },
+    "dharrat": {
+      "f": 6300
+    },
+    "dharratana": {
+      "f": 6450
+    },
+    "dharta": {
+      "f": 6420
+    },
+    "dhartat": {
+      "f": 6450
+    },
+    "dharte": {
+      "f": 6400
+    },
+    "dharto": {
+      "f": 6400
+    },
+    "dharu": {
+      "f": 6400
+    },
+    "dharun": {
+      "f": 6500
+    },
+    "dharuy": {
+      "f": 6420
+    },
+    "dhav": {
+      "f": 7000
+    },
+    "dhavat": {
+      "f": 8800
+    },
+    "dhavatana": {
+      "f": 8800
+    },
+    "dhavave": {
+      "f": 6400
+    },
+    "dhavaycha": {
+      "f": 6280
+    },
+    "dhavayche": {
+      "f": 6300
+    },
+    "dhavaychi": {
+      "f": 6300
+    },
+    "dhavil": {
+      "f": 6250
+    },
+    "dhavla": {
+      "f": 6300
+    },
+    "dhavle": {
+      "f": 6320
+    },
+    "dhavli": {
+      "f": 6320
+    },
+    "dhavlo": {
+      "f": 6350
+    },
+    "dhavlya": {
+      "f": 6400
+    },
+    "dhavnar": {
+      "f": 6300
+    },
+    "dhavne": {
+      "f": 8800
+    },
+    "dhavrat": {
+      "f": 6200
+    },
+    "dhavratana": {
+      "f": 6350
+    },
+    "dhavta": {
+      "f": 6320
+    },
+    "dhavtat": {
+      "f": 6350
+    },
+    "dhavte": {
+      "f": 6300
+    },
+    "dhavto": {
+      "f": 6300
+    },
+    "dhavu": {
+      "f": 6300
+    },
+    "dhavun": {
+      "f": 6400
+    },
+    "dhavuy": {
+      "f": 6320
+    },
+    "dhoka": {
+      "f": 9100
+    },
+    "dhokaat": {
+      "f": 8900
+    },
+    "dhokaatla": {
+      "f": 8900
+    },
+    "dhokaatle": {
+      "f": 8900
+    },
+    "dhokaatli": {
+      "f": 8900
+    },
+    "dhokaatlya": {
+      "f": 8900
+    },
+    "dhokabhar": {
+      "f": 8900
+    },
+    "dhokacha": {
+      "f": 8900
+    },
+    "dhokache": {
+      "f": 8900
+    },
+    "dhokachi": {
+      "f": 8900
+    },
+    "dhokachya": {
+      "f": 8900
+    },
+    "dhokahun": {
+      "f": 8900
+    },
+    "dhokakade": {
+      "f": 8900
+    },
+    "dhokala": {
+      "f": 8900
+    },
+    "dhokana": {
+      "f": 8900
+    },
+    "dhokat": {
+      "f": 8900
+    },
+    "dhokavar": {
+      "f": 8900
+    },
+    "dhoor": {
+      "f": 8900
+    },
+    "dhoorat": {
+      "f": 8700
+    },
+    "dhooratla": {
+      "f": 8700
+    },
+    "dhooratle": {
+      "f": 8700
+    },
+    "dhooratli": {
+      "f": 8700
+    },
+    "dhooratlya": {
+      "f": 8700
+    },
+    "dhoorbhar": {
+      "f": 8700
+    },
+    "dhoorcha": {
+      "f": 8700
+    },
+    "dhoorche": {
+      "f": 8700
+    },
+    "dhoorchi": {
+      "f": 8700
+    },
+    "dhoorchya": {
+      "f": 8700
+    },
+    "dhoorhun": {
+      "f": 8700
+    },
+    "dhoorkade": {
+      "f": 8700
+    },
+    "dhoorla": {
+      "f": 8700
+    },
+    "dhoorna": {
+      "f": 8700
+    },
+    "dhoort": {
+      "f": 8700
+    },
+    "dhoorvar": {
+      "f": 8700
+    },
+    "dhu": {
+      "f": 9100
+    },
+    "dhuat": {
+      "f": 9000
+    },
+    "dhuatana": {
+      "f": 9000
+    },
+    "dhuaycha": {
+      "f": 9000
+    },
+    "dhuayche": {
+      "f": 9000
+    },
+    "dhuaychi": {
+      "f": 9000
+    },
+    "dhula": {
+      "f": 9000
+    },
+    "dhule": {
+      "f": 9000
+    },
+    "dhuli": {
+      "f": 9000
+    },
+    "dhulo": {
+      "f": 9000
+    },
+    "dhunar": {
+      "f": 9000
+    },
+    "dhune": {
+      "f": 9000
+    },
+    "dhuta": {
+      "f": 9000
+    },
+    "dhute": {
+      "f": 9000
+    },
+    "dhuto": {
+      "f": 9000
+    },
+    "dhuun": {
+      "f": 9000
+    },
+    "dhyan": {
+      "f": 8800
+    },
+    "dhyanat": {
+      "f": 8700
+    },
+    "dhyanatana": {
+      "f": 8700
+    },
+    "dhyanaycha": {
+      "f": 8700
+    },
+    "dhyanayche": {
+      "f": 8700
+    },
+    "dhyanaychi": {
+      "f": 8700
+    },
+    "dhyanla": {
+      "f": 8700
+    },
+    "dhyanle": {
+      "f": 8700
+    },
+    "dhyanli": {
+      "f": 8700
+    },
+    "dhyanlo": {
+      "f": 8700
+    },
+    "dhyannar": {
+      "f": 8700
+    },
+    "dhyanne": {
+      "f": 8700
+    },
+    "dhyanta": {
+      "f": 8700
+    },
+    "dhyante": {
+      "f": 8700
+    },
+    "dhyanto": {
+      "f": 8700
+    },
+    "dhyanun": {
+      "f": 8700
+    },
+    "dhyas": {
+      "f": 8900
+    },
+    "dhyasat": {
+      "f": 8700
+    },
+    "dhyasatla": {
+      "f": 8700
+    },
+    "dhyasatle": {
+      "f": 8700
+    },
+    "dhyasatli": {
+      "f": 8700
+    },
+    "dhyasatlya": {
+      "f": 8700
+    },
+    "dhyasbhar": {
+      "f": 8700
+    },
+    "dhyascha": {
+      "f": 8700
+    },
+    "dhyasche": {
+      "f": 8700
+    },
+    "dhyaschi": {
+      "f": 8700
+    },
+    "dhyaschya": {
+      "f": 8700
+    },
+    "dhyashun": {
+      "f": 8700
+    },
+    "dhyaskade": {
+      "f": 8700
+    },
+    "dhyasla": {
+      "f": 8700
+    },
+    "dhyasna": {
+      "f": 8700
+    },
+    "dhyast": {
+      "f": 8700
+    },
+    "dhyasvar": {
+      "f": 8700
+    },
+    "dila": {
+      "f": 9400
+    },
+    "dile": {
+      "f": 9400
+    },
+    "dili": {
+      "f": 9400
+    },
+    "dilo": {
+      "f": 9200
+    },
+    "divas": {
+      "f": 9400
+    },
+    "divasat": {
+      "f": 9200
+    },
+    "divasatla": {
+      "f": 9200
+    },
+    "divasatle": {
+      "f": 9200
+    },
+    "divasatli": {
+      "f": 9200
+    },
+    "divasatlya": {
+      "f": 9200
+    },
+    "divasbhar": {
+      "f": 8900
+    },
+    "divascha": {
+      "f": 9200
+    },
+    "divasche": {
+      "f": 9200
+    },
+    "divaschi": {
+      "f": 9200
+    },
+    "divaschya": {
+      "f": 9200
+    },
+    "divashun": {
+      "f": 9200
+    },
+    "divaskade": {
+      "f": 9200
+    },
+    "divasla": {
+      "f": 9200
+    },
+    "divasna": {
+      "f": 9200
+    },
+    "divast": {
+      "f": 9200
+    },
+    "divasvar": {
+      "f": 9200
+    },
+    "diwa": {
+      "f": 9100
+    },
+    "diwaat": {
+      "f": 8900
+    },
+    "diwaatla": {
+      "f": 8900
+    },
+    "diwaatle": {
+      "f": 8900
+    },
+    "diwaatli": {
+      "f": 8900
+    },
+    "diwaatlya": {
+      "f": 8900
+    },
+    "diwabhar": {
+      "f": 8900
+    },
+    "diwacha": {
+      "f": 8900
+    },
+    "diwache": {
+      "f": 8900
+    },
+    "diwachi": {
+      "f": 8900
+    },
+    "diwachya": {
+      "f": 8900
+    },
+    "diwahun": {
+      "f": 8900
+    },
+    "diwakade": {
+      "f": 8900
+    },
+    "diwala": {
+      "f": 8900
+    },
+    "diwana": {
+      "f": 8900
+    },
+    "diwat": {
+      "f": 8900
+    },
+    "diwavar": {
+      "f": 8900
+    },
+    "dodka": {
+      "f": 8900
+    },
+    "dodkaat": {
+      "f": 8700
+    },
+    "dodkaatla": {
+      "f": 8700
+    },
+    "dodkaatle": {
+      "f": 8700
+    },
+    "dodkaatli": {
+      "f": 8700
+    },
+    "dodkaatlya": {
+      "f": 8700
+    },
+    "dodkabhar": {
+      "f": 8700
+    },
+    "dodkacha": {
+      "f": 8700
+    },
+    "dodkache": {
+      "f": 8700
+    },
+    "dodkachi": {
+      "f": 8700
+    },
+    "dodkachya": {
+      "f": 8700
+    },
+    "dodkahun": {
+      "f": 8700
+    },
+    "dodkakade": {
+      "f": 8700
+    },
+    "dodkala": {
+      "f": 8700
+    },
+    "dodkana": {
+      "f": 8700
+    },
+    "dodkat": {
+      "f": 8700
+    },
+    "dodkavar": {
+      "f": 8700
+    },
+    "doke": {
+      "f": 7300
+    },
+    "dokeat": {
+      "f": 8900
+    },
+    "dokeatla": {
+      "f": 8900
+    },
+    "dokeatle": {
+      "f": 8900
+    },
+    "dokeatli": {
+      "f": 8900
+    },
+    "dokeatlya": {
+      "f": 8900
+    },
+    "dokebhar": {
+      "f": 8900
+    },
+    "dokecha": {
+      "f": 8900
+    },
+    "dokeche": {
+      "f": 8900
+    },
+    "dokechi": {
+      "f": 8900
+    },
+    "dokechya": {
+      "f": 8900
+    },
+    "dokehun": {
+      "f": 8900
+    },
+    "dokekade": {
+      "f": 8900
+    },
+    "dokela": {
+      "f": 8900
+    },
+    "dokena": {
+      "f": 8900
+    },
+    "doket": {
+      "f": 6400
+    },
+    "dokevar": {
+      "f": 8900
+    },
+    "dole": {
+      "f": 7300
+    },
+    "doleat": {
+      "f": 9000
+    },
+    "doleatla": {
+      "f": 9000
+    },
+    "doleatle": {
+      "f": 9000
+    },
+    "doleatli": {
+      "f": 9000
+    },
+    "doleatlya": {
+      "f": 9000
+    },
+    "dolebhar": {
+      "f": 9000
+    },
+    "dolecha": {
+      "f": 9000
+    },
+    "doleche": {
+      "f": 9000
+    },
+    "dolechi": {
+      "f": 9000
+    },
+    "dolechya": {
+      "f": 9000
+    },
+    "dolehun": {
+      "f": 9000
+    },
+    "dolekade": {
+      "f": 9000
+    },
+    "dolela": {
+      "f": 9000
+    },
+    "dolena": {
+      "f": 9000
+    },
+    "dolet": {
+      "f": 6400
+    },
+    "dolevar": {
+      "f": 9000
+    },
+    "don": {
+      "f": 9500
+    },
+    "dongar": {
+      "f": 7100
+    },
+    "dongarat": {
+      "f": 8800
+    },
+    "dongaratla": {
+      "f": 8800
+    },
+    "dongaratle": {
+      "f": 8800
+    },
+    "dongaratli": {
+      "f": 8800
+    },
+    "dongaratlya": {
+      "f": 8800
+    },
+    "dongarbhar": {
+      "f": 8800
+    },
+    "dongarcha": {
+      "f": 8800
+    },
+    "dongarche": {
+      "f": 8800
+    },
+    "dongarchi": {
+      "f": 8800
+    },
+    "dongarchya": {
+      "f": 8800
+    },
+    "dongarhun": {
+      "f": 8800
+    },
+    "dongarkade": {
+      "f": 8800
+    },
+    "dongarla": {
+      "f": 8800
+    },
+    "dongarna": {
+      "f": 8800
+    },
+    "dongart": {
+      "f": 6200
+    },
+    "dongarvar": {
+      "f": 8800
+    },
+    "doodh": {
+      "f": 7600
+    },
+    "doodhat": {
+      "f": 9100
+    },
+    "doodhatla": {
+      "f": 9100
+    },
+    "doodhatle": {
+      "f": 9100
+    },
+    "doodhatli": {
+      "f": 9100
+    },
+    "doodhatlya": {
+      "f": 9100
+    },
+    "doodhbhar": {
+      "f": 9100
+    },
+    "doodhcha": {
+      "f": 9100
+    },
+    "doodhche": {
+      "f": 9100
+    },
+    "doodhchi": {
+      "f": 9100
+    },
+    "doodhchya": {
+      "f": 9100
+    },
+    "doodhhun": {
+      "f": 9100
+    },
+    "doodhkade": {
+      "f": 9100
+    },
+    "doodhla": {
+      "f": 9100
+    },
+    "doodhna": {
+      "f": 9100
+    },
+    "doodht": {
+      "f": 6700
+    },
+    "doodhvar": {
+      "f": 9100
+    },
+    "dookan": {
+      "f": 9200
+    },
+    "drakse": {
+      "f": 9100
+    },
+    "drakseat": {
+      "f": 8900
+    },
+    "drakseatla": {
+      "f": 8900
+    },
+    "drakseatle": {
+      "f": 8900
+    },
+    "drakseatli": {
+      "f": 8900
+    },
+    "drakseatlya": {
+      "f": 8900
+    },
+    "draksebhar": {
+      "f": 8900
+    },
+    "draksecha": {
+      "f": 8900
+    },
+    "drakseche": {
+      "f": 8900
+    },
+    "draksechi": {
+      "f": 8900
+    },
+    "draksechya": {
+      "f": 8900
+    },
+    "draksehun": {
+      "f": 8900
+    },
+    "draksekade": {
+      "f": 8900
+    },
+    "draksela": {
+      "f": 8900
+    },
+    "draksena": {
+      "f": 8900
+    },
+    "drakset": {
+      "f": 8900
+    },
+    "draksevar": {
+      "f": 8900
+    },
+    "dukan": {
+      "f": 7300
+    },
+    "dukanat": {
+      "f": 9000
+    },
+    "dukanatla": {
+      "f": 9000
+    },
+    "dukanatle": {
+      "f": 9000
+    },
+    "dukanatli": {
+      "f": 9000
+    },
+    "dukanatlya": {
+      "f": 9000
+    },
+    "dukanbhar": {
+      "f": 9000
+    },
+    "dukancha": {
+      "f": 9000
+    },
+    "dukanche": {
+      "f": 9000
+    },
+    "dukanchi": {
+      "f": 9000
+    },
+    "dukanchya": {
+      "f": 9000
+    },
+    "dukanhun": {
+      "f": 9000
+    },
+    "dukankade": {
+      "f": 9000
+    },
+    "dukanla": {
+      "f": 9000
+    },
+    "dukanna": {
+      "f": 9000
+    },
+    "dukant": {
+      "f": 6400
+    },
+    "dukanvar": {
+      "f": 9000
+    },
+    "dukh": {
+      "f": 7100
+    },
+    "dukhat": {
+      "f": 8900
+    },
+    "dukhatla": {
+      "f": 8900
+    },
+    "dukhatle": {
+      "f": 8900
+    },
+    "dukhatli": {
+      "f": 8900
+    },
+    "dukhatlya": {
+      "f": 8900
+    },
+    "dukhbhar": {
+      "f": 8900
+    },
+    "dukhcha": {
+      "f": 8900
+    },
+    "dukhche": {
+      "f": 8900
+    },
+    "dukhchi": {
+      "f": 8900
+    },
+    "dukhchya": {
+      "f": 8900
+    },
+    "dukhhun": {
+      "f": 8900
+    },
+    "dukhi": {
+      "f": 9100
+    },
+    "dukhkade": {
+      "f": 8900
+    },
+    "dukhla": {
+      "f": 8900
+    },
+    "dukhna": {
+      "f": 8900
+    },
+    "dukht": {
+      "f": 6200
+    },
+    "dukhvar": {
+      "f": 8900
+    },
+    "duki": {
+      "f": 8900
+    },
+    "dukiat": {
+      "f": 8700
+    },
+    "dukiatla": {
+      "f": 8700
+    },
+    "dukiatle": {
+      "f": 8700
+    },
+    "dukiatli": {
+      "f": 8700
+    },
+    "dukiatlya": {
+      "f": 8700
+    },
+    "dukibhar": {
+      "f": 8700
+    },
+    "dukicha": {
+      "f": 8700
+    },
+    "dukiche": {
+      "f": 8700
+    },
+    "dukichi": {
+      "f": 8700
+    },
+    "dukichya": {
+      "f": 8700
+    },
+    "dukihun": {
+      "f": 8700
+    },
+    "dukikade": {
+      "f": 8700
+    },
+    "dukila": {
+      "f": 8700
+    },
+    "dukina": {
+      "f": 8700
+    },
+    "dukit": {
+      "f": 8700
+    },
+    "dukivar": {
+      "f": 8700
+    },
+    "dupahar": {
+      "f": 9200
+    },
+    "dupari": {
+      "f": 7300
+    }
+  }
+}

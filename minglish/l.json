@@ -1,0 +1,820 @@
+{
+  "version": 1.1,
+  "letter": "l",
+  "count": 271,
+  "words": {
+    "laakh": {
+      "f": 9200
+    },
+    "laamb": {
+      "f": 9200
+    },
+    "ladai": {
+      "f": 9000
+    },
+    "ladaiat": {
+      "f": 8800
+    },
+    "ladaiatla": {
+      "f": 8800
+    },
+    "ladaiatle": {
+      "f": 8800
+    },
+    "ladaiatli": {
+      "f": 8800
+    },
+    "ladaiatlya": {
+      "f": 8800
+    },
+    "ladaibhar": {
+      "f": 8800
+    },
+    "ladaicha": {
+      "f": 8800
+    },
+    "ladaiche": {
+      "f": 8800
+    },
+    "ladaichi": {
+      "f": 8800
+    },
+    "ladaichya": {
+      "f": 8800
+    },
+    "ladaihun": {
+      "f": 8800
+    },
+    "ladaikade": {
+      "f": 8800
+    },
+    "ladaila": {
+      "f": 8800
+    },
+    "ladaina": {
+      "f": 8800
+    },
+    "ladait": {
+      "f": 8800
+    },
+    "ladaivar": {
+      "f": 8800
+    },
+    "laddu": {
+      "f": 9100
+    },
+    "lag": {
+      "f": 9300
+    },
+    "lagat": {
+      "f": 9200
+    },
+    "lagatana": {
+      "f": 9200
+    },
+    "lagaycha": {
+      "f": 9200
+    },
+    "lagayche": {
+      "f": 9200
+    },
+    "lagaychi": {
+      "f": 9200
+    },
+    "lagla": {
+      "f": 9200
+    },
+    "lagle": {
+      "f": 9200
+    },
+    "lagli": {
+      "f": 9200
+    },
+    "laglo": {
+      "f": 9200
+    },
+    "lagnar": {
+      "f": 9200
+    },
+    "lagne": {
+      "f": 9200
+    },
+    "lagta": {
+      "f": 9200
+    },
+    "lagte": {
+      "f": 9200
+    },
+    "lagto": {
+      "f": 9200
+    },
+    "lagun": {
+      "f": 9200
+    },
+    "lal": {
+      "f": 9100
+    },
+    "landga": {
+      "f": 8800
+    },
+    "landgaat": {
+      "f": 8600
+    },
+    "landgaatla": {
+      "f": 8600
+    },
+    "landgaatle": {
+      "f": 8600
+    },
+    "landgaatli": {
+      "f": 8600
+    },
+    "landgaatlya": {
+      "f": 8600
+    },
+    "landgabhar": {
+      "f": 8600
+    },
+    "landgacha": {
+      "f": 8600
+    },
+    "landgache": {
+      "f": 8600
+    },
+    "landgachi": {
+      "f": 8600
+    },
+    "landgachya": {
+      "f": 8600
+    },
+    "landgahun": {
+      "f": 8600
+    },
+    "landgakade": {
+      "f": 8600
+    },
+    "landgala": {
+      "f": 8600
+    },
+    "landgana": {
+      "f": 8600
+    },
+    "landgat": {
+      "f": 8600
+    },
+    "landgavar": {
+      "f": 8600
+    },
+    "lasun": {
+      "f": 9100
+    },
+    "lasunat": {
+      "f": 8900
+    },
+    "lasunatla": {
+      "f": 8900
+    },
+    "lasunatle": {
+      "f": 8900
+    },
+    "lasunatli": {
+      "f": 8900
+    },
+    "lasunatlya": {
+      "f": 8900
+    },
+    "lasunbhar": {
+      "f": 8900
+    },
+    "lasuncha": {
+      "f": 8900
+    },
+    "lasunche": {
+      "f": 8900
+    },
+    "lasunchi": {
+      "f": 8900
+    },
+    "lasunchya": {
+      "f": 8900
+    },
+    "lasunhun": {
+      "f": 8900
+    },
+    "lasunkade": {
+      "f": 8900
+    },
+    "lasunla": {
+      "f": 8900
+    },
+    "lasunna": {
+      "f": 8900
+    },
+    "lasunt": {
+      "f": 8900
+    },
+    "lasunvar": {
+      "f": 8900
+    },
+    "laukhar": {
+      "f": 7300
+    },
+    "lav": {
+      "f": 9100
+    },
+    "lavang": {
+      "f": 8900
+    },
+    "lavangat": {
+      "f": 8700
+    },
+    "lavangatla": {
+      "f": 8700
+    },
+    "lavangatle": {
+      "f": 8700
+    },
+    "lavangatli": {
+      "f": 8700
+    },
+    "lavangatlya": {
+      "f": 8700
+    },
+    "lavangbhar": {
+      "f": 8700
+    },
+    "lavangcha": {
+      "f": 8700
+    },
+    "lavangche": {
+      "f": 8700
+    },
+    "lavangchi": {
+      "f": 8700
+    },
+    "lavangchya": {
+      "f": 8700
+    },
+    "lavanghun": {
+      "f": 8700
+    },
+    "lavangkade": {
+      "f": 8700
+    },
+    "lavangla": {
+      "f": 8700
+    },
+    "lavangna": {
+      "f": 8700
+    },
+    "lavangt": {
+      "f": 8700
+    },
+    "lavangvar": {
+      "f": 8700
+    },
+    "lavat": {
+      "f": 9000
+    },
+    "lavatana": {
+      "f": 9000
+    },
+    "lavaycha": {
+      "f": 9000
+    },
+    "lavayche": {
+      "f": 9000
+    },
+    "lavaychi": {
+      "f": 9000
+    },
+    "lavla": {
+      "f": 9000
+    },
+    "lavle": {
+      "f": 9000
+    },
+    "lavli": {
+      "f": 9000
+    },
+    "lavlo": {
+      "f": 9000
+    },
+    "lavnar": {
+      "f": 9000
+    },
+    "lavne": {
+      "f": 9000
+    },
+    "lavta": {
+      "f": 9000
+    },
+    "lavte": {
+      "f": 9000
+    },
+    "lavto": {
+      "f": 9000
+    },
+    "lavun": {
+      "f": 9000
+    },
+    "lay": {
+      "f": 9200
+    },
+    "lekh": {
+      "f": 9000
+    },
+    "lekhak": {
+      "f": 9100
+    },
+    "lekhakat": {
+      "f": 8900
+    },
+    "lekhakatla": {
+      "f": 8900
+    },
+    "lekhakatle": {
+      "f": 8900
+    },
+    "lekhakatli": {
+      "f": 8900
+    },
+    "lekhakatlya": {
+      "f": 8900
+    },
+    "lekhakbhar": {
+      "f": 8900
+    },
+    "lekhakcha": {
+      "f": 8900
+    },
+    "lekhakche": {
+      "f": 8900
+    },
+    "lekhakchi": {
+      "f": 8900
+    },
+    "lekhakchya": {
+      "f": 8900
+    },
+    "lekhakhun": {
+      "f": 8900
+    },
+    "lekhakkade": {
+      "f": 8900
+    },
+    "lekhakla": {
+      "f": 8900
+    },
+    "lekhakna": {
+      "f": 8900
+    },
+    "lekhakt": {
+      "f": 8900
+    },
+    "lekhakvar": {
+      "f": 8900
+    },
+    "lekhat": {
+      "f": 8900
+    },
+    "lekhatana": {
+      "f": 8900
+    },
+    "lekhaycha": {
+      "f": 8900
+    },
+    "lekhayche": {
+      "f": 8900
+    },
+    "lekhaychi": {
+      "f": 8900
+    },
+    "lekhla": {
+      "f": 8900
+    },
+    "lekhle": {
+      "f": 8900
+    },
+    "lekhli": {
+      "f": 8900
+    },
+    "lekhlo": {
+      "f": 8900
+    },
+    "lekhnar": {
+      "f": 8900
+    },
+    "lekhne": {
+      "f": 8900
+    },
+    "lekhta": {
+      "f": 8900
+    },
+    "lekhte": {
+      "f": 8900
+    },
+    "lekhto": {
+      "f": 8900
+    },
+    "lekhun": {
+      "f": 8900
+    },
+    "lekhya": {
+      "f": 8800
+    },
+    "lekhyaat": {
+      "f": 8700
+    },
+    "lekhyaatana": {
+      "f": 8700
+    },
+    "lekhyaaycha": {
+      "f": 8700
+    },
+    "lekhyaayche": {
+      "f": 8700
+    },
+    "lekhyaaychi": {
+      "f": 8700
+    },
+    "lekhyala": {
+      "f": 8700
+    },
+    "lekhyale": {
+      "f": 8700
+    },
+    "lekhyali": {
+      "f": 8700
+    },
+    "lekhyalo": {
+      "f": 8700
+    },
+    "lekhyanar": {
+      "f": 8700
+    },
+    "lekhyane": {
+      "f": 8700
+    },
+    "lekhyata": {
+      "f": 8700
+    },
+    "lekhyate": {
+      "f": 8700
+    },
+    "lekhyato": {
+      "f": 8700
+    },
+    "lekhyaun": {
+      "f": 8700
+    },
+    "lih": {
+      "f": 7200
+    },
+    "lihat": {
+      "f": 8900
+    },
+    "lihatana": {
+      "f": 8900
+    },
+    "lihave": {
+      "f": 6600
+    },
+    "lihaycha": {
+      "f": 6480
+    },
+    "lihayche": {
+      "f": 6500
+    },
+    "lihaychi": {
+      "f": 6500
+    },
+    "lihil": {
+      "f": 6450
+    },
+    "lihila": {
+      "f": 9000
+    },
+    "lihile": {
+      "f": 9000
+    },
+    "lihili": {
+      "f": 9000
+    },
+    "lihinar": {
+      "f": 8800
+    },
+    "lihine": {
+      "f": 8900
+    },
+    "lihite": {
+      "f": 8800
+    },
+    "lihito": {
+      "f": 8800
+    },
+    "lihla": {
+      "f": 6500
+    },
+    "lihle": {
+      "f": 6520
+    },
+    "lihli": {
+      "f": 6520
+    },
+    "lihlo": {
+      "f": 6550
+    },
+    "lihlya": {
+      "f": 6600
+    },
+    "lihnar": {
+      "f": 6500
+    },
+    "lihne": {
+      "f": 8900
+    },
+    "lihrat": {
+      "f": 6400
+    },
+    "lihratana": {
+      "f": 6550
+    },
+    "lihta": {
+      "f": 6520
+    },
+    "lihtat": {
+      "f": 6550
+    },
+    "lihte": {
+      "f": 6500
+    },
+    "lihto": {
+      "f": 6500
+    },
+    "lihu": {
+      "f": 6500
+    },
+    "lihun": {
+      "f": 6600
+    },
+    "lihuy": {
+      "f": 6520
+    },
+    "limbu": {
+      "f": 9100
+    },
+    "limbuat": {
+      "f": 8900
+    },
+    "limbuatla": {
+      "f": 8900
+    },
+    "limbuatle": {
+      "f": 8900
+    },
+    "limbuatli": {
+      "f": 8900
+    },
+    "limbuatlya": {
+      "f": 8900
+    },
+    "limbubhar": {
+      "f": 8900
+    },
+    "limbucha": {
+      "f": 8900
+    },
+    "limbuche": {
+      "f": 8900
+    },
+    "limbuchi": {
+      "f": 8900
+    },
+    "limbuchya": {
+      "f": 8900
+    },
+    "limbuhun": {
+      "f": 8900
+    },
+    "limbukade": {
+      "f": 8900
+    },
+    "limbula": {
+      "f": 8900
+    },
+    "limbuna": {
+      "f": 8900
+    },
+    "limbut": {
+      "f": 8900
+    },
+    "limbuvar": {
+      "f": 8900
+    },
+    "lipi": {
+      "f": 9000
+    },
+    "lipiat": {
+      "f": 8800
+    },
+    "lipiatla": {
+      "f": 8800
+    },
+    "lipiatle": {
+      "f": 8800
+    },
+    "lipiatli": {
+      "f": 8800
+    },
+    "lipiatlya": {
+      "f": 8800
+    },
+    "lipibhar": {
+      "f": 8800
+    },
+    "lipicha": {
+      "f": 8800
+    },
+    "lipiche": {
+      "f": 8800
+    },
+    "lipichi": {
+      "f": 8800
+    },
+    "lipichya": {
+      "f": 8800
+    },
+    "lipihun": {
+      "f": 8800
+    },
+    "lipikade": {
+      "f": 8800
+    },
+    "lipila": {
+      "f": 8800
+    },
+    "lipina": {
+      "f": 8800
+    },
+    "lipit": {
+      "f": 8800
+    },
+    "lipivar": {
+      "f": 8800
+    },
+    "lok": {
+      "f": 7700
+    },
+    "lokar": {
+      "f": 7250
+    },
+    "lokat": {
+      "f": 9200
+    },
+    "lokatla": {
+      "f": 9200
+    },
+    "lokatle": {
+      "f": 9200
+    },
+    "lokatli": {
+      "f": 9200
+    },
+    "lokatlya": {
+      "f": 9200
+    },
+    "lokbhar": {
+      "f": 9200
+    },
+    "lokcha": {
+      "f": 9200
+    },
+    "lokche": {
+      "f": 9200
+    },
+    "lokchi": {
+      "f": 9200
+    },
+    "lokchya": {
+      "f": 9200
+    },
+    "lokhun": {
+      "f": 9200
+    },
+    "lokkade": {
+      "f": 9200
+    },
+    "lokla": {
+      "f": 9200
+    },
+    "lokna": {
+      "f": 9200
+    },
+    "lokt": {
+      "f": 6800
+    },
+    "lokvar": {
+      "f": 9200
+    },
+    "loni": {
+      "f": 9000
+    },
+    "loniat": {
+      "f": 8800
+    },
+    "loniatla": {
+      "f": 8800
+    },
+    "loniatle": {
+      "f": 8800
+    },
+    "loniatli": {
+      "f": 8800
+    },
+    "loniatlya": {
+      "f": 8800
+    },
+    "lonibhar": {
+      "f": 8800
+    },
+    "lonicha": {
+      "f": 8800
+    },
+    "loniche": {
+      "f": 8800
+    },
+    "lonichi": {
+      "f": 8800
+    },
+    "lonichya": {
+      "f": 8800
+    },
+    "lonihun": {
+      "f": 8800
+    },
+    "lonikade": {
+      "f": 8800
+    },
+    "lonila": {
+      "f": 8800
+    },
+    "lonina": {
+      "f": 8800
+    },
+    "lonit": {
+      "f": 8800
+    },
+    "lonivar": {
+      "f": 8800
+    },
+    "lop": {
+      "f": 8600
+    },
+    "lopat": {
+      "f": 8500
+    },
+    "lopatana": {
+      "f": 8500
+    },
+    "lopaycha": {
+      "f": 8500
+    },
+    "lopayche": {
+      "f": 8500
+    },
+    "lopaychi": {
+      "f": 8500
+    },
+    "lopla": {
+      "f": 8500
+    },
+    "lople": {
+      "f": 8500
+    },
+    "lopli": {
+      "f": 8500
+    },
+    "loplo": {
+      "f": 8500
+    },
+    "lopnar": {
+      "f": 8500
+    },
+    "lopne": {
+      "f": 8500
+    },
+    "lopta": {
+      "f": 8500
+    },
+    "lopte": {
+      "f": 8500
+    },
+    "lopto": {
+      "f": 8500
+    },
+    "lopun": {
+      "f": 8500
+    }
+  }
+}

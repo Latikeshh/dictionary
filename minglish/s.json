@@ -1,0 +1,4300 @@
+{
+  "version": 1.1,
+  "letter": "s",
+  "count": 1431,
+  "words": {
+    "saaf": {
+      "f": 9100
+    },
+    "saafat": {
+      "f": 9000
+    },
+    "saafatana": {
+      "f": 9000
+    },
+    "saafaycha": {
+      "f": 9000
+    },
+    "saafayche": {
+      "f": 9000
+    },
+    "saafaychi": {
+      "f": 9000
+    },
+    "saafla": {
+      "f": 9000
+    },
+    "saafle": {
+      "f": 9000
+    },
+    "saafli": {
+      "f": 9000
+    },
+    "saaflo": {
+      "f": 9000
+    },
+    "saafnar": {
+      "f": 9000
+    },
+    "saafne": {
+      "f": 9000
+    },
+    "saafta": {
+      "f": 9000
+    },
+    "saafte": {
+      "f": 9000
+    },
+    "saafto": {
+      "f": 9000
+    },
+    "saafun": {
+      "f": 9000
+    },
+    "saaman": {
+      "f": 9200
+    },
+    "saap": {
+      "f": 9100
+    },
+    "saat": {
+      "f": 9300
+    },
+    "sabha": {
+      "f": 8900
+    },
+    "sabhaat": {
+      "f": 8700
+    },
+    "sabhaatla": {
+      "f": 8700
+    },
+    "sabhaatle": {
+      "f": 8700
+    },
+    "sabhaatli": {
+      "f": 8700
+    },
+    "sabhaatlya": {
+      "f": 8700
+    },
+    "sabhabhar": {
+      "f": 8700
+    },
+    "sabhacha": {
+      "f": 8700
+    },
+    "sabhache": {
+      "f": 8700
+    },
+    "sabhachi": {
+      "f": 8700
+    },
+    "sabhachya": {
+      "f": 8700
+    },
+    "sabhahun": {
+      "f": 8700
+    },
+    "sabhakade": {
+      "f": 8700
+    },
+    "sabhala": {
+      "f": 8700
+    },
+    "sabhana": {
+      "f": 8700
+    },
+    "sabhat": {
+      "f": 8700
+    },
+    "sabhavar": {
+      "f": 8700
+    },
+    "saglikde": {
+      "f": 9100
+    },
+    "saha": {
+      "f": 9300
+    },
+    "sahaat": {
+      "f": 8800
+    },
+    "sahaatana": {
+      "f": 8800
+    },
+    "sahaaycha": {
+      "f": 8800
+    },
+    "sahaayche": {
+      "f": 8800
+    },
+    "sahaaychi": {
+      "f": 8800
+    },
+    "sahaj": {
+      "f": 7300
+    },
+    "sahala": {
+      "f": 8800
+    },
+    "sahale": {
+      "f": 8800
+    },
+    "sahali": {
+      "f": 8800
+    },
+    "sahalo": {
+      "f": 8800
+    },
+    "sahanar": {
+      "f": 8800
+    },
+    "sahane": {
+      "f": 8800
+    },
+    "sahata": {
+      "f": 8800
+    },
+    "sahate": {
+      "f": 8800
+    },
+    "sahato": {
+      "f": 8800
+    },
+    "sahaun": {
+      "f": 8800
+    },
+    "saheb": {
+      "f": 7500
+    },
+    "sahitya": {
+      "f": 8900
+    },
+    "sahityaat": {
+      "f": 8700
+    },
+    "sahityaatla": {
+      "f": 8700
+    },
+    "sahityaatle": {
+      "f": 8700
+    },
+    "sahityaatli": {
+      "f": 8700
+    },
+    "sahityaatlya": {
+      "f": 8700
+    },
+    "sahityabhar": {
+      "f": 8700
+    },
+    "sahityacha": {
+      "f": 8700
+    },
+    "sahityache": {
+      "f": 8700
+    },
+    "sahityachi": {
+      "f": 8700
+    },
+    "sahityachya": {
+      "f": 8700
+    },
+    "sahityahun": {
+      "f": 8700
+    },
+    "sahityakade": {
+      "f": 8700
+    },
+    "sahityala": {
+      "f": 8700
+    },
+    "sahityana": {
+      "f": 8700
+    },
+    "sahityat": {
+      "f": 8700
+    },
+    "sahityavar": {
+      "f": 8700
+    },
+    "sainik": {
+      "f": 9000
+    },
+    "sainikat": {
+      "f": 8800
+    },
+    "sainikatla": {
+      "f": 8800
+    },
+    "sainikatle": {
+      "f": 8800
+    },
+    "sainikatli": {
+      "f": 8800
+    },
+    "sainikatlya": {
+      "f": 8800
+    },
+    "sainikbhar": {
+      "f": 8800
+    },
+    "sainikcha": {
+      "f": 8800
+    },
+    "sainikche": {
+      "f": 8800
+    },
+    "sainikchi": {
+      "f": 8800
+    },
+    "sainikchya": {
+      "f": 8800
+    },
+    "sainikhun": {
+      "f": 8800
+    },
+    "sainikkade": {
+      "f": 8800
+    },
+    "sainikla": {
+      "f": 8800
+    },
+    "sainikna": {
+      "f": 8800
+    },
+    "sainikt": {
+      "f": 8800
+    },
+    "sainikvar": {
+      "f": 8800
+    },
+    "sajav": {
+      "f": 8900
+    },
+    "sajavat": {
+      "f": 8800
+    },
+    "sajavatana": {
+      "f": 8800
+    },
+    "sajavaycha": {
+      "f": 8800
+    },
+    "sajavayche": {
+      "f": 8800
+    },
+    "sajavaychi": {
+      "f": 8800
+    },
+    "sajavla": {
+      "f": 8800
+    },
+    "sajavle": {
+      "f": 8800
+    },
+    "sajavli": {
+      "f": 8800
+    },
+    "sajavlo": {
+      "f": 8800
+    },
+    "sajavnar": {
+      "f": 8800
+    },
+    "sajavne": {
+      "f": 8800
+    },
+    "sajavta": {
+      "f": 8800
+    },
+    "sajavte": {
+      "f": 8800
+    },
+    "sajavto": {
+      "f": 8800
+    },
+    "sajavun": {
+      "f": 8800
+    },
+    "sakal": {
+      "f": 9300
+    },
+    "sakalat": {
+      "f": 9100
+    },
+    "sakalatla": {
+      "f": 9100
+    },
+    "sakalatle": {
+      "f": 9100
+    },
+    "sakalatli": {
+      "f": 9100
+    },
+    "sakalatlya": {
+      "f": 9100
+    },
+    "sakalbhar": {
+      "f": 9100
+    },
+    "sakalcha": {
+      "f": 9100
+    },
+    "sakalche": {
+      "f": 9100
+    },
+    "sakalchi": {
+      "f": 9100
+    },
+    "sakalchya": {
+      "f": 9100
+    },
+    "sakalhun": {
+      "f": 9100
+    },
+    "sakali": {
+      "f": 7400
+    },
+    "sakalkade": {
+      "f": 9100
+    },
+    "sakalla": {
+      "f": 9100
+    },
+    "sakalna": {
+      "f": 9100
+    },
+    "sakalt": {
+      "f": 9100
+    },
+    "sakalvar": {
+      "f": 9100
+    },
+    "sakhar": {
+      "f": 9100
+    },
+    "sakharat": {
+      "f": 8900
+    },
+    "sakharatla": {
+      "f": 8900
+    },
+    "sakharatle": {
+      "f": 8900
+    },
+    "sakharatli": {
+      "f": 8900
+    },
+    "sakharatlya": {
+      "f": 8900
+    },
+    "sakharbhar": {
+      "f": 8900
+    },
+    "sakharcha": {
+      "f": 8900
+    },
+    "sakharche": {
+      "f": 8900
+    },
+    "sakharchi": {
+      "f": 8900
+    },
+    "sakharchya": {
+      "f": 8900
+    },
+    "sakharhun": {
+      "f": 8900
+    },
+    "sakharkade": {
+      "f": 8900
+    },
+    "sakharla": {
+      "f": 8900
+    },
+    "sakharna": {
+      "f": 8900
+    },
+    "sakhart": {
+      "f": 8900
+    },
+    "sakharvar": {
+      "f": 8900
+    },
+    "salla": {
+      "f": 9000
+    },
+    "sallaat": {
+      "f": 8800
+    },
+    "sallaatla": {
+      "f": 8800
+    },
+    "sallaatle": {
+      "f": 8800
+    },
+    "sallaatli": {
+      "f": 8800
+    },
+    "sallaatlya": {
+      "f": 8800
+    },
+    "sallabhar": {
+      "f": 8800
+    },
+    "sallacha": {
+      "f": 8800
+    },
+    "sallache": {
+      "f": 8800
+    },
+    "sallachi": {
+      "f": 8800
+    },
+    "sallachya": {
+      "f": 8800
+    },
+    "sallahun": {
+      "f": 8800
+    },
+    "sallakade": {
+      "f": 8800
+    },
+    "sallala": {
+      "f": 8800
+    },
+    "sallana": {
+      "f": 8800
+    },
+    "sallat": {
+      "f": 8800
+    },
+    "sallavar": {
+      "f": 8800
+    },
+    "samadhan": {
+      "f": 7100
+    },
+    "samadhi": {
+      "f": 8900
+    },
+    "samadhiat": {
+      "f": 8700
+    },
+    "samadhiatla": {
+      "f": 8700
+    },
+    "samadhiatle": {
+      "f": 8700
+    },
+    "samadhiatli": {
+      "f": 8700
+    },
+    "samadhiatlya": {
+      "f": 8700
+    },
+    "samadhibhar": {
+      "f": 8700
+    },
+    "samadhicha": {
+      "f": 8700
+    },
+    "samadhiche": {
+      "f": 8700
+    },
+    "samadhichi": {
+      "f": 8700
+    },
+    "samadhichya": {
+      "f": 8700
+    },
+    "samadhihun": {
+      "f": 8700
+    },
+    "samadhikade": {
+      "f": 8700
+    },
+    "samadhila": {
+      "f": 8700
+    },
+    "samadhina": {
+      "f": 8700
+    },
+    "samadhit": {
+      "f": 8700
+    },
+    "samadhivar": {
+      "f": 8700
+    },
+    "samaj": {
+      "f": 7300
+    },
+    "samajat": {
+      "f": 9000
+    },
+    "samajatana": {
+      "f": 9000
+    },
+    "samajave": {
+      "f": 6700
+    },
+    "samajaycha": {
+      "f": 6580
+    },
+    "samajayche": {
+      "f": 6600
+    },
+    "samajaychi": {
+      "f": 6600
+    },
+    "samajil": {
+      "f": 6550
+    },
+    "samajla": {
+      "f": 6600
+    },
+    "samajle": {
+      "f": 6620
+    },
+    "samajli": {
+      "f": 6620
+    },
+    "samajlo": {
+      "f": 6650
+    },
+    "samajlya": {
+      "f": 6700
+    },
+    "samajnar": {
+      "f": 6600
+    },
+    "samajne": {
+      "f": 9000
+    },
+    "samajrat": {
+      "f": 6500
+    },
+    "samajratana": {
+      "f": 6650
+    },
+    "samajta": {
+      "f": 6620
+    },
+    "samajtat": {
+      "f": 6650
+    },
+    "samajte": {
+      "f": 6600
+    },
+    "samajto": {
+      "f": 6600
+    },
+    "samaju": {
+      "f": 6600
+    },
+    "samajun": {
+      "f": 6700
+    },
+    "samajuy": {
+      "f": 6620
+    },
+    "samapta": {
+      "f": 8900
+    },
+    "samaptaat": {
+      "f": 8800
+    },
+    "samaptaatana": {
+      "f": 8800
+    },
+    "samaptaaycha": {
+      "f": 8800
+    },
+    "samaptaayche": {
+      "f": 8800
+    },
+    "samaptaaychi": {
+      "f": 8800
+    },
+    "samaptala": {
+      "f": 8800
+    },
+    "samaptale": {
+      "f": 8800
+    },
+    "samaptali": {
+      "f": 8800
+    },
+    "samaptalo": {
+      "f": 8800
+    },
+    "samaptanar": {
+      "f": 8800
+    },
+    "samaptane": {
+      "f": 8800
+    },
+    "samaptata": {
+      "f": 8800
+    },
+    "samaptate": {
+      "f": 8800
+    },
+    "samaptato": {
+      "f": 8800
+    },
+    "samaptaun": {
+      "f": 8800
+    },
+    "samarthya": {
+      "f": 9000
+    },
+    "samarthyaat": {
+      "f": 8800
+    },
+    "samarthyacha": {
+      "f": 8800
+    },
+    "samarthyache": {
+      "f": 8800
+    },
+    "samarthyachi": {
+      "f": 8800
+    },
+    "samarthyahun": {
+      "f": 8800
+    },
+    "samarthyala": {
+      "f": 8800
+    },
+    "samarthyana": {
+      "f": 8800
+    },
+    "samarthyat": {
+      "f": 8800
+    },
+    "samarthyavar": {
+      "f": 8800
+    },
+    "samashya": {
+      "f": 7200
+    },
+    "samashyaat": {
+      "f": 8900
+    },
+    "samashyaatla": {
+      "f": 8900
+    },
+    "samashyaatle": {
+      "f": 8900
+    },
+    "samashyaatli": {
+      "f": 8900
+    },
+    "samashyabhar": {
+      "f": 8900
+    },
+    "samashyacha": {
+      "f": 8900
+    },
+    "samashyache": {
+      "f": 8900
+    },
+    "samashyachi": {
+      "f": 8900
+    },
+    "samashyachya": {
+      "f": 8900
+    },
+    "samashyahun": {
+      "f": 8900
+    },
+    "samashyakade": {
+      "f": 8900
+    },
+    "samashyala": {
+      "f": 8900
+    },
+    "samashyana": {
+      "f": 8900
+    },
+    "samashyat": {
+      "f": 8900
+    },
+    "samashyavar": {
+      "f": 8900
+    },
+    "samay": {
+      "f": 9200
+    },
+    "samayat": {
+      "f": 9000
+    },
+    "samayatla": {
+      "f": 9000
+    },
+    "samayatle": {
+      "f": 9000
+    },
+    "samayatli": {
+      "f": 9000
+    },
+    "samayatlya": {
+      "f": 9000
+    },
+    "samaybhar": {
+      "f": 9000
+    },
+    "samaycha": {
+      "f": 9000
+    },
+    "samayche": {
+      "f": 9000
+    },
+    "samaychi": {
+      "f": 9000
+    },
+    "samaychya": {
+      "f": 9000
+    },
+    "samayhun": {
+      "f": 9000
+    },
+    "samaykade": {
+      "f": 9000
+    },
+    "samayla": {
+      "f": 9000
+    },
+    "samayna": {
+      "f": 9000
+    },
+    "samayt": {
+      "f": 9000
+    },
+    "samayvar": {
+      "f": 9000
+    },
+    "sambhal": {
+      "f": 9100
+    },
+    "sambhalat": {
+      "f": 9000
+    },
+    "sambhalatana": {
+      "f": 9000
+    },
+    "sambhalaycha": {
+      "f": 9000
+    },
+    "sambhalayche": {
+      "f": 9000
+    },
+    "sambhalaychi": {
+      "f": 9000
+    },
+    "sambhalla": {
+      "f": 9000
+    },
+    "sambhalle": {
+      "f": 9000
+    },
+    "sambhalli": {
+      "f": 9000
+    },
+    "sambhallo": {
+      "f": 9000
+    },
+    "sambhalnar": {
+      "f": 9000
+    },
+    "sambhalne": {
+      "f": 9000
+    },
+    "sambhalta": {
+      "f": 9000
+    },
+    "sambhalte": {
+      "f": 9000
+    },
+    "sambhalto": {
+      "f": 9000
+    },
+    "sambhalun": {
+      "f": 9000
+    },
+    "samjav": {
+      "f": 9100
+    },
+    "samjavat": {
+      "f": 9000
+    },
+    "samjavatana": {
+      "f": 9000
+    },
+    "samjavaycha": {
+      "f": 9000
+    },
+    "samjavayche": {
+      "f": 9000
+    },
+    "samjavaychi": {
+      "f": 9000
+    },
+    "samjavla": {
+      "f": 9000
+    },
+    "samjavle": {
+      "f": 9000
+    },
+    "samjavli": {
+      "f": 9000
+    },
+    "samjavlo": {
+      "f": 9000
+    },
+    "samjavnar": {
+      "f": 9000
+    },
+    "samjavne": {
+      "f": 9000
+    },
+    "samjavta": {
+      "f": 9000
+    },
+    "samjavte": {
+      "f": 9000
+    },
+    "samjavto": {
+      "f": 9000
+    },
+    "samjavun": {
+      "f": 9000
+    },
+    "samor": {
+      "f": 7300
+    },
+    "sampadak": {
+      "f": 8900
+    },
+    "sampadakat": {
+      "f": 8700
+    },
+    "sampadakatla": {
+      "f": 8700
+    },
+    "sampadakatle": {
+      "f": 8700
+    },
+    "sampadakatli": {
+      "f": 8700
+    },
+    "sampadakbhar": {
+      "f": 8700
+    },
+    "sampadakcha": {
+      "f": 8700
+    },
+    "sampadakche": {
+      "f": 8700
+    },
+    "sampadakchi": {
+      "f": 8700
+    },
+    "sampadakchya": {
+      "f": 8700
+    },
+    "sampadakhun": {
+      "f": 8700
+    },
+    "sampadakkade": {
+      "f": 8700
+    },
+    "sampadakla": {
+      "f": 8700
+    },
+    "sampadakna": {
+      "f": 8700
+    },
+    "sampadakt": {
+      "f": 8700
+    },
+    "sampadakvar": {
+      "f": 8700
+    },
+    "sampatti": {
+      "f": 8900
+    },
+    "sampattiat": {
+      "f": 8700
+    },
+    "sampattiatla": {
+      "f": 8700
+    },
+    "sampattiatle": {
+      "f": 8700
+    },
+    "sampattiatli": {
+      "f": 8700
+    },
+    "sampattibhar": {
+      "f": 8700
+    },
+    "sampatticha": {
+      "f": 8700
+    },
+    "sampattiche": {
+      "f": 8700
+    },
+    "sampattichi": {
+      "f": 8700
+    },
+    "sampattichya": {
+      "f": 8700
+    },
+    "sampattihun": {
+      "f": 8700
+    },
+    "sampattikade": {
+      "f": 8700
+    },
+    "sampattila": {
+      "f": 8700
+    },
+    "sampattina": {
+      "f": 8700
+    },
+    "sampattit": {
+      "f": 8700
+    },
+    "sampattivar": {
+      "f": 8700
+    },
+    "samudra": {
+      "f": 7100
+    },
+    "samudraat": {
+      "f": 8800
+    },
+    "samudraatla": {
+      "f": 8800
+    },
+    "samudraatle": {
+      "f": 8800
+    },
+    "samudraatli": {
+      "f": 8800
+    },
+    "samudraatlya": {
+      "f": 8800
+    },
+    "samudrabhar": {
+      "f": 8800
+    },
+    "samudracha": {
+      "f": 8800
+    },
+    "samudrache": {
+      "f": 8800
+    },
+    "samudrachi": {
+      "f": 8800
+    },
+    "samudrachya": {
+      "f": 8800
+    },
+    "samudrahun": {
+      "f": 8800
+    },
+    "samudrakade": {
+      "f": 8800
+    },
+    "samudrala": {
+      "f": 8800
+    },
+    "samudrana": {
+      "f": 8800
+    },
+    "samudrat": {
+      "f": 6200
+    },
+    "samudravar": {
+      "f": 8800
+    },
+    "samvad": {
+      "f": 9000
+    },
+    "samvadat": {
+      "f": 8800
+    },
+    "samvadatla": {
+      "f": 8800
+    },
+    "samvadatle": {
+      "f": 8800
+    },
+    "samvadatli": {
+      "f": 8800
+    },
+    "samvadatlya": {
+      "f": 8800
+    },
+    "samvadbhar": {
+      "f": 8800
+    },
+    "samvadcha": {
+      "f": 8800
+    },
+    "samvadche": {
+      "f": 8800
+    },
+    "samvadchi": {
+      "f": 8800
+    },
+    "samvadchya": {
+      "f": 8800
+    },
+    "samvadhun": {
+      "f": 8800
+    },
+    "samvadkade": {
+      "f": 8800
+    },
+    "samvadla": {
+      "f": 8800
+    },
+    "samvadna": {
+      "f": 8800
+    },
+    "samvadt": {
+      "f": 8800
+    },
+    "samvadvar": {
+      "f": 8800
+    },
+    "san": {
+      "f": 9200
+    },
+    "sanat": {
+      "f": 9000
+    },
+    "sanatla": {
+      "f": 9000
+    },
+    "sanatle": {
+      "f": 9000
+    },
+    "sanatli": {
+      "f": 9000
+    },
+    "sanatlya": {
+      "f": 9000
+    },
+    "sanbhar": {
+      "f": 9000
+    },
+    "sancha": {
+      "f": 9000
+    },
+    "sanche": {
+      "f": 9000
+    },
+    "sanchi": {
+      "f": 9000
+    },
+    "sanchya": {
+      "f": 9000
+    },
+    "sandesh": {
+      "f": 9200
+    },
+    "sandeshat": {
+      "f": 9000
+    },
+    "sandeshatla": {
+      "f": 9000
+    },
+    "sandeshatle": {
+      "f": 9000
+    },
+    "sandeshatli": {
+      "f": 9000
+    },
+    "sandeshatlya": {
+      "f": 9000
+    },
+    "sandeshbhar": {
+      "f": 9000
+    },
+    "sandeshcha": {
+      "f": 9000
+    },
+    "sandeshche": {
+      "f": 9000
+    },
+    "sandeshchi": {
+      "f": 9000
+    },
+    "sandeshchya": {
+      "f": 9000
+    },
+    "sandeshhun": {
+      "f": 9000
+    },
+    "sandeshkade": {
+      "f": 9000
+    },
+    "sandeshla": {
+      "f": 9000
+    },
+    "sandeshna": {
+      "f": 9000
+    },
+    "sandesht": {
+      "f": 9000
+    },
+    "sandeshvar": {
+      "f": 9000
+    },
+    "sandhyakal": {
+      "f": 9200
+    },
+    "sandhyakalat": {
+      "f": 9000
+    },
+    "sandhyakali": {
+      "f": 7200
+    },
+    "sandhyakalla": {
+      "f": 9000
+    },
+    "sandhyakalna": {
+      "f": 9000
+    },
+    "sandhyakalt": {
+      "f": 9000
+    },
+    "sang": {
+      "f": 9200
+    },
+    "sangat": {
+      "f": 9200
+    },
+    "sangatana": {
+      "f": 9200
+    },
+    "sangave": {
+      "f": 7100
+    },
+    "sangaycha": {
+      "f": 6980
+    },
+    "sangayche": {
+      "f": 7000
+    },
+    "sangaychi": {
+      "f": 7000
+    },
+    "sangeet": {
+      "f": 9200
+    },
+    "sangeetat": {
+      "f": 9000
+    },
+    "sangeetatla": {
+      "f": 9000
+    },
+    "sangeetatle": {
+      "f": 9000
+    },
+    "sangeetatli": {
+      "f": 9000
+    },
+    "sangeetatlya": {
+      "f": 9000
+    },
+    "sangeetbhar": {
+      "f": 9000
+    },
+    "sangeetcha": {
+      "f": 9000
+    },
+    "sangeetche": {
+      "f": 9000
+    },
+    "sangeetchi": {
+      "f": 9000
+    },
+    "sangeetchya": {
+      "f": 9000
+    },
+    "sangeethun": {
+      "f": 9000
+    },
+    "sangeetkade": {
+      "f": 9000
+    },
+    "sangeetla": {
+      "f": 9000
+    },
+    "sangeetna": {
+      "f": 9000
+    },
+    "sangeett": {
+      "f": 9000
+    },
+    "sangeetvar": {
+      "f": 9000
+    },
+    "sangh": {
+      "f": 9000
+    },
+    "sangharsh": {
+      "f": 9000
+    },
+    "sangharshat": {
+      "f": 8800
+    },
+    "sangharshcha": {
+      "f": 8800
+    },
+    "sangharshche": {
+      "f": 8800
+    },
+    "sangharshchi": {
+      "f": 8800
+    },
+    "sangharshhun": {
+      "f": 8800
+    },
+    "sangharshla": {
+      "f": 8800
+    },
+    "sangharshna": {
+      "f": 8800
+    },
+    "sangharsht": {
+      "f": 8800
+    },
+    "sangharshvar": {
+      "f": 8800
+    },
+    "sanghat": {
+      "f": 8800
+    },
+    "sanghatla": {
+      "f": 8800
+    },
+    "sanghatle": {
+      "f": 8800
+    },
+    "sanghatli": {
+      "f": 8800
+    },
+    "sanghatlya": {
+      "f": 8800
+    },
+    "sanghbhar": {
+      "f": 8800
+    },
+    "sanghcha": {
+      "f": 8800
+    },
+    "sanghche": {
+      "f": 8800
+    },
+    "sanghchi": {
+      "f": 8800
+    },
+    "sanghchya": {
+      "f": 8800
+    },
+    "sanghhun": {
+      "f": 8800
+    },
+    "sanghkade": {
+      "f": 8800
+    },
+    "sanghla": {
+      "f": 8800
+    },
+    "sanghna": {
+      "f": 8800
+    },
+    "sanght": {
+      "f": 8800
+    },
+    "sanghvar": {
+      "f": 8800
+    },
+    "sangil": {
+      "f": 6950
+    },
+    "sangitla": {
+      "f": 9300
+    },
+    "sangitle": {
+      "f": 9300
+    },
+    "sangitli": {
+      "f": 9300
+    },
+    "sangitlo": {
+      "f": 9200
+    },
+    "sangla": {
+      "f": 7000
+    },
+    "sangle": {
+      "f": 7020
+    },
+    "sangli": {
+      "f": 7020
+    },
+    "sanglo": {
+      "f": 7050
+    },
+    "sanglya": {
+      "f": 7100
+    },
+    "sangnak": {
+      "f": 9100
+    },
+    "sangnakat": {
+      "f": 8900
+    },
+    "sangnakatla": {
+      "f": 8900
+    },
+    "sangnakatle": {
+      "f": 8900
+    },
+    "sangnakatli": {
+      "f": 8900
+    },
+    "sangnakatlya": {
+      "f": 8900
+    },
+    "sangnakbhar": {
+      "f": 8900
+    },
+    "sangnakcha": {
+      "f": 8900
+    },
+    "sangnakche": {
+      "f": 8900
+    },
+    "sangnakchi": {
+      "f": 8900
+    },
+    "sangnakchya": {
+      "f": 8900
+    },
+    "sangnakhun": {
+      "f": 8900
+    },
+    "sangnakkade": {
+      "f": 8900
+    },
+    "sangnakla": {
+      "f": 8900
+    },
+    "sangnakna": {
+      "f": 8900
+    },
+    "sangnakt": {
+      "f": 8900
+    },
+    "sangnakvar": {
+      "f": 8900
+    },
+    "sangnar": {
+      "f": 7000
+    },
+    "sangne": {
+      "f": 9200
+    },
+    "sangrat": {
+      "f": 6900
+    },
+    "sangratana": {
+      "f": 7050
+    },
+    "sangta": {
+      "f": 7020
+    },
+    "sangtat": {
+      "f": 7050
+    },
+    "sangte": {
+      "f": 7000
+    },
+    "sangto": {
+      "f": 7000
+    },
+    "sangu": {
+      "f": 7000
+    },
+    "sangun": {
+      "f": 7100
+    },
+    "sanguy": {
+      "f": 7020
+    },
+    "sanhun": {
+      "f": 9000
+    },
+    "sankade": {
+      "f": 9000
+    },
+    "sankat": {
+      "f": 9100
+    },
+    "sankatat": {
+      "f": 8900
+    },
+    "sankatatla": {
+      "f": 8900
+    },
+    "sankatatle": {
+      "f": 8900
+    },
+    "sankatatli": {
+      "f": 8900
+    },
+    "sankatatlya": {
+      "f": 8900
+    },
+    "sankatbhar": {
+      "f": 8900
+    },
+    "sankatcha": {
+      "f": 8900
+    },
+    "sankatche": {
+      "f": 8900
+    },
+    "sankatchi": {
+      "f": 8900
+    },
+    "sankatchya": {
+      "f": 8900
+    },
+    "sankathun": {
+      "f": 8900
+    },
+    "sankatkade": {
+      "f": 8900
+    },
+    "sankatla": {
+      "f": 8900
+    },
+    "sankatna": {
+      "f": 8900
+    },
+    "sankatt": {
+      "f": 8900
+    },
+    "sankatvar": {
+      "f": 8900
+    },
+    "sanla": {
+      "f": 9000
+    },
+    "sanman": {
+      "f": 9000
+    },
+    "sanmanat": {
+      "f": 8800
+    },
+    "sanmanatla": {
+      "f": 8800
+    },
+    "sanmanatle": {
+      "f": 8800
+    },
+    "sanmanatli": {
+      "f": 8800
+    },
+    "sanmanatlya": {
+      "f": 8800
+    },
+    "sanmanbhar": {
+      "f": 8800
+    },
+    "sanmancha": {
+      "f": 8800
+    },
+    "sanmanche": {
+      "f": 8800
+    },
+    "sanmanchi": {
+      "f": 8800
+    },
+    "sanmanchya": {
+      "f": 8800
+    },
+    "sanmanhun": {
+      "f": 8800
+    },
+    "sanmankade": {
+      "f": 8800
+    },
+    "sanmanla": {
+      "f": 8800
+    },
+    "sanmanna": {
+      "f": 8800
+    },
+    "sanmant": {
+      "f": 8800
+    },
+    "sanmanvar": {
+      "f": 8800
+    },
+    "sanna": {
+      "f": 9000
+    },
+    "sanstha": {
+      "f": 9100
+    },
+    "sansthaat": {
+      "f": 8900
+    },
+    "sansthaatla": {
+      "f": 8900
+    },
+    "sansthaatle": {
+      "f": 8900
+    },
+    "sansthaatli": {
+      "f": 8900
+    },
+    "sansthaatlya": {
+      "f": 8900
+    },
+    "sansthabhar": {
+      "f": 8900
+    },
+    "sansthacha": {
+      "f": 8900
+    },
+    "sansthache": {
+      "f": 8900
+    },
+    "sansthachi": {
+      "f": 8900
+    },
+    "sansthachya": {
+      "f": 8900
+    },
+    "sansthahun": {
+      "f": 8900
+    },
+    "sansthakade": {
+      "f": 8900
+    },
+    "sansthala": {
+      "f": 8900
+    },
+    "sansthana": {
+      "f": 8900
+    },
+    "sansthat": {
+      "f": 8900
+    },
+    "sansthavar": {
+      "f": 8900
+    },
+    "sant": {
+      "f": 9000
+    },
+    "santre": {
+      "f": 9100
+    },
+    "santreat": {
+      "f": 8900
+    },
+    "santreatla": {
+      "f": 8900
+    },
+    "santreatle": {
+      "f": 8900
+    },
+    "santreatli": {
+      "f": 8900
+    },
+    "santreatlya": {
+      "f": 8900
+    },
+    "santrebhar": {
+      "f": 8900
+    },
+    "santrecha": {
+      "f": 8900
+    },
+    "santreche": {
+      "f": 8900
+    },
+    "santrechi": {
+      "f": 8900
+    },
+    "santrechya": {
+      "f": 8900
+    },
+    "santrehun": {
+      "f": 8900
+    },
+    "santrekade": {
+      "f": 8900
+    },
+    "santrela": {
+      "f": 8900
+    },
+    "santrena": {
+      "f": 8900
+    },
+    "santret": {
+      "f": 8900
+    },
+    "santrevar": {
+      "f": 8900
+    },
+    "sanvar": {
+      "f": 9000
+    },
+    "sar": {
+      "f": 8700
+    },
+    "sarat": {
+      "f": 8600
+    },
+    "saratana": {
+      "f": 8600
+    },
+    "saraycha": {
+      "f": 8600
+    },
+    "sarayche": {
+      "f": 8600
+    },
+    "saraychi": {
+      "f": 8600
+    },
+    "sarla": {
+      "f": 8600
+    },
+    "sarle": {
+      "f": 8600
+    },
+    "sarli": {
+      "f": 8600
+    },
+    "sarlo": {
+      "f": 8600
+    },
+    "sarnar": {
+      "f": 8600
+    },
+    "sarne": {
+      "f": 8600
+    },
+    "sarpanch": {
+      "f": 9100
+    },
+    "sarpanchat": {
+      "f": 8900
+    },
+    "sarpanchatla": {
+      "f": 8900
+    },
+    "sarpanchatle": {
+      "f": 8900
+    },
+    "sarpanchatli": {
+      "f": 8900
+    },
+    "sarpanchbhar": {
+      "f": 8900
+    },
+    "sarpanchcha": {
+      "f": 8900
+    },
+    "sarpanchche": {
+      "f": 8900
+    },
+    "sarpanchchi": {
+      "f": 8900
+    },
+    "sarpanchchya": {
+      "f": 8900
+    },
+    "sarpanchhun": {
+      "f": 8900
+    },
+    "sarpanchkade": {
+      "f": 8900
+    },
+    "sarpanchla": {
+      "f": 8900
+    },
+    "sarpanchna": {
+      "f": 8900
+    },
+    "sarpancht": {
+      "f": 8900
+    },
+    "sarpanchvar": {
+      "f": 8900
+    },
+    "sarta": {
+      "f": 8600
+    },
+    "sarte": {
+      "f": 8600
+    },
+    "sarto": {
+      "f": 8600
+    },
+    "sarun": {
+      "f": 8600
+    },
+    "sassa": {
+      "f": 9000
+    },
+    "sassaat": {
+      "f": 8800
+    },
+    "sassaatla": {
+      "f": 8800
+    },
+    "sassaatle": {
+      "f": 8800
+    },
+    "sassaatli": {
+      "f": 8800
+    },
+    "sassaatlya": {
+      "f": 8800
+    },
+    "sassabhar": {
+      "f": 8800
+    },
+    "sassacha": {
+      "f": 8800
+    },
+    "sassache": {
+      "f": 8800
+    },
+    "sassachi": {
+      "f": 8800
+    },
+    "sassachya": {
+      "f": 8800
+    },
+    "sassahun": {
+      "f": 8800
+    },
+    "sassakade": {
+      "f": 8800
+    },
+    "sassala": {
+      "f": 8800
+    },
+    "sassana": {
+      "f": 8800
+    },
+    "sassat": {
+      "f": 8800
+    },
+    "sassavar": {
+      "f": 8800
+    },
+    "satya": {
+      "f": 7200
+    },
+    "satyaat": {
+      "f": 9000
+    },
+    "satyaatla": {
+      "f": 9000
+    },
+    "satyaatle": {
+      "f": 9000
+    },
+    "satyaatli": {
+      "f": 9000
+    },
+    "satyaatlya": {
+      "f": 9000
+    },
+    "satyabhar": {
+      "f": 9000
+    },
+    "satyacha": {
+      "f": 9000
+    },
+    "satyache": {
+      "f": 9000
+    },
+    "satyachi": {
+      "f": 9000
+    },
+    "satyachya": {
+      "f": 9000
+    },
+    "satyagraha": {
+      "f": 9000
+    },
+    "satyagrahaat": {
+      "f": 8800
+    },
+    "satyagrahala": {
+      "f": 8800
+    },
+    "satyagrahana": {
+      "f": 8800
+    },
+    "satyagrahat": {
+      "f": 8800
+    },
+    "satyahun": {
+      "f": 9000
+    },
+    "satyakade": {
+      "f": 9000
+    },
+    "satyala": {
+      "f": 9000
+    },
+    "satyana": {
+      "f": 9000
+    },
+    "satyat": {
+      "f": 9000
+    },
+    "satyavar": {
+      "f": 9000
+    },
+    "sena": {
+      "f": 8900
+    },
+    "senaat": {
+      "f": 8700
+    },
+    "senaatla": {
+      "f": 8700
+    },
+    "senaatle": {
+      "f": 8700
+    },
+    "senaatli": {
+      "f": 8700
+    },
+    "senaatlya": {
+      "f": 8700
+    },
+    "senabhar": {
+      "f": 8700
+    },
+    "senacha": {
+      "f": 8700
+    },
+    "senache": {
+      "f": 8700
+    },
+    "senachi": {
+      "f": 8700
+    },
+    "senachya": {
+      "f": 8700
+    },
+    "senahun": {
+      "f": 8700
+    },
+    "senakade": {
+      "f": 8700
+    },
+    "senala": {
+      "f": 8700
+    },
+    "senana": {
+      "f": 8700
+    },
+    "senat": {
+      "f": 8700
+    },
+    "senavar": {
+      "f": 8700
+    },
+    "sewak": {
+      "f": 9000
+    },
+    "sewakat": {
+      "f": 8800
+    },
+    "sewakatla": {
+      "f": 8800
+    },
+    "sewakatle": {
+      "f": 8800
+    },
+    "sewakatli": {
+      "f": 8800
+    },
+    "sewakatlya": {
+      "f": 8800
+    },
+    "sewakbhar": {
+      "f": 8800
+    },
+    "sewakcha": {
+      "f": 8800
+    },
+    "sewakche": {
+      "f": 8800
+    },
+    "sewakchi": {
+      "f": 8800
+    },
+    "sewakchya": {
+      "f": 8800
+    },
+    "sewakhun": {
+      "f": 8800
+    },
+    "sewakkade": {
+      "f": 8800
+    },
+    "sewakla": {
+      "f": 8800
+    },
+    "sewakna": {
+      "f": 8800
+    },
+    "sewakt": {
+      "f": 8800
+    },
+    "sewakvar": {
+      "f": 8800
+    },
+    "shaala": {
+      "f": 9400
+    },
+    "shabash": {
+      "f": 9100
+    },
+    "shabda": {
+      "f": 9300
+    },
+    "shabdaat": {
+      "f": 9100
+    },
+    "shabdaatla": {
+      "f": 9100
+    },
+    "shabdaatle": {
+      "f": 9100
+    },
+    "shabdaatli": {
+      "f": 9100
+    },
+    "shabdaatlya": {
+      "f": 9100
+    },
+    "shabdabhar": {
+      "f": 9100
+    },
+    "shabdacha": {
+      "f": 9100
+    },
+    "shabdache": {
+      "f": 9100
+    },
+    "shabdachi": {
+      "f": 9100
+    },
+    "shabdachya": {
+      "f": 9100
+    },
+    "shabdahun": {
+      "f": 9100
+    },
+    "shabdakade": {
+      "f": 9100
+    },
+    "shabdala": {
+      "f": 9100
+    },
+    "shabdana": {
+      "f": 9100
+    },
+    "shabdat": {
+      "f": 9100
+    },
+    "shabdavar": {
+      "f": 9100
+    },
+    "shahar": {
+      "f": 7500
+    },
+    "shaharat": {
+      "f": 9100
+    },
+    "shaharatla": {
+      "f": 9100
+    },
+    "shaharatle": {
+      "f": 9100
+    },
+    "shaharatli": {
+      "f": 9100
+    },
+    "shaharatlya": {
+      "f": 9100
+    },
+    "shaharbhar": {
+      "f": 9100
+    },
+    "shaharcha": {
+      "f": 9100
+    },
+    "shaharche": {
+      "f": 9100
+    },
+    "shaharchi": {
+      "f": 9100
+    },
+    "shaharchya": {
+      "f": 9100
+    },
+    "shaharhun": {
+      "f": 9100
+    },
+    "shaharkade": {
+      "f": 9100
+    },
+    "shaharla": {
+      "f": 9100
+    },
+    "shaharna": {
+      "f": 9100
+    },
+    "shahart": {
+      "f": 6600
+    },
+    "shaharvar": {
+      "f": 9100
+    },
+    "shai": {
+      "f": 8800
+    },
+    "shaiat": {
+      "f": 8600
+    },
+    "shaiatla": {
+      "f": 8600
+    },
+    "shaiatle": {
+      "f": 8600
+    },
+    "shaiatli": {
+      "f": 8600
+    },
+    "shaiatlya": {
+      "f": 8600
+    },
+    "shaibhar": {
+      "f": 8600
+    },
+    "shaicha": {
+      "f": 8600
+    },
+    "shaiche": {
+      "f": 8600
+    },
+    "shaichi": {
+      "f": 8600
+    },
+    "shaichya": {
+      "f": 8600
+    },
+    "shaihun": {
+      "f": 8600
+    },
+    "shaikade": {
+      "f": 8600
+    },
+    "shaila": {
+      "f": 8600
+    },
+    "shaina": {
+      "f": 8600
+    },
+    "shait": {
+      "f": 8600
+    },
+    "shaivar": {
+      "f": 8600
+    },
+    "shakha": {
+      "f": 9000
+    },
+    "shakhaat": {
+      "f": 8800
+    },
+    "shakhaatla": {
+      "f": 8800
+    },
+    "shakhaatle": {
+      "f": 8800
+    },
+    "shakhaatli": {
+      "f": 8800
+    },
+    "shakhaatlya": {
+      "f": 8800
+    },
+    "shakhabhar": {
+      "f": 8800
+    },
+    "shakhacha": {
+      "f": 8800
+    },
+    "shakhache": {
+      "f": 8800
+    },
+    "shakhachi": {
+      "f": 8800
+    },
+    "shakhachya": {
+      "f": 8800
+    },
+    "shakhahun": {
+      "f": 8800
+    },
+    "shakhakade": {
+      "f": 8800
+    },
+    "shakhala": {
+      "f": 8800
+    },
+    "shakhana": {
+      "f": 8800
+    },
+    "shakhat": {
+      "f": 8800
+    },
+    "shakhavar": {
+      "f": 8800
+    },
+    "shaktimaan": {
+      "f": 8900
+    },
+    "shaktimaanat": {
+      "f": 8700
+    },
+    "shaktimaanla": {
+      "f": 8700
+    },
+    "shaktimaanna": {
+      "f": 8700
+    },
+    "shaktimaant": {
+      "f": 8700
+    },
+    "shakya": {
+      "f": 7300
+    },
+    "shala": {
+      "f": 7500
+    },
+    "shalaat": {
+      "f": 9200
+    },
+    "shalaatla": {
+      "f": 9200
+    },
+    "shalaatle": {
+      "f": 9200
+    },
+    "shalaatli": {
+      "f": 9200
+    },
+    "shalaatlya": {
+      "f": 9200
+    },
+    "shalabhar": {
+      "f": 9200
+    },
+    "shalacha": {
+      "f": 9200
+    },
+    "shalache": {
+      "f": 9200
+    },
+    "shalachi": {
+      "f": 9200
+    },
+    "shalachya": {
+      "f": 9200
+    },
+    "shalahun": {
+      "f": 9200
+    },
+    "shalakade": {
+      "f": 9200
+    },
+    "shalala": {
+      "f": 9200
+    },
+    "shalana": {
+      "f": 9200
+    },
+    "shalat": {
+      "f": 9200
+    },
+    "shalavar": {
+      "f": 9200
+    },
+    "shambhar": {
+      "f": 9200
+    },
+    "shanivar": {
+      "f": 9300
+    },
+    "shanivarat": {
+      "f": 9100
+    },
+    "shanivaratla": {
+      "f": 9100
+    },
+    "shanivaratle": {
+      "f": 9100
+    },
+    "shanivaratli": {
+      "f": 9100
+    },
+    "shanivarbhar": {
+      "f": 9100
+    },
+    "shanivarcha": {
+      "f": 9100
+    },
+    "shanivarche": {
+      "f": 9100
+    },
+    "shanivarchi": {
+      "f": 9100
+    },
+    "shanivarchya": {
+      "f": 9100
+    },
+    "shanivarhun": {
+      "f": 9100
+    },
+    "shanivarkade": {
+      "f": 9100
+    },
+    "shanivarla": {
+      "f": 9100
+    },
+    "shanivarna": {
+      "f": 9100
+    },
+    "shanivart": {
+      "f": 9100
+    },
+    "shanivarvar": {
+      "f": 9100
+    },
+    "shanta": {
+      "f": 8900
+    },
+    "shantaat": {
+      "f": 8800
+    },
+    "shantaatana": {
+      "f": 8800
+    },
+    "shantaaycha": {
+      "f": 8800
+    },
+    "shantaayche": {
+      "f": 8800
+    },
+    "shantaaychi": {
+      "f": 8800
+    },
+    "shantala": {
+      "f": 8800
+    },
+    "shantale": {
+      "f": 8800
+    },
+    "shantali": {
+      "f": 8800
+    },
+    "shantalo": {
+      "f": 8800
+    },
+    "shantanar": {
+      "f": 8800
+    },
+    "shantane": {
+      "f": 8800
+    },
+    "shantata": {
+      "f": 8800
+    },
+    "shantate": {
+      "f": 8800
+    },
+    "shantato": {
+      "f": 8800
+    },
+    "shantaun": {
+      "f": 8800
+    },
+    "shanti": {
+      "f": 7100
+    },
+    "shantiat": {
+      "f": 8900
+    },
+    "shantibhar": {
+      "f": 8900
+    },
+    "shanticha": {
+      "f": 8900
+    },
+    "shantiche": {
+      "f": 8900
+    },
+    "shantichi": {
+      "f": 8900
+    },
+    "shantichya": {
+      "f": 8900
+    },
+    "shantikade": {
+      "f": 8900
+    },
+    "shantila": {
+      "f": 8900
+    },
+    "shantina": {
+      "f": 8900
+    },
+    "shantit": {
+      "f": 8900
+    },
+    "shantivar": {
+      "f": 8900
+    },
+    "shasan": {
+      "f": 9100
+    },
+    "shasanat": {
+      "f": 8900
+    },
+    "shasanatla": {
+      "f": 8900
+    },
+    "shasanatle": {
+      "f": 8900
+    },
+    "shasanatli": {
+      "f": 8900
+    },
+    "shasanatlya": {
+      "f": 8900
+    },
+    "shasanbhar": {
+      "f": 8900
+    },
+    "shasancha": {
+      "f": 8900
+    },
+    "shasanche": {
+      "f": 8900
+    },
+    "shasanchi": {
+      "f": 8900
+    },
+    "shasanchya": {
+      "f": 8900
+    },
+    "shasanhun": {
+      "f": 8900
+    },
+    "shasankade": {
+      "f": 8900
+    },
+    "shasanla": {
+      "f": 8900
+    },
+    "shasanna": {
+      "f": 8900
+    },
+    "shasant": {
+      "f": 8900
+    },
+    "shasanvar": {
+      "f": 8900
+    },
+    "shashtr": {
+      "f": 8800
+    },
+    "shashtrat": {
+      "f": 8600
+    },
+    "shashtratla": {
+      "f": 8600
+    },
+    "shashtratle": {
+      "f": 8600
+    },
+    "shashtratli": {
+      "f": 8600
+    },
+    "shashtratlya": {
+      "f": 8600
+    },
+    "shashtrbhar": {
+      "f": 8600
+    },
+    "shashtrcha": {
+      "f": 8600
+    },
+    "shashtrche": {
+      "f": 8600
+    },
+    "shashtrchi": {
+      "f": 8600
+    },
+    "shashtrchya": {
+      "f": 8600
+    },
+    "shashtrhun": {
+      "f": 8600
+    },
+    "shashtrkade": {
+      "f": 8600
+    },
+    "shashtrla": {
+      "f": 8600
+    },
+    "shashtrna": {
+      "f": 8600
+    },
+    "shashtrt": {
+      "f": 8600
+    },
+    "shashtrvar": {
+      "f": 8600
+    },
+    "shastra": {
+      "f": 9000
+    },
+    "shastraat": {
+      "f": 8800
+    },
+    "shastraatla": {
+      "f": 8800
+    },
+    "shastraatle": {
+      "f": 8800
+    },
+    "shastraatli": {
+      "f": 8800
+    },
+    "shastraatlya": {
+      "f": 8800
+    },
+    "shastrabhar": {
+      "f": 8800
+    },
+    "shastracha": {
+      "f": 8800
+    },
+    "shastrache": {
+      "f": 8800
+    },
+    "shastrachi": {
+      "f": 8800
+    },
+    "shastrachya": {
+      "f": 8800
+    },
+    "shastrahun": {
+      "f": 8800
+    },
+    "shastrakade": {
+      "f": 8800
+    },
+    "shastrala": {
+      "f": 8800
+    },
+    "shastrana": {
+      "f": 8800
+    },
+    "shastrat": {
+      "f": 8800
+    },
+    "shastravar": {
+      "f": 8800
+    },
+    "shaurya": {
+      "f": 8900
+    },
+    "shauryaat": {
+      "f": 8700
+    },
+    "shauryaatla": {
+      "f": 8700
+    },
+    "shauryaatle": {
+      "f": 8700
+    },
+    "shauryaatli": {
+      "f": 8700
+    },
+    "shauryaatlya": {
+      "f": 8700
+    },
+    "shauryabhar": {
+      "f": 8700
+    },
+    "shauryacha": {
+      "f": 8700
+    },
+    "shauryache": {
+      "f": 8700
+    },
+    "shauryachi": {
+      "f": 8700
+    },
+    "shauryachya": {
+      "f": 8700
+    },
+    "shauryahun": {
+      "f": 8700
+    },
+    "shauryakade": {
+      "f": 8700
+    },
+    "shauryala": {
+      "f": 8700
+    },
+    "shauryana": {
+      "f": 8700
+    },
+    "shauryat": {
+      "f": 8700
+    },
+    "shauryavar": {
+      "f": 8700
+    },
+    "shek": {
+      "f": 8800
+    },
+    "shekat": {
+      "f": 8700
+    },
+    "shekatana": {
+      "f": 8700
+    },
+    "shekaycha": {
+      "f": 8700
+    },
+    "shekayche": {
+      "f": 8700
+    },
+    "shekaychi": {
+      "f": 8700
+    },
+    "shekla": {
+      "f": 8700
+    },
+    "shekle": {
+      "f": 8700
+    },
+    "shekli": {
+      "f": 8700
+    },
+    "sheklo": {
+      "f": 8700
+    },
+    "sheknar": {
+      "f": 8700
+    },
+    "shekne": {
+      "f": 8700
+    },
+    "shekta": {
+      "f": 8700
+    },
+    "shekte": {
+      "f": 8700
+    },
+    "shekto": {
+      "f": 8700
+    },
+    "shekun": {
+      "f": 8700
+    },
+    "sheth": {
+      "f": 9200
+    },
+    "shethat": {
+      "f": 9000
+    },
+    "shethatla": {
+      "f": 9000
+    },
+    "shethatle": {
+      "f": 9000
+    },
+    "shethatli": {
+      "f": 9000
+    },
+    "shethatlya": {
+      "f": 9000
+    },
+    "shethbhar": {
+      "f": 9000
+    },
+    "shethcha": {
+      "f": 9000
+    },
+    "shethche": {
+      "f": 9000
+    },
+    "shethchi": {
+      "f": 9000
+    },
+    "shethchya": {
+      "f": 9000
+    },
+    "shethhun": {
+      "f": 9000
+    },
+    "shethkade": {
+      "f": 9000
+    },
+    "shethla": {
+      "f": 9000
+    },
+    "shethna": {
+      "f": 9000
+    },
+    "shetht": {
+      "f": 9000
+    },
+    "shethvar": {
+      "f": 9000
+    },
+    "shetkari": {
+      "f": 9200
+    },
+    "shetkariat": {
+      "f": 9000
+    },
+    "shetkariatla": {
+      "f": 9000
+    },
+    "shetkariatle": {
+      "f": 9000
+    },
+    "shetkariatli": {
+      "f": 9000
+    },
+    "shetkaribhar": {
+      "f": 9000
+    },
+    "shetkaricha": {
+      "f": 9000
+    },
+    "shetkariche": {
+      "f": 9000
+    },
+    "shetkarichi": {
+      "f": 9000
+    },
+    "shetkarichya": {
+      "f": 9000
+    },
+    "shetkarihun": {
+      "f": 9000
+    },
+    "shetkarikade": {
+      "f": 9000
+    },
+    "shetkarila": {
+      "f": 9000
+    },
+    "shetkarina": {
+      "f": 9000
+    },
+    "shetkarit": {
+      "f": 9000
+    },
+    "shetkarivar": {
+      "f": 9000
+    },
+    "shevt": {
+      "f": 8900
+    },
+    "shevtat": {
+      "f": 8800
+    },
+    "shevtatana": {
+      "f": 8800
+    },
+    "shevtaycha": {
+      "f": 8800
+    },
+    "shevtayche": {
+      "f": 8800
+    },
+    "shevtaychi": {
+      "f": 8800
+    },
+    "shevtla": {
+      "f": 8800
+    },
+    "shevtle": {
+      "f": 8800
+    },
+    "shevtli": {
+      "f": 8800
+    },
+    "shevtlo": {
+      "f": 8800
+    },
+    "shevtnar": {
+      "f": 8800
+    },
+    "shevtne": {
+      "f": 8800
+    },
+    "shevtta": {
+      "f": 8800
+    },
+    "shevtte": {
+      "f": 8800
+    },
+    "shevtto": {
+      "f": 8800
+    },
+    "shevtun": {
+      "f": 8800
+    },
+    "shik": {
+      "f": 7200
+    },
+    "shikar": {
+      "f": 8800
+    },
+    "shikarat": {
+      "f": 8700
+    },
+    "shikaratana": {
+      "f": 8700
+    },
+    "shikaraycha": {
+      "f": 8700
+    },
+    "shikarayche": {
+      "f": 8700
+    },
+    "shikaraychi": {
+      "f": 8700
+    },
+    "shikarla": {
+      "f": 8700
+    },
+    "shikarle": {
+      "f": 8700
+    },
+    "shikarli": {
+      "f": 8700
+    },
+    "shikarlo": {
+      "f": 8700
+    },
+    "shikarnar": {
+      "f": 8700
+    },
+    "shikarne": {
+      "f": 8700
+    },
+    "shikarta": {
+      "f": 8700
+    },
+    "shikarte": {
+      "f": 8700
+    },
+    "shikarto": {
+      "f": 8700
+    },
+    "shikarun": {
+      "f": 8700
+    },
+    "shikat": {
+      "f": 9000
+    },
+    "shikatana": {
+      "f": 9000
+    },
+    "shikav": {
+      "f": 9000
+    },
+    "shikavat": {
+      "f": 8900
+    },
+    "shikavatana": {
+      "f": 8900
+    },
+    "shikavaycha": {
+      "f": 8900
+    },
+    "shikavayche": {
+      "f": 8900
+    },
+    "shikavaychi": {
+      "f": 8900
+    },
+    "shikave": {
+      "f": 6600
+    },
+    "shikavla": {
+      "f": 8900
+    },
+    "shikavle": {
+      "f": 8900
+    },
+    "shikavli": {
+      "f": 8900
+    },
+    "shikavlo": {
+      "f": 8900
+    },
+    "shikavnar": {
+      "f": 8900
+    },
+    "shikavne": {
+      "f": 8900
+    },
+    "shikavta": {
+      "f": 8900
+    },
+    "shikavte": {
+      "f": 8900
+    },
+    "shikavto": {
+      "f": 8900
+    },
+    "shikavun": {
+      "f": 8900
+    },
+    "shikaycha": {
+      "f": 6480
+    },
+    "shikayche": {
+      "f": 6500
+    },
+    "shikaychi": {
+      "f": 6500
+    },
+    "shikil": {
+      "f": 6450
+    },
+    "shikla": {
+      "f": 6500
+    },
+    "shikle": {
+      "f": 6520
+    },
+    "shikli": {
+      "f": 6520
+    },
+    "shiklo": {
+      "f": 6550
+    },
+    "shiklya": {
+      "f": 6600
+    },
+    "shiknar": {
+      "f": 6500
+    },
+    "shikne": {
+      "f": 9000
+    },
+    "shikrat": {
+      "f": 6400
+    },
+    "shikratana": {
+      "f": 6550
+    },
+    "shikshak": {
+      "f": 9200
+    },
+    "shikshakat": {
+      "f": 9000
+    },
+    "shikshakatla": {
+      "f": 9000
+    },
+    "shikshakatle": {
+      "f": 9000
+    },
+    "shikshakatli": {
+      "f": 9000
+    },
+    "shikshakbhar": {
+      "f": 9000
+    },
+    "shikshakcha": {
+      "f": 9000
+    },
+    "shikshakche": {
+      "f": 9000
+    },
+    "shikshakchi": {
+      "f": 9000
+    },
+    "shikshakchya": {
+      "f": 9000
+    },
+    "shikshakhun": {
+      "f": 9000
+    },
+    "shikshakkade": {
+      "f": 9000
+    },
+    "shikshakla": {
+      "f": 9000
+    },
+    "shikshakna": {
+      "f": 9000
+    },
+    "shikshakt": {
+      "f": 9000
+    },
+    "shikshakvar": {
+      "f": 9000
+    },
+    "shikshika": {
+      "f": 9100
+    },
+    "shikshikaat": {
+      "f": 8900
+    },
+    "shikshikacha": {
+      "f": 8900
+    },
+    "shikshikache": {
+      "f": 8900
+    },
+    "shikshikachi": {
+      "f": 8900
+    },
+    "shikshikahun": {
+      "f": 8900
+    },
+    "shikshikala": {
+      "f": 8900
+    },
+    "shikshikana": {
+      "f": 8900
+    },
+    "shikshikat": {
+      "f": 8900
+    },
+    "shikshikavar": {
+      "f": 8900
+    },
+    "shikta": {
+      "f": 6520
+    },
+    "shiktat": {
+      "f": 6550
+    },
+    "shikte": {
+      "f": 6500
+    },
+    "shikto": {
+      "f": 6500
+    },
+    "shiku": {
+      "f": 6500
+    },
+    "shikun": {
+      "f": 6600
+    },
+    "shikuy": {
+      "f": 6520
+    },
+    "shink": {
+      "f": 8600
+    },
+    "shinkat": {
+      "f": 8500
+    },
+    "shinkatana": {
+      "f": 8500
+    },
+    "shinkaycha": {
+      "f": 8500
+    },
+    "shinkayche": {
+      "f": 8500
+    },
+    "shinkaychi": {
+      "f": 8500
+    },
+    "shinkla": {
+      "f": 8500
+    },
+    "shinkle": {
+      "f": 8500
+    },
+    "shinkli": {
+      "f": 8500
+    },
+    "shinklo": {
+      "f": 8500
+    },
+    "shinknar": {
+      "f": 8500
+    },
+    "shinkne": {
+      "f": 8500
+    },
+    "shinkta": {
+      "f": 8500
+    },
+    "shinkte": {
+      "f": 8500
+    },
+    "shinkto": {
+      "f": 8500
+    },
+    "shinkun": {
+      "f": 8500
+    },
+    "shiv": {
+      "f": 8800
+    },
+    "shivaay": {
+      "f": 9100
+    },
+    "shivat": {
+      "f": 8700
+    },
+    "shivatana": {
+      "f": 8700
+    },
+    "shivaycha": {
+      "f": 8700
+    },
+    "shivayche": {
+      "f": 8700
+    },
+    "shivaychi": {
+      "f": 8700
+    },
+    "shivla": {
+      "f": 8700
+    },
+    "shivle": {
+      "f": 8700
+    },
+    "shivli": {
+      "f": 8700
+    },
+    "shivlo": {
+      "f": 8700
+    },
+    "shivnar": {
+      "f": 8700
+    },
+    "shivne": {
+      "f": 8800
+    },
+    "shivneat": {
+      "f": 8700
+    },
+    "shivneatana": {
+      "f": 8700
+    },
+    "shivneaycha": {
+      "f": 8700
+    },
+    "shivneayche": {
+      "f": 8700
+    },
+    "shivneaychi": {
+      "f": 8700
+    },
+    "shivnela": {
+      "f": 8700
+    },
+    "shivnele": {
+      "f": 8700
+    },
+    "shivneli": {
+      "f": 8700
+    },
+    "shivnelo": {
+      "f": 8700
+    },
+    "shivnenar": {
+      "f": 8700
+    },
+    "shivnene": {
+      "f": 8700
+    },
+    "shivneta": {
+      "f": 8700
+    },
+    "shivnete": {
+      "f": 8700
+    },
+    "shivneto": {
+      "f": 8700
+    },
+    "shivneun": {
+      "f": 8700
+    },
+    "shivta": {
+      "f": 8700
+    },
+    "shivte": {
+      "f": 8700
+    },
+    "shivto": {
+      "f": 8700
+    },
+    "shivun": {
+      "f": 8700
+    },
+    "shiw": {
+      "f": 8800
+    },
+    "shiwat": {
+      "f": 8700
+    },
+    "shiwatana": {
+      "f": 8700
+    },
+    "shiwaycha": {
+      "f": 8700
+    },
+    "shiwayche": {
+      "f": 8700
+    },
+    "shiwaychi": {
+      "f": 8700
+    },
+    "shiwla": {
+      "f": 8700
+    },
+    "shiwle": {
+      "f": 8700
+    },
+    "shiwli": {
+      "f": 8700
+    },
+    "shiwlo": {
+      "f": 8700
+    },
+    "shiwnar": {
+      "f": 8700
+    },
+    "shiwne": {
+      "f": 8700
+    },
+    "shiwta": {
+      "f": 8700
+    },
+    "shiwte": {
+      "f": 8700
+    },
+    "shiwto": {
+      "f": 8700
+    },
+    "shiwun": {
+      "f": 8700
+    },
+    "shodh": {
+      "f": 7200
+    },
+    "shodhat": {
+      "f": 8900
+    },
+    "shodhatana": {
+      "f": 8900
+    },
+    "shodhave": {
+      "f": 6600
+    },
+    "shodhaycha": {
+      "f": 6480
+    },
+    "shodhayche": {
+      "f": 6500
+    },
+    "shodhaychi": {
+      "f": 6500
+    },
+    "shodhil": {
+      "f": 6450
+    },
+    "shodhla": {
+      "f": 6500
+    },
+    "shodhle": {
+      "f": 6520
+    },
+    "shodhli": {
+      "f": 6520
+    },
+    "shodhlo": {
+      "f": 6550
+    },
+    "shodhlya": {
+      "f": 6600
+    },
+    "shodhnar": {
+      "f": 6500
+    },
+    "shodhne": {
+      "f": 8900
+    },
+    "shodhrat": {
+      "f": 6400
+    },
+    "shodhratana": {
+      "f": 6550
+    },
+    "shodhta": {
+      "f": 6520
+    },
+    "shodhtat": {
+      "f": 6550
+    },
+    "shodhte": {
+      "f": 6500
+    },
+    "shodhto": {
+      "f": 6500
+    },
+    "shodhu": {
+      "f": 6500
+    },
+    "shodhun": {
+      "f": 6600
+    },
+    "shodhuy": {
+      "f": 6520
+    },
+    "shrimant": {
+      "f": 7200
+    },
+    "shubh": {
+      "f": 9100
+    },
+    "shubhdivas": {
+      "f": 9000
+    },
+    "shubhratri": {
+      "f": 9100
+    },
+    "shukravar": {
+      "f": 9300
+    },
+    "shukravarat": {
+      "f": 9100
+    },
+    "shukravarcha": {
+      "f": 9100
+    },
+    "shukravarche": {
+      "f": 9100
+    },
+    "shukravarchi": {
+      "f": 9100
+    },
+    "shukravarhun": {
+      "f": 9100
+    },
+    "shukravarla": {
+      "f": 9100
+    },
+    "shukravarna": {
+      "f": 9100
+    },
+    "shukravart": {
+      "f": 9100
+    },
+    "shukravarvar": {
+      "f": 9100
+    },
+    "shuru": {
+      "f": 9300
+    },
+    "shuruat": {
+      "f": 9200
+    },
+    "shuruatana": {
+      "f": 9200
+    },
+    "shuruaycha": {
+      "f": 9200
+    },
+    "shuruayche": {
+      "f": 9200
+    },
+    "shuruaychi": {
+      "f": 9200
+    },
+    "shurula": {
+      "f": 9200
+    },
+    "shurule": {
+      "f": 9200
+    },
+    "shuruli": {
+      "f": 9200
+    },
+    "shurulo": {
+      "f": 9200
+    },
+    "shurunar": {
+      "f": 9200
+    },
+    "shurune": {
+      "f": 9200
+    },
+    "shuruta": {
+      "f": 9200
+    },
+    "shurute": {
+      "f": 9200
+    },
+    "shuruto": {
+      "f": 9200
+    },
+    "shuruun": {
+      "f": 9200
+    },
+    "singh": {
+      "f": 9100
+    },
+    "sobat": {
+      "f": 7400
+    },
+    "sochv": {
+      "f": 8900
+    },
+    "sochvat": {
+      "f": 8800
+    },
+    "sochvatana": {
+      "f": 8800
+    },
+    "sochvaycha": {
+      "f": 8800
+    },
+    "sochvayche": {
+      "f": 8800
+    },
+    "sochvaychi": {
+      "f": 8800
+    },
+    "sochvla": {
+      "f": 8800
+    },
+    "sochvle": {
+      "f": 8800
+    },
+    "sochvli": {
+      "f": 8800
+    },
+    "sochvlo": {
+      "f": 8800
+    },
+    "sochvnar": {
+      "f": 8800
+    },
+    "sochvne": {
+      "f": 8800
+    },
+    "sochvta": {
+      "f": 8800
+    },
+    "sochvte": {
+      "f": 8800
+    },
+    "sochvto": {
+      "f": 8800
+    },
+    "sochvun": {
+      "f": 8800
+    },
+    "sod": {
+      "f": 7200
+    },
+    "sodat": {
+      "f": 9100
+    },
+    "sodatana": {
+      "f": 9100
+    },
+    "sodave": {
+      "f": 6600
+    },
+    "sodaycha": {
+      "f": 6480
+    },
+    "sodayche": {
+      "f": 6500
+    },
+    "sodaychi": {
+      "f": 6500
+    },
+    "sodil": {
+      "f": 6450
+    },
+    "sodla": {
+      "f": 6500
+    },
+    "sodle": {
+      "f": 6520
+    },
+    "sodli": {
+      "f": 6520
+    },
+    "sodlo": {
+      "f": 6550
+    },
+    "sodlya": {
+      "f": 6600
+    },
+    "sodnar": {
+      "f": 6500
+    },
+    "sodne": {
+      "f": 9100
+    },
+    "sodrat": {
+      "f": 6400
+    },
+    "sodratana": {
+      "f": 6550
+    },
+    "sodta": {
+      "f": 6520
+    },
+    "sodtat": {
+      "f": 6550
+    },
+    "sodte": {
+      "f": 6500
+    },
+    "sodto": {
+      "f": 6500
+    },
+    "sodu": {
+      "f": 6500
+    },
+    "sodun": {
+      "f": 6600
+    },
+    "soduy": {
+      "f": 6520
+    },
+    "soh": {
+      "f": 8800
+    },
+    "sohat": {
+      "f": 8700
+    },
+    "sohatana": {
+      "f": 8700
+    },
+    "sohaycha": {
+      "f": 8700
+    },
+    "sohayche": {
+      "f": 8700
+    },
+    "sohaychi": {
+      "f": 8700
+    },
+    "sohla": {
+      "f": 8700
+    },
+    "sohle": {
+      "f": 8700
+    },
+    "sohli": {
+      "f": 8700
+    },
+    "sohlo": {
+      "f": 8700
+    },
+    "sohnar": {
+      "f": 8700
+    },
+    "sohne": {
+      "f": 8700
+    },
+    "sohta": {
+      "f": 8700
+    },
+    "sohte": {
+      "f": 8700
+    },
+    "sohto": {
+      "f": 8700
+    },
+    "sohun": {
+      "f": 8700
+    },
+    "sol": {
+      "f": 8800
+    },
+    "solat": {
+      "f": 8700
+    },
+    "solatana": {
+      "f": 8700
+    },
+    "solaycha": {
+      "f": 8700
+    },
+    "solayche": {
+      "f": 8700
+    },
+    "solaychi": {
+      "f": 8700
+    },
+    "solla": {
+      "f": 8700
+    },
+    "solle": {
+      "f": 8700
+    },
+    "solli": {
+      "f": 8700
+    },
+    "sollo": {
+      "f": 8700
+    },
+    "solnar": {
+      "f": 8700
+    },
+    "solne": {
+      "f": 8700
+    },
+    "solta": {
+      "f": 8700
+    },
+    "solte": {
+      "f": 8700
+    },
+    "solto": {
+      "f": 8700
+    },
+    "solun": {
+      "f": 8700
+    },
+    "somvar": {
+      "f": 9300
+    },
+    "somvarat": {
+      "f": 9100
+    },
+    "somvaratla": {
+      "f": 9100
+    },
+    "somvaratle": {
+      "f": 9100
+    },
+    "somvaratli": {
+      "f": 9100
+    },
+    "somvaratlya": {
+      "f": 9100
+    },
+    "somvarbhar": {
+      "f": 9100
+    },
+    "somvarcha": {
+      "f": 9100
+    },
+    "somvarche": {
+      "f": 9100
+    },
+    "somvarchi": {
+      "f": 9100
+    },
+    "somvarchya": {
+      "f": 9100
+    },
+    "somvarhun": {
+      "f": 9100
+    },
+    "somvarkade": {
+      "f": 9100
+    },
+    "somvarla": {
+      "f": 9100
+    },
+    "somvarna": {
+      "f": 9100
+    },
+    "somvart": {
+      "f": 9100
+    },
+    "somvarvar": {
+      "f": 9100
+    },
+    "soppa": {
+      "f": 9200
+    },
+    "soppe": {
+      "f": 9200
+    },
+    "soppi": {
+      "f": 9200
+    },
+    "spardha": {
+      "f": 9000
+    },
+    "spardhabhar": {
+      "f": 8800
+    },
+    "spardhacha": {
+      "f": 8800
+    },
+    "spardhache": {
+      "f": 8800
+    },
+    "spardhachi": {
+      "f": 8800
+    },
+    "spardhachya": {
+      "f": 8800
+    },
+    "spardhakade": {
+      "f": 8800
+    },
+    "spardhala": {
+      "f": 8800
+    },
+    "spardhana": {
+      "f": 8800
+    },
+    "spardhat": {
+      "f": 8800
+    },
+    "spardhavar": {
+      "f": 8800
+    },
+    "sthan": {
+      "f": 9000
+    },
+    "sthanat": {
+      "f": 8800
+    },
+    "sthanatla": {
+      "f": 8800
+    },
+    "sthanatle": {
+      "f": 8800
+    },
+    "sthanatli": {
+      "f": 8800
+    },
+    "sthanatlya": {
+      "f": 8800
+    },
+    "sthanbhar": {
+      "f": 8800
+    },
+    "sthancha": {
+      "f": 8800
+    },
+    "sthanche": {
+      "f": 8800
+    },
+    "sthanchi": {
+      "f": 8800
+    },
+    "sthanchya": {
+      "f": 8800
+    },
+    "sthanhun": {
+      "f": 8800
+    },
+    "sthankade": {
+      "f": 8800
+    },
+    "sthanla": {
+      "f": 8800
+    },
+    "sthanna": {
+      "f": 8800
+    },
+    "sthant": {
+      "f": 8800
+    },
+    "sthanvar": {
+      "f": 8800
+    },
+    "suk": {
+      "f": 8900
+    },
+    "sukat": {
+      "f": 8800
+    },
+    "sukatana": {
+      "f": 8800
+    },
+    "sukaycha": {
+      "f": 8800
+    },
+    "sukayche": {
+      "f": 8800
+    },
+    "sukaychi": {
+      "f": 8800
+    },
+    "sukh": {
+      "f": 7300
+    },
+    "sukhad": {
+      "f": 8900
+    },
+    "sukla": {
+      "f": 8800
+    },
+    "sukle": {
+      "f": 8800
+    },
+    "sukli": {
+      "f": 8800
+    },
+    "suklo": {
+      "f": 8800
+    },
+    "suknar": {
+      "f": 8800
+    },
+    "sukne": {
+      "f": 8800
+    },
+    "sukta": {
+      "f": 8800
+    },
+    "sukte": {
+      "f": 8800
+    },
+    "sukto": {
+      "f": 8800
+    },
+    "sukun": {
+      "f": 8800
+    },
+    "sundar": {
+      "f": 7500
+    },
+    "sur": {
+      "f": 9000
+    },
+    "surat": {
+      "f": 8800
+    },
+    "suratat": {
+      "f": 8800
+    },
+    "suratatana": {
+      "f": 8800
+    },
+    "surataycha": {
+      "f": 8800
+    },
+    "suratayche": {
+      "f": 8800
+    },
+    "surataychi": {
+      "f": 8800
+    },
+    "suratla": {
+      "f": 8800
+    },
+    "suratle": {
+      "f": 8800
+    },
+    "suratli": {
+      "f": 8800
+    },
+    "suratlo": {
+      "f": 8800
+    },
+    "suratlya": {
+      "f": 8800
+    },
+    "suratnar": {
+      "f": 8800
+    },
+    "suratne": {
+      "f": 8800
+    },
+    "suratta": {
+      "f": 8800
+    },
+    "suratte": {
+      "f": 8800
+    },
+    "suratto": {
+      "f": 8800
+    },
+    "suratun": {
+      "f": 8800
+    },
+    "surbhar": {
+      "f": 8800
+    },
+    "surcha": {
+      "f": 8800
+    },
+    "surche": {
+      "f": 8800
+    },
+    "surchi": {
+      "f": 8800
+    },
+    "surchya": {
+      "f": 8800
+    },
+    "surhun": {
+      "f": 8800
+    },
+    "surkade": {
+      "f": 8800
+    },
+    "surla": {
+      "f": 8800
+    },
+    "surna": {
+      "f": 8800
+    },
+    "surt": {
+      "f": 8800
+    },
+    "suru": {
+      "f": 7300
+    },
+    "suruave": {
+      "f": 6700
+    },
+    "suruaycha": {
+      "f": 6580
+    },
+    "suruayche": {
+      "f": 6600
+    },
+    "suruaychi": {
+      "f": 6600
+    },
+    "suruil": {
+      "f": 6550
+    },
+    "surula": {
+      "f": 6600
+    },
+    "surule": {
+      "f": 6620
+    },
+    "suruli": {
+      "f": 6620
+    },
+    "surulo": {
+      "f": 6650
+    },
+    "surulya": {
+      "f": 6700
+    },
+    "surunar": {
+      "f": 6600
+    },
+    "sururat": {
+      "f": 6500
+    },
+    "sururatana": {
+      "f": 6650
+    },
+    "suruta": {
+      "f": 6620
+    },
+    "surutat": {
+      "f": 6650
+    },
+    "surute": {
+      "f": 6600
+    },
+    "suruto": {
+      "f": 6600
+    },
+    "suruu": {
+      "f": 6600
+    },
+    "suruun": {
+      "f": 6700
+    },
+    "suruuy": {
+      "f": 6620
+    },
+    "survar": {
+      "f": 8800
+    },
+    "surya": {
+      "f": 7200
+    },
+    "suryat": {
+      "f": 6300
+    },
+    "swabhiman": {
+      "f": 9000
+    },
+    "swabhimanat": {
+      "f": 8800
+    },
+    "swabhimancha": {
+      "f": 8800
+    },
+    "swabhimanche": {
+      "f": 8800
+    },
+    "swabhimanchi": {
+      "f": 8800
+    },
+    "swabhimanhun": {
+      "f": 8800
+    },
+    "swabhimanla": {
+      "f": 8800
+    },
+    "swabhimanna": {
+      "f": 8800
+    },
+    "swabhimant": {
+      "f": 8800
+    },
+    "swabhimanvar": {
+      "f": 8800
+    },
+    "swachh": {
+      "f": 9100
+    },
+    "swachhat": {
+      "f": 8900
+    },
+    "swachhatla": {
+      "f": 8900
+    },
+    "swachhatle": {
+      "f": 8900
+    },
+    "swachhatli": {
+      "f": 8900
+    },
+    "swachhatlya": {
+      "f": 8900
+    },
+    "swachhbhar": {
+      "f": 8900
+    },
+    "swachhcha": {
+      "f": 8900
+    },
+    "swachhche": {
+      "f": 8900
+    },
+    "swachhchi": {
+      "f": 8900
+    },
+    "swachhchya": {
+      "f": 8900
+    },
+    "swachhhun": {
+      "f": 8900
+    },
+    "swachhkade": {
+      "f": 8900
+    },
+    "swachhla": {
+      "f": 8900
+    },
+    "swachhna": {
+      "f": 8900
+    },
+    "swachht": {
+      "f": 8900
+    },
+    "swachhvar": {
+      "f": 8900
+    },
+    "swagat": {
+      "f": 9100
+    },
+    "swagatat": {
+      "f": 8900
+    },
+    "swagatatana": {
+      "f": 8900
+    },
+    "swagataycha": {
+      "f": 8900
+    },
+    "swagatayche": {
+      "f": 8900
+    },
+    "swagataychi": {
+      "f": 8900
+    },
+    "swagatla": {
+      "f": 8900
+    },
+    "swagatle": {
+      "f": 8900
+    },
+    "swagatli": {
+      "f": 8900
+    },
+    "swagatlo": {
+      "f": 8900
+    },
+    "swagatnar": {
+      "f": 8900
+    },
+    "swagatne": {
+      "f": 8900
+    },
+    "swagatta": {
+      "f": 8900
+    },
+    "swagatte": {
+      "f": 8900
+    },
+    "swagatto": {
+      "f": 8900
+    },
+    "swagatun": {
+      "f": 8900
+    },
+    "swapna": {
+      "f": 7200
+    },
+    "swapnaatana": {
+      "f": 8900
+    },
+    "swapnaaycha": {
+      "f": 8900
+    },
+    "swapnaayche": {
+      "f": 8900
+    },
+    "swapnaaychi": {
+      "f": 8900
+    },
+    "swapnala": {
+      "f": 8900
+    },
+    "swapnale": {
+      "f": 8900
+    },
+    "swapnali": {
+      "f": 8900
+    },
+    "swapnalo": {
+      "f": 8900
+    },
+    "swapnanar": {
+      "f": 8900
+    },
+    "swapnane": {
+      "f": 8900
+    },
+    "swapnat": {
+      "f": 8900
+    },
+    "swapnata": {
+      "f": 8900
+    },
+    "swapnate": {
+      "f": 8900
+    },
+    "swapnato": {
+      "f": 8900
+    },
+    "swapnaun": {
+      "f": 8900
+    },
+    "swarajya": {
+      "f": 9100
+    },
+    "swarajyaat": {
+      "f": 8900
+    },
+    "swarajyaatla": {
+      "f": 8900
+    },
+    "swarajyaatle": {
+      "f": 8900
+    },
+    "swarajyaatli": {
+      "f": 8900
+    },
+    "swarajyabhar": {
+      "f": 8900
+    },
+    "swarajyacha": {
+      "f": 8900
+    },
+    "swarajyache": {
+      "f": 8900
+    },
+    "swarajyachi": {
+      "f": 8900
+    },
+    "swarajyachya": {
+      "f": 8900
+    },
+    "swarajyahun": {
+      "f": 8900
+    },
+    "swarajyakade": {
+      "f": 8900
+    },
+    "swarajyala": {
+      "f": 8900
+    },
+    "swarajyana": {
+      "f": 8900
+    },
+    "swarajyat": {
+      "f": 8900
+    },
+    "swarajyavar": {
+      "f": 8900
+    },
+    "swarga": {
+      "f": 9000
+    },
+    "swargaat": {
+      "f": 8800
+    },
+    "swargaatla": {
+      "f": 8800
+    },
+    "swargaatle": {
+      "f": 8800
+    },
+    "swargaatli": {
+      "f": 8800
+    },
+    "swargaatlya": {
+      "f": 8800
+    },
+    "swargabhar": {
+      "f": 8800
+    },
+    "swargacha": {
+      "f": 8800
+    },
+    "swargache": {
+      "f": 8800
+    },
+    "swargachi": {
+      "f": 8800
+    },
+    "swargachya": {
+      "f": 8800
+    },
+    "swargahun": {
+      "f": 8800
+    },
+    "swargakade": {
+      "f": 8800
+    },
+    "swargala": {
+      "f": 8800
+    },
+    "swargana": {
+      "f": 8800
+    },
+    "swargat": {
+      "f": 8800
+    },
+    "swargavar": {
+      "f": 8800
+    },
+    "swarthee": {
+      "f": 8800
+    },
+    "swartheeat": {
+      "f": 8600
+    },
+    "swartheeatla": {
+      "f": 8600
+    },
+    "swartheeatle": {
+      "f": 8600
+    },
+    "swartheeatli": {
+      "f": 8600
+    },
+    "swartheebhar": {
+      "f": 8600
+    },
+    "swartheecha": {
+      "f": 8600
+    },
+    "swartheeche": {
+      "f": 8600
+    },
+    "swartheechi": {
+      "f": 8600
+    },
+    "swartheechya": {
+      "f": 8600
+    },
+    "swartheehun": {
+      "f": 8600
+    },
+    "swartheekade": {
+      "f": 8600
+    },
+    "swartheela": {
+      "f": 8600
+    },
+    "swartheena": {
+      "f": 8600
+    },
+    "swartheet": {
+      "f": 8600
+    },
+    "swartheevar": {
+      "f": 8600
+    }
+  }
+}

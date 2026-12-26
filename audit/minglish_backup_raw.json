@@ -1,0 +1,11278 @@
+{
+  "ahe": {
+    "f": 9800,
+    "file": "a.json"
+  },
+  "aahe": {
+    "f": 9750,
+    "file": "a.json"
+  },
+  "ahet": {
+    "f": 9500,
+    "file": "a.json"
+  },
+  "aahet": {
+    "f": 9450,
+    "file": "a.json"
+  },
+  "aani": {
+    "f": 9500,
+    "file": "a.json"
+  },
+  "ani": {
+    "f": 9400,
+    "file": "a.json"
+  },
+  "aai": {
+    "f": 9600,
+    "file": "a.json"
+  },
+  "aaj": {
+    "f": 9400,
+    "file": "a.json"
+  },
+  "amhi": {
+    "f": 7800,
+    "file": "a.json"
+  },
+  "aapan": {
+    "f": 7600,
+    "file": "a.json"
+  },
+  "amcha": {
+    "f": 7500,
+    "file": "a.json"
+  },
+  "amchi": {
+    "f": 7450,
+    "file": "a.json"
+  },
+  "aamha": {
+    "f": 7500,
+    "file": "a.json"
+  },
+  "atta": {
+    "f": 7600,
+    "file": "a.json"
+  },
+  "ata": {
+    "f": 7550,
+    "file": "a.json"
+  },
+  "adhi": {
+    "f": 7400,
+    "file": "a.json"
+  },
+  "aath": {
+    "f": 7100,
+    "file": "a.json"
+  },
+  "aadar": {
+    "f": 7000,
+    "file": "a.json"
+  },
+  "anubhav": {
+    "f": 7200,
+    "file": "a.json"
+  },
+  "ashakya": {
+    "f": 7100,
+    "file": "a.json"
+  },
+  "aanand": {
+    "f": 7500,
+    "file": "a.json"
+  },
+  "aanandla": {
+    "f": 6700,
+    "file": "a.json"
+  },
+  "aanandna": {
+    "f": 6800,
+    "file": "a.json"
+  },
+  "aanandt": {
+    "f": 6600,
+    "file": "a.json"
+  },
+  "aanandat": {
+    "f": 6650,
+    "file": "a.json"
+  },
+  "aanandaat": {
+    "f": 6750,
+    "file": "a.json"
+  },
+  "aanandmadhe": {
+    "f": 6550,
+    "file": "a.json"
+  },
+  "aanandcha": {
+    "f": 6600,
+    "file": "a.json"
+  },
+  "aanandchi": {
+    "f": 6620,
+    "file": "a.json"
+  },
+  "aanandche": {
+    "f": 6620,
+    "file": "a.json"
+  },
+  "aanandchya": {
+    "f": 6650,
+    "file": "a.json"
+  },
+  "aanandsathi": {
+    "f": 6650,
+    "file": "a.json"
+  },
+  "aanandmule": {
+    "f": 6700,
+    "file": "a.json"
+  },
+  "aanandvar": {
+    "f": 6600,
+    "file": "a.json"
+  },
+  "aanandpasun": {
+    "f": 6750,
+    "file": "a.json"
+  },
+  "aanandkadun": {
+    "f": 6800,
+    "file": "a.json"
+  },
+  "aanandch": {
+    "f": 6700,
+    "file": "a.json"
+  },
+  "aanandshi": {
+    "f": 6800,
+    "file": "a.json"
+  },
+  "aanandbaddal": {
+    "f": 6800,
+    "file": "a.json"
+  },
+  "aanandsarkha": {
+    "f": 6850,
+    "file": "a.json"
+  },
+  "aawaz": {
+    "f": 7300,
+    "file": "a.json"
+  },
+  "aawazla": {
+    "f": 6500,
+    "file": "a.json"
+  },
+  "aawazna": {
+    "f": 6600,
+    "file": "a.json"
+  },
+  "aawazt": {
+    "f": 6400,
+    "file": "a.json"
+  },
+  "aawazat": {
+    "f": 6450,
+    "file": "a.json"
+  },
+  "aawazaat": {
+    "f": 6550,
+    "file": "a.json"
+  },
+  "aawazmadhe": {
+    "f": 6350,
+    "file": "a.json"
+  },
+  "aawazcha": {
+    "f": 6400,
+    "file": "a.json"
+  },
+  "aawazchi": {
+    "f": 6420,
+    "file": "a.json"
+  },
+  "aawazche": {
+    "f": 6420,
+    "file": "a.json"
+  },
+  "aawazchya": {
+    "f": 6450,
+    "file": "a.json"
+  },
+  "aawazsathi": {
+    "f": 6450,
+    "file": "a.json"
+  },
+  "aawazmule": {
+    "f": 6500,
+    "file": "a.json"
+  },
+  "aawazvar": {
+    "f": 6400,
+    "file": "a.json"
+  },
+  "aawazpasun": {
+    "f": 6550,
+    "file": "a.json"
+  },
+  "aawazkadun": {
+    "f": 6600,
+    "file": "a.json"
+  },
+  "aawazch": {
+    "f": 6500,
+    "file": "a.json"
+  },
+  "aawazshi": {
+    "f": 6600,
+    "file": "a.json"
+  },
+  "aawazbaddal": {
+    "f": 6600,
+    "file": "a.json"
+  },
+  "aawazsarkha": {
+    "f": 6650,
+    "file": "a.json"
+  },
+  "aaji": {
+    "f": 7200,
+    "file": "a.json"
+  },
+  "aajila": {
+    "f": 6400,
+    "file": "a.json"
+  },
+  "aajina": {
+    "f": 6500,
+    "file": "a.json"
+  },
+  "aajit": {
+    "f": 6300,
+    "file": "a.json"
+  },
+  "aajiat": {
+    "f": 6350,
+    "file": "a.json"
+  },
+  "aajiaat": {
+    "f": 6450,
+    "file": "a.json"
+  },
+  "aajimadhe": {
+    "f": 6250,
+    "file": "a.json"
+  },
+  "aajicha": {
+    "f": 6300,
+    "file": "a.json"
+  },
+  "aajichi": {
+    "f": 6320,
+    "file": "a.json"
+  },
+  "aajiche": {
+    "f": 6320,
+    "file": "a.json"
+  },
+  "aajichya": {
+    "f": 6350,
+    "file": "a.json"
+  },
+  "aajisathi": {
+    "f": 6350,
+    "file": "a.json"
+  },
+  "aajimule": {
+    "f": 6400,
+    "file": "a.json"
+  },
+  "aajivar": {
+    "f": 6300,
+    "file": "a.json"
+  },
+  "aajipasun": {
+    "f": 6450,
+    "file": "a.json"
+  },
+  "aajikadun": {
+    "f": 6500,
+    "file": "a.json"
+  },
+  "aajich": {
+    "f": 6400,
+    "file": "a.json"
+  },
+  "aajishi": {
+    "f": 6500,
+    "file": "a.json"
+  },
+  "aajibaddal": {
+    "f": 6500,
+    "file": "a.json"
+  },
+  "aajisarkha": {
+    "f": 6550,
+    "file": "a.json"
+  },
+  "aoba": {
+    "f": 7100,
+    "file": "a.json"
+  },
+  "aobala": {
+    "f": 6300,
+    "file": "a.json"
+  },
+  "aobana": {
+    "f": 6400,
+    "file": "a.json"
+  },
+  "aobat": {
+    "f": 6200,
+    "file": "a.json"
+  },
+  "aobaat": {
+    "f": 6250,
+    "file": "a.json"
+  },
+  "aobaaat": {
+    "f": 6350,
+    "file": "a.json"
+  },
+  "aobamadhe": {
+    "f": 6150,
+    "file": "a.json"
+  },
+  "aobacha": {
+    "f": 6200,
+    "file": "a.json"
+  },
+  "aobachi": {
+    "f": 6220,
+    "file": "a.json"
+  },
+  "aobache": {
+    "f": 6220,
+    "file": "a.json"
+  },
+  "aobachya": {
+    "f": 6250,
+    "file": "a.json"
+  },
+  "aobasathi": {
+    "f": 6250,
+    "file": "a.json"
+  },
+  "aobamule": {
+    "f": 6300,
+    "file": "a.json"
+  },
+  "aobavar": {
+    "f": 6200,
+    "file": "a.json"
+  },
+  "aobapasun": {
+    "f": 6350,
+    "file": "a.json"
+  },
+  "aobakadun": {
+    "f": 6400,
+    "file": "a.json"
+  },
+  "aobach": {
+    "f": 6300,
+    "file": "a.json"
+  },
+  "aobashi": {
+    "f": 6400,
+    "file": "a.json"
+  },
+  "aobabaddal": {
+    "f": 6400,
+    "file": "a.json"
+  },
+  "aobasarkha": {
+    "f": 6450,
+    "file": "a.json"
+  },
+  "anghan": {
+    "f": 7000,
+    "file": "a.json"
+  },
+  "anghanla": {
+    "f": 6200,
+    "file": "a.json"
+  },
+  "anghanna": {
+    "f": 6300,
+    "file": "a.json"
+  },
+  "anghant": {
+    "f": 6100,
+    "file": "a.json"
+  },
+  "anghanat": {
+    "f": 6150,
+    "file": "a.json"
+  },
+  "anghanaat": {
+    "f": 6250,
+    "file": "a.json"
+  },
+  "anghanmadhe": {
+    "f": 6050,
+    "file": "a.json"
+  },
+  "anghancha": {
+    "f": 6100,
+    "file": "a.json"
+  },
+  "anghanchi": {
+    "f": 6120,
+    "file": "a.json"
+  },
+  "anghanche": {
+    "f": 6120,
+    "file": "a.json"
+  },
+  "anghanchya": {
+    "f": 6150,
+    "file": "a.json"
+  },
+  "anghansathi": {
+    "f": 6150,
+    "file": "a.json"
+  },
+  "anghanmule": {
+    "f": 6200,
+    "file": "a.json"
+  },
+  "anghanvar": {
+    "f": 6100,
+    "file": "a.json"
+  },
+  "anghanpasun": {
+    "f": 6250,
+    "file": "a.json"
+  },
+  "anghankadun": {
+    "f": 6300,
+    "file": "a.json"
+  },
+  "anghanch": {
+    "f": 6200,
+    "file": "a.json"
+  },
+  "anghanshi": {
+    "f": 6300,
+    "file": "a.json"
+  },
+  "anghanbaddal": {
+    "f": 6300,
+    "file": "a.json"
+  },
+  "anghansarkha": {
+    "f": 6350,
+    "file": "a.json"
+  },
+  "aakash": {
+    "f": 7200,
+    "file": "a.json"
+  },
+  "aakashla": {
+    "f": 6400,
+    "file": "a.json"
+  },
+  "aakashna": {
+    "f": 6500,
+    "file": "a.json"
+  },
+  "aakasht": {
+    "f": 6300,
+    "file": "a.json"
+  },
+  "aakashat": {
+    "f": 6350,
+    "file": "a.json"
+  },
+  "aakashaat": {
+    "f": 6450,
+    "file": "a.json"
+  },
+  "aakashmadhe": {
+    "f": 6250,
+    "file": "a.json"
+  },
+  "aakashcha": {
+    "f": 6300,
+    "file": "a.json"
+  },
+  "aakashchi": {
+    "f": 6320,
+    "file": "a.json"
+  },
+  "aakashche": {
+    "f": 6320,
+    "file": "a.json"
+  },
+  "aakashchya": {
+    "f": 6350,
+    "file": "a.json"
+  },
+  "aakashsathi": {
+    "f": 6350,
+    "file": "a.json"
+  },
+  "aakashmule": {
+    "f": 6400,
+    "file": "a.json"
+  },
+  "aakashvar": {
+    "f": 6300,
+    "file": "a.json"
+  },
+  "aakashpasun": {
+    "f": 6450,
+    "file": "a.json"
+  },
+  "aakashkadun": {
+    "f": 6500,
+    "file": "a.json"
+  },
+  "aakashch": {
+    "f": 6400,
+    "file": "a.json"
+  },
+  "aakashshi": {
+    "f": 6500,
+    "file": "a.json"
+  },
+  "aakashbaddal": {
+    "f": 6500,
+    "file": "a.json"
+  },
+  "aakashsarkha": {
+    "f": 6550,
+    "file": "a.json"
+  },
+  "aan": {
+    "f": 7100,
+    "file": "a.json"
+  },
+  "aanla": {
+    "f": 6400,
+    "file": "a.json"
+  },
+  "aanli": {
+    "f": 6420,
+    "file": "a.json"
+  },
+  "aanle": {
+    "f": 6420,
+    "file": "a.json"
+  },
+  "aanlo": {
+    "f": 6450,
+    "file": "a.json"
+  },
+  "aanlya": {
+    "f": 6500,
+    "file": "a.json"
+  },
+  "aanrat": {
+    "f": 6300,
+    "file": "a.json"
+  },
+  "aanratana": {
+    "f": 6450,
+    "file": "a.json"
+  },
+  "aannar": {
+    "f": 6350,
+    "file": "a.json"
+  },
+  "aannaar": {
+    "f": 6400,
+    "file": "a.json"
+  },
+  "aanaycha": {
+    "f": 6380,
+    "file": "a.json"
+  },
+  "aanaychi": {
+    "f": 6400,
+    "file": "a.json"
+  },
+  "aanayche": {
+    "f": 6400,
+    "file": "a.json"
+  },
+  "aanil": {
+    "f": 6350,
+    "file": "a.json"
+  },
+  "aanu": {
+    "f": 6400,
+    "file": "a.json"
+  },
+  "aanuy": {
+    "f": 6420,
+    "file": "a.json"
+  },
+  "aanun": {
+    "f": 6380,
+    "file": "a.json"
+  },
+  "aanoon": {
+    "f": 6500,
+    "file": "a.json"
+  },
+  "aanave": {
+    "f": 6500,
+    "file": "a.json"
+  },
+  "aantat": {
+    "f": 6450,
+    "file": "a.json"
+  },
+  "aanta": {
+    "f": 6420,
+    "file": "a.json"
+  },
+  "aanto": {
+    "f": 6400,
+    "file": "a.json"
+  },
+  "aante": {
+    "f": 6400,
+    "file": "a.json"
+  },
+  "aik": {
+    "f": 7300,
+    "file": "a.json"
+  },
+  "aikla": {
+    "f": 6600,
+    "file": "a.json"
+  },
+  "aikli": {
+    "f": 6620,
+    "file": "a.json"
+  },
+  "aikle": {
+    "f": 6620,
+    "file": "a.json"
+  },
+  "aiklo": {
+    "f": 6650,
+    "file": "a.json"
+  },
+  "aiklya": {
+    "f": 6700,
+    "file": "a.json"
+  },
+  "aikrat": {
+    "f": 6500,
+    "file": "a.json"
+  },
+  "aikratana": {
+    "f": 6650,
+    "file": "a.json"
+  },
+  "aiknar": {
+    "f": 6550,
+    "file": "a.json"
+  },
+  "aiknaar": {
+    "f": 6600,
+    "file": "a.json"
+  },
+  "aikaycha": {
+    "f": 6580,
+    "file": "a.json"
+  },
+  "aikaychi": {
+    "f": 6600,
+    "file": "a.json"
+  },
+  "aikayche": {
+    "f": 6600,
+    "file": "a.json"
+  },
+  "aikil": {
+    "f": 6550,
+    "file": "a.json"
+  },
+  "aiku": {
+    "f": 6600,
+    "file": "a.json"
+  },
+  "aikuy": {
+    "f": 6620,
+    "file": "a.json"
+  },
+  "aikun": {
+    "f": 6580,
+    "file": "a.json"
+  },
+  "aikoon": {
+    "f": 6700,
+    "file": "a.json"
+  },
+  "aikave": {
+    "f": 6700,
+    "file": "a.json"
+  },
+  "aiktat": {
+    "f": 6650,
+    "file": "a.json"
+  },
+  "aikta": {
+    "f": 6620,
+    "file": "a.json"
+  },
+  "aikto": {
+    "f": 6600,
+    "file": "a.json"
+  },
+  "aikte": {
+    "f": 6600,
+    "file": "a.json"
+  },
+  "aathv": {
+    "f": 7200,
+    "file": "a.json"
+  },
+  "aathvla": {
+    "f": 6500,
+    "file": "a.json"
+  },
+  "aathvli": {
+    "f": 6520,
+    "file": "a.json"
+  },
+  "aathvle": {
+    "f": 6520,
+    "file": "a.json"
+  },
+  "aathvlo": {
+    "f": 6550,
+    "file": "a.json"
+  },
+  "aathvlya": {
+    "f": 6600,
+    "file": "a.json"
+  },
+  "aathvrat": {
+    "f": 6400,
+    "file": "a.json"
+  },
+  "aathvratana": {
+    "f": 6550,
+    "file": "a.json"
+  },
+  "aathvnar": {
+    "f": 6450,
+    "file": "a.json"
+  },
+  "aathvnaar": {
+    "f": 6500,
+    "file": "a.json"
+  },
+  "aathvaycha": {
+    "f": 6480,
+    "file": "a.json"
+  },
+  "aathvaychi": {
+    "f": 6500,
+    "file": "a.json"
+  },
+  "aathvayche": {
+    "f": 6500,
+    "file": "a.json"
+  },
+  "aathvil": {
+    "f": 6450,
+    "file": "a.json"
+  },
+  "aathvu": {
+    "f": 6500,
+    "file": "a.json"
+  },
+  "aathvuy": {
+    "f": 6520,
+    "file": "a.json"
+  },
+  "aathvun": {
+    "f": 6480,
+    "file": "a.json"
+  },
+  "aathvoon": {
+    "f": 6600,
+    "file": "a.json"
+  },
+  "aathvave": {
+    "f": 6600,
+    "file": "a.json"
+  },
+  "aathvtat": {
+    "f": 6550,
+    "file": "a.json"
+  },
+  "aathvta": {
+    "f": 6520,
+    "file": "a.json"
+  },
+  "aathvto": {
+    "f": 6500,
+    "file": "a.json"
+  },
+  "aathvte": {
+    "f": 6500,
+    "file": "a.json"
+  },
+  "baba": {
+    "f": 9500,
+    "file": "b.json"
+  },
+  "bhau": {
+    "f": 9400,
+    "file": "b.json"
+  },
+  "bagh": {
+    "f": 9300,
+    "file": "b.json"
+  },
+  "bgh": {
+    "f": 9250,
+    "file": "b.json"
+  },
+  "bol": {
+    "f": 9150,
+    "file": "b.json"
+  },
+  "baher": {
+    "f": 7300,
+    "file": "b.json"
+  },
+  "barobar": {
+    "f": 7400,
+    "file": "b.json"
+  },
+  "baiko": {
+    "f": 7300,
+    "file": "b.json"
+  },
+  "baikola": {
+    "f": 6500,
+    "file": "b.json"
+  },
+  "baikona": {
+    "f": 6600,
+    "file": "b.json"
+  },
+  "baikot": {
+    "f": 6400,
+    "file": "b.json"
+  },
+  "baikoat": {
+    "f": 6450,
+    "file": "b.json"
+  },
+  "baikoaat": {
+    "f": 6550,
+    "file": "b.json"
+  },
+  "baikomadhe": {
+    "f": 6350,
+    "file": "b.json"
+  },
+  "baikocha": {
+    "f": 6400,
+    "file": "b.json"
+  },
+  "baikochi": {
+    "f": 6420,
+    "file": "b.json"
+  },
+  "baikoche": {
+    "f": 6420,
+    "file": "b.json"
+  },
+  "baikochya": {
+    "f": 6450,
+    "file": "b.json"
+  },
+  "baikosathi": {
+    "f": 6450,
+    "file": "b.json"
+  },
+  "baikomule": {
+    "f": 6500,
+    "file": "b.json"
+  },
+  "baikovar": {
+    "f": 6400,
+    "file": "b.json"
+  },
+  "baikopasun": {
+    "f": 6550,
+    "file": "b.json"
+  },
+  "baikokadun": {
+    "f": 6600,
+    "file": "b.json"
+  },
+  "baikoch": {
+    "f": 6500,
+    "file": "b.json"
+  },
+  "baikoshi": {
+    "f": 6600,
+    "file": "b.json"
+  },
+  "baikobaddal": {
+    "f": 6600,
+    "file": "b.json"
+  },
+  "baikosarkha": {
+    "f": 6650,
+    "file": "b.json"
+  },
+  "bhaat": {
+    "f": 7500,
+    "file": "b.json"
+  },
+  "bhaatla": {
+    "f": 6700,
+    "file": "b.json"
+  },
+  "bhaatna": {
+    "f": 6800,
+    "file": "b.json"
+  },
+  "bhaatt": {
+    "f": 6600,
+    "file": "b.json"
+  },
+  "bhaatat": {
+    "f": 6650,
+    "file": "b.json"
+  },
+  "bhaataat": {
+    "f": 6750,
+    "file": "b.json"
+  },
+  "bhaatmadhe": {
+    "f": 6550,
+    "file": "b.json"
+  },
+  "bhaatcha": {
+    "f": 6600,
+    "file": "b.json"
+  },
+  "bhaatchi": {
+    "f": 6620,
+    "file": "b.json"
+  },
+  "bhaatche": {
+    "f": 6620,
+    "file": "b.json"
+  },
+  "bhaatchya": {
+    "f": 6650,
+    "file": "b.json"
+  },
+  "bhaatsathi": {
+    "f": 6650,
+    "file": "b.json"
+  },
+  "bhaatmule": {
+    "f": 6700,
+    "file": "b.json"
+  },
+  "bhaatvar": {
+    "f": 6600,
+    "file": "b.json"
+  },
+  "bhaatpasun": {
+    "f": 6750,
+    "file": "b.json"
+  },
+  "bhaatkadun": {
+    "f": 6800,
+    "file": "b.json"
+  },
+  "bhaatch": {
+    "f": 6700,
+    "file": "b.json"
+  },
+  "bhaatshi": {
+    "f": 6800,
+    "file": "b.json"
+  },
+  "bhaatbaddal": {
+    "f": 6800,
+    "file": "b.json"
+  },
+  "bhaatsarkha": {
+    "f": 6850,
+    "file": "b.json"
+  },
+  "bhaji": {
+    "f": 7500,
+    "file": "b.json"
+  },
+  "bhajila": {
+    "f": 6700,
+    "file": "b.json"
+  },
+  "bhajina": {
+    "f": 6800,
+    "file": "b.json"
+  },
+  "bhajit": {
+    "f": 6600,
+    "file": "b.json"
+  },
+  "bhajiat": {
+    "f": 6650,
+    "file": "b.json"
+  },
+  "bhajiaat": {
+    "f": 6750,
+    "file": "b.json"
+  },
+  "bhajimadhe": {
+    "f": 6550,
+    "file": "b.json"
+  },
+  "bhajicha": {
+    "f": 6600,
+    "file": "b.json"
+  },
+  "bhajichi": {
+    "f": 6620,
+    "file": "b.json"
+  },
+  "bhajiche": {
+    "f": 6620,
+    "file": "b.json"
+  },
+  "bhajichya": {
+    "f": 6650,
+    "file": "b.json"
+  },
+  "bhajisathi": {
+    "f": 6650,
+    "file": "b.json"
+  },
+  "bhajimule": {
+    "f": 6700,
+    "file": "b.json"
+  },
+  "bhajivar": {
+    "f": 6600,
+    "file": "b.json"
+  },
+  "bhajipasun": {
+    "f": 6750,
+    "file": "b.json"
+  },
+  "bhajikadun": {
+    "f": 6800,
+    "file": "b.json"
+  },
+  "bhajich": {
+    "f": 6700,
+    "file": "b.json"
+  },
+  "bhajishi": {
+    "f": 6800,
+    "file": "b.json"
+  },
+  "bhajibaddal": {
+    "f": 6800,
+    "file": "b.json"
+  },
+  "bhajisarkha": {
+    "f": 6850,
+    "file": "b.json"
+  },
+  "baug": {
+    "f": 7100,
+    "file": "b.json"
+  },
+  "baugla": {
+    "f": 6300,
+    "file": "b.json"
+  },
+  "baugna": {
+    "f": 6400,
+    "file": "b.json"
+  },
+  "baugt": {
+    "f": 6200,
+    "file": "b.json"
+  },
+  "baugat": {
+    "f": 6250,
+    "file": "b.json"
+  },
+  "baugaat": {
+    "f": 6350,
+    "file": "b.json"
+  },
+  "baugmadhe": {
+    "f": 6150,
+    "file": "b.json"
+  },
+  "baugcha": {
+    "f": 6200,
+    "file": "b.json"
+  },
+  "baugchi": {
+    "f": 6220,
+    "file": "b.json"
+  },
+  "baugche": {
+    "f": 6220,
+    "file": "b.json"
+  },
+  "baugchya": {
+    "f": 6250,
+    "file": "b.json"
+  },
+  "baugsathi": {
+    "f": 6250,
+    "file": "b.json"
+  },
+  "baugmule": {
+    "f": 6300,
+    "file": "b.json"
+  },
+  "baugvar": {
+    "f": 6200,
+    "file": "b.json"
+  },
+  "baugpasun": {
+    "f": 6350,
+    "file": "b.json"
+  },
+  "baugkadun": {
+    "f": 6400,
+    "file": "b.json"
+  },
+  "baugch": {
+    "f": 6300,
+    "file": "b.json"
+  },
+  "baugshi": {
+    "f": 6400,
+    "file": "b.json"
+  },
+  "baugbaddal": {
+    "f": 6400,
+    "file": "b.json"
+  },
+  "baugsarkha": {
+    "f": 6450,
+    "file": "b.json"
+  },
+  "bhasha": {
+    "f": 7300,
+    "file": "b.json"
+  },
+  "bhashala": {
+    "f": 6500,
+    "file": "b.json"
+  },
+  "bhashana": {
+    "f": 6600,
+    "file": "b.json"
+  },
+  "bhashat": {
+    "f": 6400,
+    "file": "b.json"
+  },
+  "bhashaat": {
+    "f": 6450,
+    "file": "b.json"
+  },
+  "bhashaaat": {
+    "f": 6550,
+    "file": "b.json"
+  },
+  "bhashamadhe": {
+    "f": 6350,
+    "file": "b.json"
+  },
+  "bhashacha": {
+    "f": 6400,
+    "file": "b.json"
+  },
+  "bhashachi": {
+    "f": 6420,
+    "file": "b.json"
+  },
+  "bhashache": {
+    "f": 6420,
+    "file": "b.json"
+  },
+  "bhashachya": {
+    "f": 6450,
+    "file": "b.json"
+  },
+  "bhashasathi": {
+    "f": 6450,
+    "file": "b.json"
+  },
+  "bhashamule": {
+    "f": 6500,
+    "file": "b.json"
+  },
+  "bhashavar": {
+    "f": 6400,
+    "file": "b.json"
+  },
+  "bhashapasun": {
+    "f": 6550,
+    "file": "b.json"
+  },
+  "bhashakadun": {
+    "f": 6600,
+    "file": "b.json"
+  },
+  "bhashach": {
+    "f": 6500,
+    "file": "b.json"
+  },
+  "bhashashi": {
+    "f": 6600,
+    "file": "b.json"
+  },
+  "bhashabaddal": {
+    "f": 6600,
+    "file": "b.json"
+  },
+  "bhashasarkha": {
+    "f": 6650,
+    "file": "b.json"
+  },
+  "bolla": {
+    "f": 6900,
+    "file": "b.json"
+  },
+  "bolli": {
+    "f": 6920,
+    "file": "b.json"
+  },
+  "bolle": {
+    "f": 6920,
+    "file": "b.json"
+  },
+  "bollo": {
+    "f": 6950,
+    "file": "b.json"
+  },
+  "bollya": {
+    "f": 7000,
+    "file": "b.json"
+  },
+  "bolrat": {
+    "f": 6800,
+    "file": "b.json"
+  },
+  "bolratana": {
+    "f": 6950,
+    "file": "b.json"
+  },
+  "bolnar": {
+    "f": 6850,
+    "file": "b.json"
+  },
+  "bolnaar": {
+    "f": 6900,
+    "file": "b.json"
+  },
+  "bolaycha": {
+    "f": 6880,
+    "file": "b.json"
+  },
+  "bolaychi": {
+    "f": 6900,
+    "file": "b.json"
+  },
+  "bolayche": {
+    "f": 6900,
+    "file": "b.json"
+  },
+  "bolil": {
+    "f": 6850,
+    "file": "b.json"
+  },
+  "bolu": {
+    "f": 6900,
+    "file": "b.json"
+  },
+  "boluy": {
+    "f": 6920,
+    "file": "b.json"
+  },
+  "bolun": {
+    "f": 6880,
+    "file": "b.json"
+  },
+  "boloon": {
+    "f": 7000,
+    "file": "b.json"
+  },
+  "bolave": {
+    "f": 7000,
+    "file": "b.json"
+  },
+  "boltat": {
+    "f": 6950,
+    "file": "b.json"
+  },
+  "bolta": {
+    "f": 6920,
+    "file": "b.json"
+  },
+  "bolto": {
+    "f": 6900,
+    "file": "b.json"
+  },
+  "bolte": {
+    "f": 6900,
+    "file": "b.json"
+  },
+  "baghla": {
+    "f": 7100,
+    "file": "b.json"
+  },
+  "baghli": {
+    "f": 7120,
+    "file": "b.json"
+  },
+  "baghle": {
+    "f": 7120,
+    "file": "b.json"
+  },
+  "baghlo": {
+    "f": 7150,
+    "file": "b.json"
+  },
+  "baghlya": {
+    "f": 7200,
+    "file": "b.json"
+  },
+  "baghrat": {
+    "f": 7000,
+    "file": "b.json"
+  },
+  "baghratana": {
+    "f": 7150,
+    "file": "b.json"
+  },
+  "baghnar": {
+    "f": 7050,
+    "file": "b.json"
+  },
+  "baghnaar": {
+    "f": 7100,
+    "file": "b.json"
+  },
+  "baghaycha": {
+    "f": 7080,
+    "file": "b.json"
+  },
+  "baghaychi": {
+    "f": 7100,
+    "file": "b.json"
+  },
+  "baghayche": {
+    "f": 7100,
+    "file": "b.json"
+  },
+  "baghil": {
+    "f": 7050,
+    "file": "b.json"
+  },
+  "baghu": {
+    "f": 7100,
+    "file": "b.json"
+  },
+  "baghuy": {
+    "f": 7120,
+    "file": "b.json"
+  },
+  "baghun": {
+    "f": 7080,
+    "file": "b.json"
+  },
+  "baghoon": {
+    "f": 7200,
+    "file": "b.json"
+  },
+  "baghave": {
+    "f": 7200,
+    "file": "b.json"
+  },
+  "baghtat": {
+    "f": 7150,
+    "file": "b.json"
+  },
+  "baghta": {
+    "f": 7120,
+    "file": "b.json"
+  },
+  "baghto": {
+    "f": 7100,
+    "file": "b.json"
+  },
+  "baghte": {
+    "f": 7100,
+    "file": "b.json"
+  },
+  "bghla": {
+    "f": 7050,
+    "file": "b.json"
+  },
+  "bghli": {
+    "f": 7070,
+    "file": "b.json"
+  },
+  "bghle": {
+    "f": 7070,
+    "file": "b.json"
+  },
+  "bghlo": {
+    "f": 7100,
+    "file": "b.json"
+  },
+  "bghlya": {
+    "f": 7150,
+    "file": "b.json"
+  },
+  "bghrat": {
+    "f": 6950,
+    "file": "b.json"
+  },
+  "bghratana": {
+    "f": 7100,
+    "file": "b.json"
+  },
+  "bghnar": {
+    "f": 7000,
+    "file": "b.json"
+  },
+  "bghnaar": {
+    "f": 7050,
+    "file": "b.json"
+  },
+  "bghaycha": {
+    "f": 7030,
+    "file": "b.json"
+  },
+  "bghaychi": {
+    "f": 7050,
+    "file": "b.json"
+  },
+  "bghayche": {
+    "f": 7050,
+    "file": "b.json"
+  },
+  "bghil": {
+    "f": 7000,
+    "file": "b.json"
+  },
+  "bghu": {
+    "f": 7050,
+    "file": "b.json"
+  },
+  "bghuy": {
+    "f": 7070,
+    "file": "b.json"
+  },
+  "bghun": {
+    "f": 7030,
+    "file": "b.json"
+  },
+  "bghoon": {
+    "f": 7150,
+    "file": "b.json"
+  },
+  "bghave": {
+    "f": 7150,
+    "file": "b.json"
+  },
+  "bghtat": {
+    "f": 7100,
+    "file": "b.json"
+  },
+  "bghta": {
+    "f": 7070,
+    "file": "b.json"
+  },
+  "bghto": {
+    "f": 7050,
+    "file": "b.json"
+  },
+  "bghte": {
+    "f": 7050,
+    "file": "b.json"
+  },
+  "bas": {
+    "f": 7200,
+    "file": "b.json"
+  },
+  "basla": {
+    "f": 6500,
+    "file": "b.json"
+  },
+  "basli": {
+    "f": 6520,
+    "file": "b.json"
+  },
+  "basle": {
+    "f": 6520,
+    "file": "b.json"
+  },
+  "baslo": {
+    "f": 6550,
+    "file": "b.json"
+  },
+  "baslya": {
+    "f": 6600,
+    "file": "b.json"
+  },
+  "basrat": {
+    "f": 6400,
+    "file": "b.json"
+  },
+  "basratana": {
+    "f": 6550,
+    "file": "b.json"
+  },
+  "basnar": {
+    "f": 6450,
+    "file": "b.json"
+  },
+  "basnaar": {
+    "f": 6500,
+    "file": "b.json"
+  },
+  "basaycha": {
+    "f": 6480,
+    "file": "b.json"
+  },
+  "basaychi": {
+    "f": 6500,
+    "file": "b.json"
+  },
+  "basayche": {
+    "f": 6500,
+    "file": "b.json"
+  },
+  "basil": {
+    "f": 6450,
+    "file": "b.json"
+  },
+  "basu": {
+    "f": 6500,
+    "file": "b.json"
+  },
+  "basuy": {
+    "f": 6520,
+    "file": "b.json"
+  },
+  "basun": {
+    "f": 6480,
+    "file": "b.json"
+  },
+  "basoon": {
+    "f": 6600,
+    "file": "b.json"
+  },
+  "basave": {
+    "f": 6600,
+    "file": "b.json"
+  },
+  "bastat": {
+    "f": 6550,
+    "file": "b.json"
+  },
+  "basta": {
+    "f": 6520,
+    "file": "b.json"
+  },
+  "basto": {
+    "f": 6500,
+    "file": "b.json"
+  },
+  "baste": {
+    "f": 6500,
+    "file": "b.json"
+  },
+  "bhar": {
+    "f": 7100,
+    "file": "b.json"
+  },
+  "bharla": {
+    "f": 6400,
+    "file": "b.json"
+  },
+  "bharli": {
+    "f": 6420,
+    "file": "b.json"
+  },
+  "bharle": {
+    "f": 6420,
+    "file": "b.json"
+  },
+  "bharlo": {
+    "f": 6450,
+    "file": "b.json"
+  },
+  "bharlya": {
+    "f": 6500,
+    "file": "b.json"
+  },
+  "bharrat": {
+    "f": 6300,
+    "file": "b.json"
+  },
+  "bharratana": {
+    "f": 6450,
+    "file": "b.json"
+  },
+  "bharnar": {
+    "f": 6350,
+    "file": "b.json"
+  },
+  "bharnaar": {
+    "f": 6400,
+    "file": "b.json"
+  },
+  "bharaycha": {
+    "f": 6380,
+    "file": "b.json"
+  },
+  "bharaychi": {
+    "f": 6400,
+    "file": "b.json"
+  },
+  "bharayche": {
+    "f": 6400,
+    "file": "b.json"
+  },
+  "bharil": {
+    "f": 6350,
+    "file": "b.json"
+  },
+  "bharu": {
+    "f": 6400,
+    "file": "b.json"
+  },
+  "bharuy": {
+    "f": 6420,
+    "file": "b.json"
+  },
+  "bharun": {
+    "f": 6380,
+    "file": "b.json"
+  },
+  "bharoon": {
+    "f": 6500,
+    "file": "b.json"
+  },
+  "bharave": {
+    "f": 6500,
+    "file": "b.json"
+  },
+  "bhartat": {
+    "f": 6450,
+    "file": "b.json"
+  },
+  "bharta": {
+    "f": 6420,
+    "file": "b.json"
+  },
+  "bharto": {
+    "f": 6400,
+    "file": "b.json"
+  },
+  "bharte": {
+    "f": 6400,
+    "file": "b.json"
+  },
+  "bhet": {
+    "f": 7400,
+    "file": "b.json"
+  },
+  "bhetla": {
+    "f": 6700,
+    "file": "b.json"
+  },
+  "bhetli": {
+    "f": 6720,
+    "file": "b.json"
+  },
+  "bhetle": {
+    "f": 6720,
+    "file": "b.json"
+  },
+  "bhetlo": {
+    "f": 6750,
+    "file": "b.json"
+  },
+  "bhetlya": {
+    "f": 6800,
+    "file": "b.json"
+  },
+  "bhetrat": {
+    "f": 6600,
+    "file": "b.json"
+  },
+  "bhetratana": {
+    "f": 6750,
+    "file": "b.json"
+  },
+  "bhetnar": {
+    "f": 6650,
+    "file": "b.json"
+  },
+  "bhetnaar": {
+    "f": 6700,
+    "file": "b.json"
+  },
+  "bhetaycha": {
+    "f": 6680,
+    "file": "b.json"
+  },
+  "bhetaychi": {
+    "f": 6700,
+    "file": "b.json"
+  },
+  "bhetayche": {
+    "f": 6700,
+    "file": "b.json"
+  },
+  "bhetil": {
+    "f": 6650,
+    "file": "b.json"
+  },
+  "bhetu": {
+    "f": 6700,
+    "file": "b.json"
+  },
+  "bhetuy": {
+    "f": 6720,
+    "file": "b.json"
+  },
+  "bhetun": {
+    "f": 6680,
+    "file": "b.json"
+  },
+  "bhetoon": {
+    "f": 6800,
+    "file": "b.json"
+  },
+  "bhetave": {
+    "f": 6800,
+    "file": "b.json"
+  },
+  "bhettat": {
+    "f": 6750,
+    "file": "b.json"
+  },
+  "bhetta": {
+    "f": 6720,
+    "file": "b.json"
+  },
+  "bhetto": {
+    "f": 6700,
+    "file": "b.json"
+  },
+  "bhette": {
+    "f": 6700,
+    "file": "b.json"
+  },
+  "chook": {
+    "f": 7200,
+    "file": "c.json"
+  },
+  "chaha": {
+    "f": 7900,
+    "file": "c.json"
+  },
+  "chahala": {
+    "f": 7100,
+    "file": "c.json"
+  },
+  "chahana": {
+    "f": 7200,
+    "file": "c.json"
+  },
+  "chahat": {
+    "f": 7000,
+    "file": "c.json"
+  },
+  "chahaat": {
+    "f": 7050,
+    "file": "c.json"
+  },
+  "chahaaat": {
+    "f": 7150,
+    "file": "c.json"
+  },
+  "chahamadhe": {
+    "f": 6950,
+    "file": "c.json"
+  },
+  "chahacha": {
+    "f": 7000,
+    "file": "c.json"
+  },
+  "chahachi": {
+    "f": 7020,
+    "file": "c.json"
+  },
+  "chahache": {
+    "f": 7020,
+    "file": "c.json"
+  },
+  "chahachya": {
+    "f": 7050,
+    "file": "c.json"
+  },
+  "chahasathi": {
+    "f": 7050,
+    "file": "c.json"
+  },
+  "chahamule": {
+    "f": 7100,
+    "file": "c.json"
+  },
+  "chahavar": {
+    "f": 7000,
+    "file": "c.json"
+  },
+  "chahapasun": {
+    "f": 7150,
+    "file": "c.json"
+  },
+  "chahakadun": {
+    "f": 7200,
+    "file": "c.json"
+  },
+  "chahach": {
+    "f": 7100,
+    "file": "c.json"
+  },
+  "chahashi": {
+    "f": 7200,
+    "file": "c.json"
+  },
+  "chahabaddal": {
+    "f": 7200,
+    "file": "c.json"
+  },
+  "chahasarkha": {
+    "f": 7250,
+    "file": "c.json"
+  },
+  "chouk": {
+    "f": 7100,
+    "file": "c.json"
+  },
+  "choukla": {
+    "f": 6300,
+    "file": "c.json"
+  },
+  "choukna": {
+    "f": 6400,
+    "file": "c.json"
+  },
+  "choukt": {
+    "f": 6200,
+    "file": "c.json"
+  },
+  "choukat": {
+    "f": 6250,
+    "file": "c.json"
+  },
+  "choukaat": {
+    "f": 6350,
+    "file": "c.json"
+  },
+  "choukmadhe": {
+    "f": 6150,
+    "file": "c.json"
+  },
+  "choukcha": {
+    "f": 6200,
+    "file": "c.json"
+  },
+  "choukchi": {
+    "f": 6220,
+    "file": "c.json"
+  },
+  "choukche": {
+    "f": 6220,
+    "file": "c.json"
+  },
+  "choukchya": {
+    "f": 6250,
+    "file": "c.json"
+  },
+  "chouksathi": {
+    "f": 6250,
+    "file": "c.json"
+  },
+  "choukmule": {
+    "f": 6300,
+    "file": "c.json"
+  },
+  "choukvar": {
+    "f": 6200,
+    "file": "c.json"
+  },
+  "choukpasun": {
+    "f": 6350,
+    "file": "c.json"
+  },
+  "choukkadun": {
+    "f": 6400,
+    "file": "c.json"
+  },
+  "choukch": {
+    "f": 6300,
+    "file": "c.json"
+  },
+  "choukshi": {
+    "f": 6400,
+    "file": "c.json"
+  },
+  "choukbaddal": {
+    "f": 6400,
+    "file": "c.json"
+  },
+  "chouksarkha": {
+    "f": 6450,
+    "file": "c.json"
+  },
+  "chhat": {
+    "f": 7000,
+    "file": "c.json"
+  },
+  "chhatla": {
+    "f": 6200,
+    "file": "c.json"
+  },
+  "chhatna": {
+    "f": 6300,
+    "file": "c.json"
+  },
+  "chhatt": {
+    "f": 6100,
+    "file": "c.json"
+  },
+  "chhatat": {
+    "f": 6150,
+    "file": "c.json"
+  },
+  "chhataat": {
+    "f": 6250,
+    "file": "c.json"
+  },
+  "chhatmadhe": {
+    "f": 6050,
+    "file": "c.json"
+  },
+  "chhatcha": {
+    "f": 6100,
+    "file": "c.json"
+  },
+  "chhatchi": {
+    "f": 6120,
+    "file": "c.json"
+  },
+  "chhatche": {
+    "f": 6120,
+    "file": "c.json"
+  },
+  "chhatchya": {
+    "f": 6150,
+    "file": "c.json"
+  },
+  "chhatsathi": {
+    "f": 6150,
+    "file": "c.json"
+  },
+  "chhatmule": {
+    "f": 6200,
+    "file": "c.json"
+  },
+  "chhatvar": {
+    "f": 6100,
+    "file": "c.json"
+  },
+  "chhatpasun": {
+    "f": 6250,
+    "file": "c.json"
+  },
+  "chhatkadun": {
+    "f": 6300,
+    "file": "c.json"
+  },
+  "chhatch": {
+    "f": 6200,
+    "file": "c.json"
+  },
+  "chhatshi": {
+    "f": 6300,
+    "file": "c.json"
+  },
+  "chhatbaddal": {
+    "f": 6300,
+    "file": "c.json"
+  },
+  "chhatsarkha": {
+    "f": 6350,
+    "file": "c.json"
+  },
+  "chand": {
+    "f": 7100,
+    "file": "c.json"
+  },
+  "chandla": {
+    "f": 6300,
+    "file": "c.json"
+  },
+  "chandna": {
+    "f": 6400,
+    "file": "c.json"
+  },
+  "chandt": {
+    "f": 6200,
+    "file": "c.json"
+  },
+  "chandat": {
+    "f": 6250,
+    "file": "c.json"
+  },
+  "chandaat": {
+    "f": 6350,
+    "file": "c.json"
+  },
+  "chandmadhe": {
+    "f": 6150,
+    "file": "c.json"
+  },
+  "chandcha": {
+    "f": 6200,
+    "file": "c.json"
+  },
+  "chandchi": {
+    "f": 6220,
+    "file": "c.json"
+  },
+  "chandche": {
+    "f": 6220,
+    "file": "c.json"
+  },
+  "chandchya": {
+    "f": 6250,
+    "file": "c.json"
+  },
+  "chandsathi": {
+    "f": 6250,
+    "file": "c.json"
+  },
+  "chandmule": {
+    "f": 6300,
+    "file": "c.json"
+  },
+  "chandvar": {
+    "f": 6200,
+    "file": "c.json"
+  },
+  "chandpasun": {
+    "f": 6350,
+    "file": "c.json"
+  },
+  "chandkadun": {
+    "f": 6400,
+    "file": "c.json"
+  },
+  "chandch": {
+    "f": 6300,
+    "file": "c.json"
+  },
+  "chandshi": {
+    "f": 6400,
+    "file": "c.json"
+  },
+  "chandbaddal": {
+    "f": 6400,
+    "file": "c.json"
+  },
+  "chandsarkha": {
+    "f": 6450,
+    "file": "c.json"
+  },
+  "chal": {
+    "f": 7300,
+    "file": "c.json"
+  },
+  "challa": {
+    "f": 6600,
+    "file": "c.json"
+  },
+  "challi": {
+    "f": 6620,
+    "file": "c.json"
+  },
+  "challe": {
+    "f": 6620,
+    "file": "c.json"
+  },
+  "challo": {
+    "f": 6650,
+    "file": "c.json"
+  },
+  "challya": {
+    "f": 6700,
+    "file": "c.json"
+  },
+  "chalrat": {
+    "f": 6500,
+    "file": "c.json"
+  },
+  "chalratana": {
+    "f": 6650,
+    "file": "c.json"
+  },
+  "chalnar": {
+    "f": 6550,
+    "file": "c.json"
+  },
+  "chalnaar": {
+    "f": 6600,
+    "file": "c.json"
+  },
+  "chalaycha": {
+    "f": 6580,
+    "file": "c.json"
+  },
+  "chalaychi": {
+    "f": 6600,
+    "file": "c.json"
+  },
+  "chalayche": {
+    "f": 6600,
+    "file": "c.json"
+  },
+  "chalil": {
+    "f": 6550,
+    "file": "c.json"
+  },
+  "chalu": {
+    "f": 6600,
+    "file": "c.json"
+  },
+  "chaluy": {
+    "f": 6620,
+    "file": "c.json"
+  },
+  "chalun": {
+    "f": 6580,
+    "file": "c.json"
+  },
+  "chaloon": {
+    "f": 6700,
+    "file": "c.json"
+  },
+  "chalave": {
+    "f": 6700,
+    "file": "c.json"
+  },
+  "chaltat": {
+    "f": 6650,
+    "file": "c.json"
+  },
+  "chalta": {
+    "f": 6620,
+    "file": "c.json"
+  },
+  "chalto": {
+    "f": 6600,
+    "file": "c.json"
+  },
+  "chalte": {
+    "f": 6600,
+    "file": "c.json"
+  },
+  "dada": {
+    "f": 9350,
+    "file": "d.json"
+  },
+  "darroj": {
+    "f": 7200,
+    "file": "d.json"
+  },
+  "dupari": {
+    "f": 7300,
+    "file": "d.json"
+  },
+  "dukan": {
+    "f": 7300,
+    "file": "d.json"
+  },
+  "dukanla": {
+    "f": 6500,
+    "file": "d.json"
+  },
+  "dukanna": {
+    "f": 6600,
+    "file": "d.json"
+  },
+  "dukant": {
+    "f": 6400,
+    "file": "d.json"
+  },
+  "dukanat": {
+    "f": 6450,
+    "file": "d.json"
+  },
+  "dukanaat": {
+    "f": 6550,
+    "file": "d.json"
+  },
+  "dukanmadhe": {
+    "f": 6350,
+    "file": "d.json"
+  },
+  "dukancha": {
+    "f": 6400,
+    "file": "d.json"
+  },
+  "dukanchi": {
+    "f": 6420,
+    "file": "d.json"
+  },
+  "dukanche": {
+    "f": 6420,
+    "file": "d.json"
+  },
+  "dukanchya": {
+    "f": 6450,
+    "file": "d.json"
+  },
+  "dukansathi": {
+    "f": 6450,
+    "file": "d.json"
+  },
+  "dukanmule": {
+    "f": 6500,
+    "file": "d.json"
+  },
+  "dukanvar": {
+    "f": 6400,
+    "file": "d.json"
+  },
+  "dukanpasun": {
+    "f": 6550,
+    "file": "d.json"
+  },
+  "dukankadun": {
+    "f": 6600,
+    "file": "d.json"
+  },
+  "dukanch": {
+    "f": 6500,
+    "file": "d.json"
+  },
+  "dukanshi": {
+    "f": 6600,
+    "file": "d.json"
+  },
+  "dukanbaddal": {
+    "f": 6600,
+    "file": "d.json"
+  },
+  "dukansarkha": {
+    "f": 6650,
+    "file": "d.json"
+  },
+  "doodh": {
+    "f": 7600,
+    "file": "d.json"
+  },
+  "doodhla": {
+    "f": 6800,
+    "file": "d.json"
+  },
+  "doodhna": {
+    "f": 6900,
+    "file": "d.json"
+  },
+  "doodht": {
+    "f": 6700,
+    "file": "d.json"
+  },
+  "doodhat": {
+    "f": 6750,
+    "file": "d.json"
+  },
+  "doodhaat": {
+    "f": 6850,
+    "file": "d.json"
+  },
+  "doodhmadhe": {
+    "f": 6650,
+    "file": "d.json"
+  },
+  "doodhcha": {
+    "f": 6700,
+    "file": "d.json"
+  },
+  "doodhchi": {
+    "f": 6720,
+    "file": "d.json"
+  },
+  "doodhche": {
+    "f": 6720,
+    "file": "d.json"
+  },
+  "doodhchya": {
+    "f": 6750,
+    "file": "d.json"
+  },
+  "doodhsathi": {
+    "f": 6750,
+    "file": "d.json"
+  },
+  "doodhmule": {
+    "f": 6800,
+    "file": "d.json"
+  },
+  "doodhvar": {
+    "f": 6700,
+    "file": "d.json"
+  },
+  "doodhpasun": {
+    "f": 6850,
+    "file": "d.json"
+  },
+  "doodhkadun": {
+    "f": 6900,
+    "file": "d.json"
+  },
+  "doodhch": {
+    "f": 6800,
+    "file": "d.json"
+  },
+  "doodhshi": {
+    "f": 6900,
+    "file": "d.json"
+  },
+  "doodhbaddal": {
+    "f": 6900,
+    "file": "d.json"
+  },
+  "doodhsarkha": {
+    "f": 6950,
+    "file": "d.json"
+  },
+  "dukh": {
+    "f": 7100,
+    "file": "d.json"
+  },
+  "dukhla": {
+    "f": 6300,
+    "file": "d.json"
+  },
+  "dukhna": {
+    "f": 6400,
+    "file": "d.json"
+  },
+  "dukht": {
+    "f": 6200,
+    "file": "d.json"
+  },
+  "dukhat": {
+    "f": 6250,
+    "file": "d.json"
+  },
+  "dukhaat": {
+    "f": 6350,
+    "file": "d.json"
+  },
+  "dukhmadhe": {
+    "f": 6150,
+    "file": "d.json"
+  },
+  "dukhcha": {
+    "f": 6200,
+    "file": "d.json"
+  },
+  "dukhchi": {
+    "f": 6220,
+    "file": "d.json"
+  },
+  "dukhche": {
+    "f": 6220,
+    "file": "d.json"
+  },
+  "dukhchya": {
+    "f": 6250,
+    "file": "d.json"
+  },
+  "dukhsathi": {
+    "f": 6250,
+    "file": "d.json"
+  },
+  "dukhmule": {
+    "f": 6300,
+    "file": "d.json"
+  },
+  "dukhvar": {
+    "f": 6200,
+    "file": "d.json"
+  },
+  "dukhpasun": {
+    "f": 6350,
+    "file": "d.json"
+  },
+  "dukhkadun": {
+    "f": 6400,
+    "file": "d.json"
+  },
+  "dukhch": {
+    "f": 6300,
+    "file": "d.json"
+  },
+  "dukhshi": {
+    "f": 6400,
+    "file": "d.json"
+  },
+  "dukhbaddal": {
+    "f": 6400,
+    "file": "d.json"
+  },
+  "dukhsarkha": {
+    "f": 6450,
+    "file": "d.json"
+  },
+  "darwaja": {
+    "f": 7200,
+    "file": "d.json"
+  },
+  "darwajala": {
+    "f": 6400,
+    "file": "d.json"
+  },
+  "darwajana": {
+    "f": 6500,
+    "file": "d.json"
+  },
+  "darwajat": {
+    "f": 6300,
+    "file": "d.json"
+  },
+  "darwajaat": {
+    "f": 6350,
+    "file": "d.json"
+  },
+  "darwajaaat": {
+    "f": 6450,
+    "file": "d.json"
+  },
+  "darwajamadhe": {
+    "f": 6250,
+    "file": "d.json"
+  },
+  "darwajacha": {
+    "f": 6300,
+    "file": "d.json"
+  },
+  "darwajachi": {
+    "f": 6320,
+    "file": "d.json"
+  },
+  "darwajache": {
+    "f": 6320,
+    "file": "d.json"
+  },
+  "darwajachya": {
+    "f": 6350,
+    "file": "d.json"
+  },
+  "darwajasathi": {
+    "f": 6350,
+    "file": "d.json"
+  },
+  "darwajamule": {
+    "f": 6400,
+    "file": "d.json"
+  },
+  "darwajavar": {
+    "f": 6300,
+    "file": "d.json"
+  },
+  "darwajapasun": {
+    "f": 6450,
+    "file": "d.json"
+  },
+  "darwajakadun": {
+    "f": 6500,
+    "file": "d.json"
+  },
+  "darwajach": {
+    "f": 6400,
+    "file": "d.json"
+  },
+  "darwajashi": {
+    "f": 6500,
+    "file": "d.json"
+  },
+  "darwajabaddal": {
+    "f": 6500,
+    "file": "d.json"
+  },
+  "darwajasarkha": {
+    "f": 6550,
+    "file": "d.json"
+  },
+  "desh": {
+    "f": 7400,
+    "file": "d.json"
+  },
+  "deshla": {
+    "f": 6600,
+    "file": "d.json"
+  },
+  "deshna": {
+    "f": 6700,
+    "file": "d.json"
+  },
+  "desht": {
+    "f": 6500,
+    "file": "d.json"
+  },
+  "deshat": {
+    "f": 6550,
+    "file": "d.json"
+  },
+  "deshaat": {
+    "f": 6650,
+    "file": "d.json"
+  },
+  "deshmadhe": {
+    "f": 6450,
+    "file": "d.json"
+  },
+  "deshcha": {
+    "f": 6500,
+    "file": "d.json"
+  },
+  "deshchi": {
+    "f": 6520,
+    "file": "d.json"
+  },
+  "deshche": {
+    "f": 6520,
+    "file": "d.json"
+  },
+  "deshchya": {
+    "f": 6550,
+    "file": "d.json"
+  },
+  "deshsathi": {
+    "f": 6550,
+    "file": "d.json"
+  },
+  "deshmule": {
+    "f": 6600,
+    "file": "d.json"
+  },
+  "deshvar": {
+    "f": 6500,
+    "file": "d.json"
+  },
+  "deshpasun": {
+    "f": 6650,
+    "file": "d.json"
+  },
+  "deshkadun": {
+    "f": 6700,
+    "file": "d.json"
+  },
+  "deshch": {
+    "f": 6600,
+    "file": "d.json"
+  },
+  "deshshi": {
+    "f": 6700,
+    "file": "d.json"
+  },
+  "deshbaddal": {
+    "f": 6700,
+    "file": "d.json"
+  },
+  "deshsarkha": {
+    "f": 6750,
+    "file": "d.json"
+  },
+  "dharat": {
+    "f": 7000,
+    "file": "d.json"
+  },
+  "dharatla": {
+    "f": 6200,
+    "file": "d.json"
+  },
+  "dharatna": {
+    "f": 6300,
+    "file": "d.json"
+  },
+  "dharatt": {
+    "f": 6100,
+    "file": "d.json"
+  },
+  "dharatat": {
+    "f": 6150,
+    "file": "d.json"
+  },
+  "dharataat": {
+    "f": 6250,
+    "file": "d.json"
+  },
+  "dharatmadhe": {
+    "f": 6050,
+    "file": "d.json"
+  },
+  "dharatcha": {
+    "f": 6100,
+    "file": "d.json"
+  },
+  "dharatchi": {
+    "f": 6120,
+    "file": "d.json"
+  },
+  "dharatche": {
+    "f": 6120,
+    "file": "d.json"
+  },
+  "dharatchya": {
+    "f": 6150,
+    "file": "d.json"
+  },
+  "dharatsathi": {
+    "f": 6150,
+    "file": "d.json"
+  },
+  "dharatmule": {
+    "f": 6200,
+    "file": "d.json"
+  },
+  "dharatvar": {
+    "f": 6100,
+    "file": "d.json"
+  },
+  "dharatpasun": {
+    "f": 6250,
+    "file": "d.json"
+  },
+  "dharatkadun": {
+    "f": 6300,
+    "file": "d.json"
+  },
+  "dharatch": {
+    "f": 6200,
+    "file": "d.json"
+  },
+  "dharatshi": {
+    "f": 6300,
+    "file": "d.json"
+  },
+  "dharatbaddal": {
+    "f": 6300,
+    "file": "d.json"
+  },
+  "dharatsarkha": {
+    "f": 6350,
+    "file": "d.json"
+  },
+  "dongar": {
+    "f": 7100,
+    "file": "d.json"
+  },
+  "dongarla": {
+    "f": 6300,
+    "file": "d.json"
+  },
+  "dongarna": {
+    "f": 6400,
+    "file": "d.json"
+  },
+  "dongart": {
+    "f": 6200,
+    "file": "d.json"
+  },
+  "dongarat": {
+    "f": 6250,
+    "file": "d.json"
+  },
+  "dongaraat": {
+    "f": 6350,
+    "file": "d.json"
+  },
+  "dongarmadhe": {
+    "f": 6150,
+    "file": "d.json"
+  },
+  "dongarcha": {
+    "f": 6200,
+    "file": "d.json"
+  },
+  "dongarchi": {
+    "f": 6220,
+    "file": "d.json"
+  },
+  "dongarche": {
+    "f": 6220,
+    "file": "d.json"
+  },
+  "dongarchya": {
+    "f": 6250,
+    "file": "d.json"
+  },
+  "dongarsathi": {
+    "f": 6250,
+    "file": "d.json"
+  },
+  "dongarmule": {
+    "f": 6300,
+    "file": "d.json"
+  },
+  "dongarvar": {
+    "f": 6200,
+    "file": "d.json"
+  },
+  "dongarpasun": {
+    "f": 6350,
+    "file": "d.json"
+  },
+  "dongarkadun": {
+    "f": 6400,
+    "file": "d.json"
+  },
+  "dongarch": {
+    "f": 6300,
+    "file": "d.json"
+  },
+  "dongarshi": {
+    "f": 6400,
+    "file": "d.json"
+  },
+  "dongarbaddal": {
+    "f": 6400,
+    "file": "d.json"
+  },
+  "dongarsarkha": {
+    "f": 6450,
+    "file": "d.json"
+  },
+  "dagad": {
+    "f": 7000,
+    "file": "d.json"
+  },
+  "dagadla": {
+    "f": 6200,
+    "file": "d.json"
+  },
+  "dagadna": {
+    "f": 6300,
+    "file": "d.json"
+  },
+  "dagadt": {
+    "f": 6100,
+    "file": "d.json"
+  },
+  "dagadat": {
+    "f": 6150,
+    "file": "d.json"
+  },
+  "dagadaat": {
+    "f": 6250,
+    "file": "d.json"
+  },
+  "dagadmadhe": {
+    "f": 6050,
+    "file": "d.json"
+  },
+  "dagadcha": {
+    "f": 6100,
+    "file": "d.json"
+  },
+  "dagadchi": {
+    "f": 6120,
+    "file": "d.json"
+  },
+  "dagadche": {
+    "f": 6120,
+    "file": "d.json"
+  },
+  "dagadchya": {
+    "f": 6150,
+    "file": "d.json"
+  },
+  "dagadsathi": {
+    "f": 6150,
+    "file": "d.json"
+  },
+  "dagadmule": {
+    "f": 6200,
+    "file": "d.json"
+  },
+  "dagadvar": {
+    "f": 6100,
+    "file": "d.json"
+  },
+  "dagadpasun": {
+    "f": 6250,
+    "file": "d.json"
+  },
+  "dagadkadun": {
+    "f": 6300,
+    "file": "d.json"
+  },
+  "dagadch": {
+    "f": 6200,
+    "file": "d.json"
+  },
+  "dagadshi": {
+    "f": 6300,
+    "file": "d.json"
+  },
+  "dagadbaddal": {
+    "f": 6300,
+    "file": "d.json"
+  },
+  "dagadsarkha": {
+    "f": 6350,
+    "file": "d.json"
+  },
+  "doke": {
+    "f": 7300,
+    "file": "d.json"
+  },
+  "dokela": {
+    "f": 6500,
+    "file": "d.json"
+  },
+  "dokena": {
+    "f": 6600,
+    "file": "d.json"
+  },
+  "doket": {
+    "f": 6400,
+    "file": "d.json"
+  },
+  "dokeat": {
+    "f": 6450,
+    "file": "d.json"
+  },
+  "dokeaat": {
+    "f": 6550,
+    "file": "d.json"
+  },
+  "dokemadhe": {
+    "f": 6350,
+    "file": "d.json"
+  },
+  "dokecha": {
+    "f": 6400,
+    "file": "d.json"
+  },
+  "dokechi": {
+    "f": 6420,
+    "file": "d.json"
+  },
+  "dokeche": {
+    "f": 6420,
+    "file": "d.json"
+  },
+  "dokechya": {
+    "f": 6450,
+    "file": "d.json"
+  },
+  "dokesathi": {
+    "f": 6450,
+    "file": "d.json"
+  },
+  "dokemule": {
+    "f": 6500,
+    "file": "d.json"
+  },
+  "dokevar": {
+    "f": 6400,
+    "file": "d.json"
+  },
+  "dokepasun": {
+    "f": 6550,
+    "file": "d.json"
+  },
+  "dokekadun": {
+    "f": 6600,
+    "file": "d.json"
+  },
+  "dokech": {
+    "f": 6500,
+    "file": "d.json"
+  },
+  "dokeshi": {
+    "f": 6600,
+    "file": "d.json"
+  },
+  "dokebaddal": {
+    "f": 6600,
+    "file": "d.json"
+  },
+  "dokesarkha": {
+    "f": 6650,
+    "file": "d.json"
+  },
+  "dole": {
+    "f": 7300,
+    "file": "d.json"
+  },
+  "dolela": {
+    "f": 6500,
+    "file": "d.json"
+  },
+  "dolena": {
+    "f": 6600,
+    "file": "d.json"
+  },
+  "dolet": {
+    "f": 6400,
+    "file": "d.json"
+  },
+  "doleat": {
+    "f": 6450,
+    "file": "d.json"
+  },
+  "doleaat": {
+    "f": 6550,
+    "file": "d.json"
+  },
+  "dolemadhe": {
+    "f": 6350,
+    "file": "d.json"
+  },
+  "dolecha": {
+    "f": 6400,
+    "file": "d.json"
+  },
+  "dolechi": {
+    "f": 6420,
+    "file": "d.json"
+  },
+  "doleche": {
+    "f": 6420,
+    "file": "d.json"
+  },
+  "dolechya": {
+    "f": 6450,
+    "file": "d.json"
+  },
+  "dolesathi": {
+    "f": 6450,
+    "file": "d.json"
+  },
+  "dolemule": {
+    "f": 6500,
+    "file": "d.json"
+  },
+  "dolevar": {
+    "f": 6400,
+    "file": "d.json"
+  },
+  "dolepasun": {
+    "f": 6550,
+    "file": "d.json"
+  },
+  "dolekadun": {
+    "f": 6600,
+    "file": "d.json"
+  },
+  "dolech": {
+    "f": 6500,
+    "file": "d.json"
+  },
+  "doleshi": {
+    "f": 6600,
+    "file": "d.json"
+  },
+  "dolebaddal": {
+    "f": 6600,
+    "file": "d.json"
+  },
+  "dolesarkha": {
+    "f": 6650,
+    "file": "d.json"
+  },
+  "dhav": {
+    "f": 7000,
+    "file": "d.json"
+  },
+  "dhavla": {
+    "f": 6300,
+    "file": "d.json"
+  },
+  "dhavli": {
+    "f": 6320,
+    "file": "d.json"
+  },
+  "dhavle": {
+    "f": 6320,
+    "file": "d.json"
+  },
+  "dhavlo": {
+    "f": 6350,
+    "file": "d.json"
+  },
+  "dhavlya": {
+    "f": 6400,
+    "file": "d.json"
+  },
+  "dhavrat": {
+    "f": 6200,
+    "file": "d.json"
+  },
+  "dhavratana": {
+    "f": 6350,
+    "file": "d.json"
+  },
+  "dhavnar": {
+    "f": 6250,
+    "file": "d.json"
+  },
+  "dhavnaar": {
+    "f": 6300,
+    "file": "d.json"
+  },
+  "dhavaycha": {
+    "f": 6280,
+    "file": "d.json"
+  },
+  "dhavaychi": {
+    "f": 6300,
+    "file": "d.json"
+  },
+  "dhavayche": {
+    "f": 6300,
+    "file": "d.json"
+  },
+  "dhavil": {
+    "f": 6250,
+    "file": "d.json"
+  },
+  "dhavu": {
+    "f": 6300,
+    "file": "d.json"
+  },
+  "dhavuy": {
+    "f": 6320,
+    "file": "d.json"
+  },
+  "dhavun": {
+    "f": 6280,
+    "file": "d.json"
+  },
+  "dhavoon": {
+    "f": 6400,
+    "file": "d.json"
+  },
+  "dhavave": {
+    "f": 6400,
+    "file": "d.json"
+  },
+  "dhavtat": {
+    "f": 6350,
+    "file": "d.json"
+  },
+  "dhavta": {
+    "f": 6320,
+    "file": "d.json"
+  },
+  "dhavto": {
+    "f": 6300,
+    "file": "d.json"
+  },
+  "dhavte": {
+    "f": 6300,
+    "file": "d.json"
+  },
+  "de": {
+    "f": 7600,
+    "file": "d.json"
+  },
+  "dela": {
+    "f": 6900,
+    "file": "d.json"
+  },
+  "deli": {
+    "f": 6920,
+    "file": "d.json"
+  },
+  "dele": {
+    "f": 6920,
+    "file": "d.json"
+  },
+  "delo": {
+    "f": 6950,
+    "file": "d.json"
+  },
+  "delya": {
+    "f": 7000,
+    "file": "d.json"
+  },
+  "derat": {
+    "f": 6800,
+    "file": "d.json"
+  },
+  "deratana": {
+    "f": 6950,
+    "file": "d.json"
+  },
+  "denar": {
+    "f": 6850,
+    "file": "d.json"
+  },
+  "denaar": {
+    "f": 6900,
+    "file": "d.json"
+  },
+  "deaycha": {
+    "f": 6880,
+    "file": "d.json"
+  },
+  "deaychi": {
+    "f": 6900,
+    "file": "d.json"
+  },
+  "deayche": {
+    "f": 6900,
+    "file": "d.json"
+  },
+  "deil": {
+    "f": 6850,
+    "file": "d.json"
+  },
+  "deu": {
+    "f": 6900,
+    "file": "d.json"
+  },
+  "deuy": {
+    "f": 6920,
+    "file": "d.json"
+  },
+  "deun": {
+    "f": 6880,
+    "file": "d.json"
+  },
+  "deoon": {
+    "f": 7000,
+    "file": "d.json"
+  },
+  "deave": {
+    "f": 7000,
+    "file": "d.json"
+  },
+  "detat": {
+    "f": 6950,
+    "file": "d.json"
+  },
+  "deta": {
+    "f": 6920,
+    "file": "d.json"
+  },
+  "deto": {
+    "f": 6900,
+    "file": "d.json"
+  },
+  "dete": {
+    "f": 6900,
+    "file": "d.json"
+  },
+  "dhar": {
+    "f": 7100,
+    "file": "d.json"
+  },
+  "dharla": {
+    "f": 6400,
+    "file": "d.json"
+  },
+  "dharli": {
+    "f": 6420,
+    "file": "d.json"
+  },
+  "dharle": {
+    "f": 6420,
+    "file": "d.json"
+  },
+  "dharlo": {
+    "f": 6450,
+    "file": "d.json"
+  },
+  "dharlya": {
+    "f": 6500,
+    "file": "d.json"
+  },
+  "dharrat": {
+    "f": 6300,
+    "file": "d.json"
+  },
+  "dharratana": {
+    "f": 6450,
+    "file": "d.json"
+  },
+  "dharnar": {
+    "f": 6350,
+    "file": "d.json"
+  },
+  "dharnaar": {
+    "f": 6400,
+    "file": "d.json"
+  },
+  "dharaycha": {
+    "f": 6380,
+    "file": "d.json"
+  },
+  "dharaychi": {
+    "f": 6400,
+    "file": "d.json"
+  },
+  "dharayche": {
+    "f": 6400,
+    "file": "d.json"
+  },
+  "dharil": {
+    "f": 6350,
+    "file": "d.json"
+  },
+  "dharu": {
+    "f": 6400,
+    "file": "d.json"
+  },
+  "dharuy": {
+    "f": 6420,
+    "file": "d.json"
+  },
+  "dharun": {
+    "f": 6380,
+    "file": "d.json"
+  },
+  "dharoon": {
+    "f": 6500,
+    "file": "d.json"
+  },
+  "dharave": {
+    "f": 6500,
+    "file": "d.json"
+  },
+  "dhartat": {
+    "f": 6450,
+    "file": "d.json"
+  },
+  "dharta": {
+    "f": 6420,
+    "file": "d.json"
+  },
+  "dharto": {
+    "f": 6400,
+    "file": "d.json"
+  },
+  "dharte": {
+    "f": 6400,
+    "file": "d.json"
+  },
+  "fule": {
+    "f": 7100,
+    "file": "f.json"
+  },
+  "fulela": {
+    "f": 6300,
+    "file": "f.json"
+  },
+  "fulena": {
+    "f": 6400,
+    "file": "f.json"
+  },
+  "fulet": {
+    "f": 6200,
+    "file": "f.json"
+  },
+  "fuleat": {
+    "f": 6250,
+    "file": "f.json"
+  },
+  "fuleaat": {
+    "f": 6350,
+    "file": "f.json"
+  },
+  "fulemadhe": {
+    "f": 6150,
+    "file": "f.json"
+  },
+  "fulecha": {
+    "f": 6200,
+    "file": "f.json"
+  },
+  "fulechi": {
+    "f": 6220,
+    "file": "f.json"
+  },
+  "fuleche": {
+    "f": 6220,
+    "file": "f.json"
+  },
+  "fulechya": {
+    "f": 6250,
+    "file": "f.json"
+  },
+  "fulesathi": {
+    "f": 6250,
+    "file": "f.json"
+  },
+  "fulemule": {
+    "f": 6300,
+    "file": "f.json"
+  },
+  "fulevar": {
+    "f": 6200,
+    "file": "f.json"
+  },
+  "fulepasun": {
+    "f": 6350,
+    "file": "f.json"
+  },
+  "fulekadun": {
+    "f": 6400,
+    "file": "f.json"
+  },
+  "fulech": {
+    "f": 6300,
+    "file": "f.json"
+  },
+  "fuleshi": {
+    "f": 6400,
+    "file": "f.json"
+  },
+  "fulebaddal": {
+    "f": 6400,
+    "file": "f.json"
+  },
+  "fulesarkha": {
+    "f": 6450,
+    "file": "f.json"
+  },
+  "ga": {
+    "f": 9100,
+    "file": "g.json"
+  },
+  "garib": {
+    "f": 7100,
+    "file": "g.json"
+  },
+  "ghar": {
+    "f": 7900,
+    "file": "g.json"
+  },
+  "gharla": {
+    "f": 7100,
+    "file": "g.json"
+  },
+  "gharna": {
+    "f": 7200,
+    "file": "g.json"
+  },
+  "ghart": {
+    "f": 7000,
+    "file": "g.json"
+  },
+  "gharat": {
+    "f": 7050,
+    "file": "g.json"
+  },
+  "gharaat": {
+    "f": 7150,
+    "file": "g.json"
+  },
+  "gharmadhe": {
+    "f": 6950,
+    "file": "g.json"
+  },
+  "gharcha": {
+    "f": 7000,
+    "file": "g.json"
+  },
+  "gharchi": {
+    "f": 7020,
+    "file": "g.json"
+  },
+  "gharche": {
+    "f": 7020,
+    "file": "g.json"
+  },
+  "gharchya": {
+    "f": 7050,
+    "file": "g.json"
+  },
+  "gharsathi": {
+    "f": 7050,
+    "file": "g.json"
+  },
+  "gharmule": {
+    "f": 7100,
+    "file": "g.json"
+  },
+  "gharvar": {
+    "f": 7000,
+    "file": "g.json"
+  },
+  "gharpasun": {
+    "f": 7150,
+    "file": "g.json"
+  },
+  "gharkadun": {
+    "f": 7200,
+    "file": "g.json"
+  },
+  "gharch": {
+    "f": 7100,
+    "file": "g.json"
+  },
+  "gharshi": {
+    "f": 7200,
+    "file": "g.json"
+  },
+  "gharbaddal": {
+    "f": 7200,
+    "file": "g.json"
+  },
+  "gharsarkha": {
+    "f": 7250,
+    "file": "g.json"
+  },
+  "gaav": {
+    "f": 7600,
+    "file": "g.json"
+  },
+  "gaavla": {
+    "f": 6800,
+    "file": "g.json"
+  },
+  "gaavna": {
+    "f": 6900,
+    "file": "g.json"
+  },
+  "gaavt": {
+    "f": 6700,
+    "file": "g.json"
+  },
+  "gaavat": {
+    "f": 6750,
+    "file": "g.json"
+  },
+  "gaavaat": {
+    "f": 6850,
+    "file": "g.json"
+  },
+  "gaavmadhe": {
+    "f": 6650,
+    "file": "g.json"
+  },
+  "gaavcha": {
+    "f": 6700,
+    "file": "g.json"
+  },
+  "gaavchi": {
+    "f": 6720,
+    "file": "g.json"
+  },
+  "gaavche": {
+    "f": 6720,
+    "file": "g.json"
+  },
+  "gaavchya": {
+    "f": 6750,
+    "file": "g.json"
+  },
+  "gaavsathi": {
+    "f": 6750,
+    "file": "g.json"
+  },
+  "gaavmule": {
+    "f": 6800,
+    "file": "g.json"
+  },
+  "gaavvar": {
+    "f": 6700,
+    "file": "g.json"
+  },
+  "gaavpasun": {
+    "f": 6850,
+    "file": "g.json"
+  },
+  "gaavkadun": {
+    "f": 6900,
+    "file": "g.json"
+  },
+  "gaavch": {
+    "f": 6800,
+    "file": "g.json"
+  },
+  "gaavshi": {
+    "f": 6900,
+    "file": "g.json"
+  },
+  "gaavbaddal": {
+    "f": 6900,
+    "file": "g.json"
+  },
+  "gaavsarkha": {
+    "f": 6950,
+    "file": "g.json"
+  },
+  "gosht": {
+    "f": 7600,
+    "file": "g.json"
+  },
+  "goshtla": {
+    "f": 6800,
+    "file": "g.json"
+  },
+  "goshtna": {
+    "f": 6900,
+    "file": "g.json"
+  },
+  "goshtt": {
+    "f": 6700,
+    "file": "g.json"
+  },
+  "goshtat": {
+    "f": 6750,
+    "file": "g.json"
+  },
+  "goshtaat": {
+    "f": 6850,
+    "file": "g.json"
+  },
+  "goshtmadhe": {
+    "f": 6650,
+    "file": "g.json"
+  },
+  "goshtcha": {
+    "f": 6700,
+    "file": "g.json"
+  },
+  "goshtchi": {
+    "f": 6720,
+    "file": "g.json"
+  },
+  "goshtche": {
+    "f": 6720,
+    "file": "g.json"
+  },
+  "goshtchya": {
+    "f": 6750,
+    "file": "g.json"
+  },
+  "goshtsathi": {
+    "f": 6750,
+    "file": "g.json"
+  },
+  "goshtmule": {
+    "f": 6800,
+    "file": "g.json"
+  },
+  "goshtvar": {
+    "f": 6700,
+    "file": "g.json"
+  },
+  "goshtpasun": {
+    "f": 6850,
+    "file": "g.json"
+  },
+  "goshtkadun": {
+    "f": 6900,
+    "file": "g.json"
+  },
+  "goshtch": {
+    "f": 6800,
+    "file": "g.json"
+  },
+  "goshtshi": {
+    "f": 6900,
+    "file": "g.json"
+  },
+  "goshtbaddal": {
+    "f": 6900,
+    "file": "g.json"
+  },
+  "goshtsarkha": {
+    "f": 6950,
+    "file": "g.json"
+  },
+  "gaadi": {
+    "f": 7500,
+    "file": "g.json"
+  },
+  "gaadila": {
+    "f": 6700,
+    "file": "g.json"
+  },
+  "gaadina": {
+    "f": 6800,
+    "file": "g.json"
+  },
+  "gaadit": {
+    "f": 6600,
+    "file": "g.json"
+  },
+  "gaadiat": {
+    "f": 6650,
+    "file": "g.json"
+  },
+  "gaadiaat": {
+    "f": 6750,
+    "file": "g.json"
+  },
+  "gaadimadhe": {
+    "f": 6550,
+    "file": "g.json"
+  },
+  "gaadicha": {
+    "f": 6600,
+    "file": "g.json"
+  },
+  "gaadichi": {
+    "f": 6620,
+    "file": "g.json"
+  },
+  "gaadiche": {
+    "f": 6620,
+    "file": "g.json"
+  },
+  "gaadichya": {
+    "f": 6650,
+    "file": "g.json"
+  },
+  "gaadisathi": {
+    "f": 6650,
+    "file": "g.json"
+  },
+  "gaadimule": {
+    "f": 6700,
+    "file": "g.json"
+  },
+  "gaadivar": {
+    "f": 6600,
+    "file": "g.json"
+  },
+  "gaadipasun": {
+    "f": 6750,
+    "file": "g.json"
+  },
+  "gaadikadun": {
+    "f": 6800,
+    "file": "g.json"
+  },
+  "gaadich": {
+    "f": 6700,
+    "file": "g.json"
+  },
+  "gaadishi": {
+    "f": 6800,
+    "file": "g.json"
+  },
+  "gaadibaddal": {
+    "f": 6800,
+    "file": "g.json"
+  },
+  "gaadisarkha": {
+    "f": 6850,
+    "file": "g.json"
+  },
+  "ghya": {
+    "f": 7500,
+    "file": "g.json"
+  },
+  "ghyala": {
+    "f": 6800,
+    "file": "g.json"
+  },
+  "ghyali": {
+    "f": 6820,
+    "file": "g.json"
+  },
+  "ghyale": {
+    "f": 6820,
+    "file": "g.json"
+  },
+  "ghyalo": {
+    "f": 6850,
+    "file": "g.json"
+  },
+  "ghyalya": {
+    "f": 6900,
+    "file": "g.json"
+  },
+  "ghyarat": {
+    "f": 6700,
+    "file": "g.json"
+  },
+  "ghyaratana": {
+    "f": 6850,
+    "file": "g.json"
+  },
+  "ghyanar": {
+    "f": 6750,
+    "file": "g.json"
+  },
+  "ghyanaar": {
+    "f": 6800,
+    "file": "g.json"
+  },
+  "ghyaaycha": {
+    "f": 6780,
+    "file": "g.json"
+  },
+  "ghyaaychi": {
+    "f": 6800,
+    "file": "g.json"
+  },
+  "ghyaayche": {
+    "f": 6800,
+    "file": "g.json"
+  },
+  "ghyail": {
+    "f": 6750,
+    "file": "g.json"
+  },
+  "ghyau": {
+    "f": 6800,
+    "file": "g.json"
+  },
+  "ghyauy": {
+    "f": 6820,
+    "file": "g.json"
+  },
+  "ghyaun": {
+    "f": 6780,
+    "file": "g.json"
+  },
+  "ghyaoon": {
+    "f": 6900,
+    "file": "g.json"
+  },
+  "ghyaave": {
+    "f": 6900,
+    "file": "g.json"
+  },
+  "ghyatat": {
+    "f": 6850,
+    "file": "g.json"
+  },
+  "ghyata": {
+    "f": 6820,
+    "file": "g.json"
+  },
+  "ghyato": {
+    "f": 6800,
+    "file": "g.json"
+  },
+  "ghyate": {
+    "f": 6800,
+    "file": "g.json"
+  },
+  "ghe": {
+    "f": 7550,
+    "file": "g.json"
+  },
+  "ghela": {
+    "f": 6850,
+    "file": "g.json"
+  },
+  "gheli": {
+    "f": 6870,
+    "file": "g.json"
+  },
+  "ghele": {
+    "f": 6870,
+    "file": "g.json"
+  },
+  "ghelo": {
+    "f": 6900,
+    "file": "g.json"
+  },
+  "ghelya": {
+    "f": 6950,
+    "file": "g.json"
+  },
+  "gherat": {
+    "f": 6750,
+    "file": "g.json"
+  },
+  "gheratana": {
+    "f": 6900,
+    "file": "g.json"
+  },
+  "ghenar": {
+    "f": 6800,
+    "file": "g.json"
+  },
+  "ghenaar": {
+    "f": 6850,
+    "file": "g.json"
+  },
+  "gheaycha": {
+    "f": 6830,
+    "file": "g.json"
+  },
+  "gheaychi": {
+    "f": 6850,
+    "file": "g.json"
+  },
+  "gheayche": {
+    "f": 6850,
+    "file": "g.json"
+  },
+  "gheil": {
+    "f": 6800,
+    "file": "g.json"
+  },
+  "gheu": {
+    "f": 6850,
+    "file": "g.json"
+  },
+  "gheuy": {
+    "f": 6870,
+    "file": "g.json"
+  },
+  "gheun": {
+    "f": 6830,
+    "file": "g.json"
+  },
+  "gheoon": {
+    "f": 6950,
+    "file": "g.json"
+  },
+  "gheave": {
+    "f": 6950,
+    "file": "g.json"
+  },
+  "ghetat": {
+    "f": 6900,
+    "file": "g.json"
+  },
+  "gheta": {
+    "f": 6870,
+    "file": "g.json"
+  },
+  "gheto": {
+    "f": 6850,
+    "file": "g.json"
+  },
+  "ghete": {
+    "f": 6850,
+    "file": "g.json"
+  },
+  "gala": {
+    "f": 6400,
+    "file": "g.json"
+  },
+  "gali": {
+    "f": 6420,
+    "file": "g.json"
+  },
+  "gale": {
+    "f": 6420,
+    "file": "g.json"
+  },
+  "galo": {
+    "f": 6450,
+    "file": "g.json"
+  },
+  "galya": {
+    "f": 6500,
+    "file": "g.json"
+  },
+  "garat": {
+    "f": 6300,
+    "file": "g.json"
+  },
+  "garatana": {
+    "f": 6450,
+    "file": "g.json"
+  },
+  "ganar": {
+    "f": 6350,
+    "file": "g.json"
+  },
+  "ganaar": {
+    "f": 6400,
+    "file": "g.json"
+  },
+  "gaaycha": {
+    "f": 6380,
+    "file": "g.json"
+  },
+  "gaaychi": {
+    "f": 6400,
+    "file": "g.json"
+  },
+  "gaayche": {
+    "f": 6400,
+    "file": "g.json"
+  },
+  "gail": {
+    "f": 6350,
+    "file": "g.json"
+  },
+  "gau": {
+    "f": 6400,
+    "file": "g.json"
+  },
+  "gauy": {
+    "f": 6420,
+    "file": "g.json"
+  },
+  "gaun": {
+    "f": 6380,
+    "file": "g.json"
+  },
+  "gaoon": {
+    "f": 6500,
+    "file": "g.json"
+  },
+  "gaave": {
+    "f": 6500,
+    "file": "g.json"
+  },
+  "gatat": {
+    "f": 6450,
+    "file": "g.json"
+  },
+  "gata": {
+    "f": 6420,
+    "file": "g.json"
+  },
+  "gato": {
+    "f": 6400,
+    "file": "g.json"
+  },
+  "gate": {
+    "f": 6400,
+    "file": "g.json"
+  },
+  "ha": {
+    "f": 9200,
+    "file": "h.json"
+  },
+  "hi": {
+    "f": 9100,
+    "file": "h.json"
+  },
+  "he": {
+    "f": 9150,
+    "file": "h.json"
+  },
+  "hya": {
+    "f": 9100,
+    "file": "h.json"
+  },
+  "hoil": {
+    "f": 9200,
+    "file": "h.json"
+  },
+  "haat": {
+    "f": 7500,
+    "file": "h.json"
+  },
+  "haatla": {
+    "f": 6700,
+    "file": "h.json"
+  },
+  "haatna": {
+    "f": 6800,
+    "file": "h.json"
+  },
+  "haatt": {
+    "f": 6600,
+    "file": "h.json"
+  },
+  "haatat": {
+    "f": 6650,
+    "file": "h.json"
+  },
+  "haataat": {
+    "f": 6750,
+    "file": "h.json"
+  },
+  "haatmadhe": {
+    "f": 6550,
+    "file": "h.json"
+  },
+  "haatcha": {
+    "f": 6600,
+    "file": "h.json"
+  },
+  "haatchi": {
+    "f": 6620,
+    "file": "h.json"
+  },
+  "haatche": {
+    "f": 6620,
+    "file": "h.json"
+  },
+  "haatchya": {
+    "f": 6650,
+    "file": "h.json"
+  },
+  "haatsathi": {
+    "f": 6650,
+    "file": "h.json"
+  },
+  "haatmule": {
+    "f": 6700,
+    "file": "h.json"
+  },
+  "haatvar": {
+    "f": 6600,
+    "file": "h.json"
+  },
+  "haatpasun": {
+    "f": 6750,
+    "file": "h.json"
+  },
+  "haatkadun": {
+    "f": 6800,
+    "file": "h.json"
+  },
+  "haatch": {
+    "f": 6700,
+    "file": "h.json"
+  },
+  "haatshi": {
+    "f": 6800,
+    "file": "h.json"
+  },
+  "haatbaddal": {
+    "f": 6800,
+    "file": "h.json"
+  },
+  "haatsarkha": {
+    "f": 6850,
+    "file": "h.json"
+  },
+  "has": {
+    "f": 7200,
+    "file": "h.json"
+  },
+  "hasla": {
+    "f": 6500,
+    "file": "h.json"
+  },
+  "hasli": {
+    "f": 6520,
+    "file": "h.json"
+  },
+  "hasle": {
+    "f": 6520,
+    "file": "h.json"
+  },
+  "haslo": {
+    "f": 6550,
+    "file": "h.json"
+  },
+  "haslya": {
+    "f": 6600,
+    "file": "h.json"
+  },
+  "hasrat": {
+    "f": 6400,
+    "file": "h.json"
+  },
+  "hasratana": {
+    "f": 6550,
+    "file": "h.json"
+  },
+  "hasnar": {
+    "f": 6450,
+    "file": "h.json"
+  },
+  "hasnaar": {
+    "f": 6500,
+    "file": "h.json"
+  },
+  "hasaycha": {
+    "f": 6480,
+    "file": "h.json"
+  },
+  "hasaychi": {
+    "f": 6500,
+    "file": "h.json"
+  },
+  "hasayche": {
+    "f": 6500,
+    "file": "h.json"
+  },
+  "hasil": {
+    "f": 6450,
+    "file": "h.json"
+  },
+  "hasu": {
+    "f": 6500,
+    "file": "h.json"
+  },
+  "hasuy": {
+    "f": 6520,
+    "file": "h.json"
+  },
+  "hasun": {
+    "f": 6480,
+    "file": "h.json"
+  },
+  "hasoon": {
+    "f": 6600,
+    "file": "h.json"
+  },
+  "hasave": {
+    "f": 6600,
+    "file": "h.json"
+  },
+  "hastat": {
+    "f": 6550,
+    "file": "h.json"
+  },
+  "hasta": {
+    "f": 6520,
+    "file": "h.json"
+  },
+  "hasto": {
+    "f": 6500,
+    "file": "h.json"
+  },
+  "haste": {
+    "f": 6500,
+    "file": "h.json"
+  },
+  "har": {
+    "f": 7000,
+    "file": "h.json"
+  },
+  "harla": {
+    "f": 6300,
+    "file": "h.json"
+  },
+  "harli": {
+    "f": 6320,
+    "file": "h.json"
+  },
+  "harle": {
+    "f": 6320,
+    "file": "h.json"
+  },
+  "harlo": {
+    "f": 6350,
+    "file": "h.json"
+  },
+  "harlya": {
+    "f": 6400,
+    "file": "h.json"
+  },
+  "harrat": {
+    "f": 6200,
+    "file": "h.json"
+  },
+  "harratana": {
+    "f": 6350,
+    "file": "h.json"
+  },
+  "harnar": {
+    "f": 6250,
+    "file": "h.json"
+  },
+  "harnaar": {
+    "f": 6300,
+    "file": "h.json"
+  },
+  "haraycha": {
+    "f": 6280,
+    "file": "h.json"
+  },
+  "haraychi": {
+    "f": 6300,
+    "file": "h.json"
+  },
+  "harayche": {
+    "f": 6300,
+    "file": "h.json"
+  },
+  "haril": {
+    "f": 6250,
+    "file": "h.json"
+  },
+  "haru": {
+    "f": 6300,
+    "file": "h.json"
+  },
+  "haruy": {
+    "f": 6320,
+    "file": "h.json"
+  },
+  "harun": {
+    "f": 6280,
+    "file": "h.json"
+  },
+  "haroon": {
+    "f": 6400,
+    "file": "h.json"
+  },
+  "harave": {
+    "f": 6400,
+    "file": "h.json"
+  },
+  "hartat": {
+    "f": 6350,
+    "file": "h.json"
+  },
+  "harta": {
+    "f": 6320,
+    "file": "h.json"
+  },
+  "harto": {
+    "f": 6300,
+    "file": "h.json"
+  },
+  "harte": {
+    "f": 6300,
+    "file": "h.json"
+  },
+  "jo": {
+    "f": 9000,
+    "file": "j.json"
+  },
+  "ji": {
+    "f": 8950,
+    "file": "j.json"
+  },
+  "je": {
+    "f": 8950,
+    "file": "j.json"
+  },
+  "jya": {
+    "f": 8900,
+    "file": "j.json"
+  },
+  "jast": {
+    "f": 9100,
+    "file": "j.json"
+  },
+  "jaast": {
+    "f": 9050,
+    "file": "j.json"
+  },
+  "jhala": {
+    "f": 9300,
+    "file": "j.json"
+  },
+  "jhali": {
+    "f": 9200,
+    "file": "j.json"
+  },
+  "jhale": {
+    "f": 9150,
+    "file": "j.json"
+  },
+  "jevan": {
+    "f": 7800,
+    "file": "j.json"
+  },
+  "jevanla": {
+    "f": 7000,
+    "file": "j.json"
+  },
+  "jevanna": {
+    "f": 7100,
+    "file": "j.json"
+  },
+  "jevant": {
+    "f": 6900,
+    "file": "j.json"
+  },
+  "jevanat": {
+    "f": 6950,
+    "file": "j.json"
+  },
+  "jevanaat": {
+    "f": 7050,
+    "file": "j.json"
+  },
+  "jevanmadhe": {
+    "f": 6850,
+    "file": "j.json"
+  },
+  "jevancha": {
+    "f": 6900,
+    "file": "j.json"
+  },
+  "jevanchi": {
+    "f": 6920,
+    "file": "j.json"
+  },
+  "jevanche": {
+    "f": 6920,
+    "file": "j.json"
+  },
+  "jevanchya": {
+    "f": 6950,
+    "file": "j.json"
+  },
+  "jevansathi": {
+    "f": 6950,
+    "file": "j.json"
+  },
+  "jevanmule": {
+    "f": 7000,
+    "file": "j.json"
+  },
+  "jevanvar": {
+    "f": 6900,
+    "file": "j.json"
+  },
+  "jevanpasun": {
+    "f": 7050,
+    "file": "j.json"
+  },
+  "jevankadun": {
+    "f": 7100,
+    "file": "j.json"
+  },
+  "jevanch": {
+    "f": 7000,
+    "file": "j.json"
+  },
+  "jevanshi": {
+    "f": 7100,
+    "file": "j.json"
+  },
+  "jevanbaddal": {
+    "f": 7100,
+    "file": "j.json"
+  },
+  "jevansarkha": {
+    "f": 7150,
+    "file": "j.json"
+  },
+  "jangle": {
+    "f": 7000,
+    "file": "j.json"
+  },
+  "janglela": {
+    "f": 6200,
+    "file": "j.json"
+  },
+  "janglena": {
+    "f": 6300,
+    "file": "j.json"
+  },
+  "janglet": {
+    "f": 6100,
+    "file": "j.json"
+  },
+  "jangleat": {
+    "f": 6150,
+    "file": "j.json"
+  },
+  "jangleaat": {
+    "f": 6250,
+    "file": "j.json"
+  },
+  "janglemadhe": {
+    "f": 6050,
+    "file": "j.json"
+  },
+  "janglecha": {
+    "f": 6100,
+    "file": "j.json"
+  },
+  "janglechi": {
+    "f": 6120,
+    "file": "j.json"
+  },
+  "jangleche": {
+    "f": 6120,
+    "file": "j.json"
+  },
+  "janglechya": {
+    "f": 6150,
+    "file": "j.json"
+  },
+  "janglesathi": {
+    "f": 6150,
+    "file": "j.json"
+  },
+  "janglemule": {
+    "f": 6200,
+    "file": "j.json"
+  },
+  "janglevar": {
+    "f": 6100,
+    "file": "j.json"
+  },
+  "janglepasun": {
+    "f": 6250,
+    "file": "j.json"
+  },
+  "janglekadun": {
+    "f": 6300,
+    "file": "j.json"
+  },
+  "janglech": {
+    "f": 6200,
+    "file": "j.json"
+  },
+  "jangleshi": {
+    "f": 6300,
+    "file": "j.json"
+  },
+  "janglebaddal": {
+    "f": 6300,
+    "file": "j.json"
+  },
+  "janglesarkha": {
+    "f": 6350,
+    "file": "j.json"
+  },
+  "ja": {
+    "f": 7700,
+    "file": "j.json"
+  },
+  "jala": {
+    "f": 7000,
+    "file": "j.json"
+  },
+  "jali": {
+    "f": 7020,
+    "file": "j.json"
+  },
+  "jale": {
+    "f": 7020,
+    "file": "j.json"
+  },
+  "jalo": {
+    "f": 7050,
+    "file": "j.json"
+  },
+  "jalya": {
+    "f": 7100,
+    "file": "j.json"
+  },
+  "jarat": {
+    "f": 6900,
+    "file": "j.json"
+  },
+  "jaratana": {
+    "f": 7050,
+    "file": "j.json"
+  },
+  "janar": {
+    "f": 6950,
+    "file": "j.json"
+  },
+  "janaar": {
+    "f": 7000,
+    "file": "j.json"
+  },
+  "jaaycha": {
+    "f": 6980,
+    "file": "j.json"
+  },
+  "jaaychi": {
+    "f": 7000,
+    "file": "j.json"
+  },
+  "jaayche": {
+    "f": 7000,
+    "file": "j.json"
+  },
+  "jail": {
+    "f": 6950,
+    "file": "j.json"
+  },
+  "jau": {
+    "f": 7000,
+    "file": "j.json"
+  },
+  "jauy": {
+    "f": 7020,
+    "file": "j.json"
+  },
+  "jaun": {
+    "f": 6980,
+    "file": "j.json"
+  },
+  "jaoon": {
+    "f": 7100,
+    "file": "j.json"
+  },
+  "jaave": {
+    "f": 7100,
+    "file": "j.json"
+  },
+  "jatat": {
+    "f": 7050,
+    "file": "j.json"
+  },
+  "jata": {
+    "f": 7020,
+    "file": "j.json"
+  },
+  "jato": {
+    "f": 7000,
+    "file": "j.json"
+  },
+  "jate": {
+    "f": 7000,
+    "file": "j.json"
+  },
+  "jink": {
+    "f": 7200,
+    "file": "j.json"
+  },
+  "jinkla": {
+    "f": 6500,
+    "file": "j.json"
+  },
+  "jinkli": {
+    "f": 6520,
+    "file": "j.json"
+  },
+  "jinkle": {
+    "f": 6520,
+    "file": "j.json"
+  },
+  "jinklo": {
+    "f": 6550,
+    "file": "j.json"
+  },
+  "jinklya": {
+    "f": 6600,
+    "file": "j.json"
+  },
+  "jinkrat": {
+    "f": 6400,
+    "file": "j.json"
+  },
+  "jinkratana": {
+    "f": 6550,
+    "file": "j.json"
+  },
+  "jinknar": {
+    "f": 6450,
+    "file": "j.json"
+  },
+  "jinknaar": {
+    "f": 6500,
+    "file": "j.json"
+  },
+  "jinkaycha": {
+    "f": 6480,
+    "file": "j.json"
+  },
+  "jinkaychi": {
+    "f": 6500,
+    "file": "j.json"
+  },
+  "jinkayche": {
+    "f": 6500,
+    "file": "j.json"
+  },
+  "jinkil": {
+    "f": 6450,
+    "file": "j.json"
+  },
+  "jinku": {
+    "f": 6500,
+    "file": "j.json"
+  },
+  "jinkuy": {
+    "f": 6520,
+    "file": "j.json"
+  },
+  "jinkun": {
+    "f": 6480,
+    "file": "j.json"
+  },
+  "jinkoon": {
+    "f": 6600,
+    "file": "j.json"
+  },
+  "jinkave": {
+    "f": 6600,
+    "file": "j.json"
+  },
+  "jinktat": {
+    "f": 6550,
+    "file": "j.json"
+  },
+  "jinkta": {
+    "f": 6520,
+    "file": "j.json"
+  },
+  "jinkto": {
+    "f": 6500,
+    "file": "j.json"
+  },
+  "jinkte": {
+    "f": 6500,
+    "file": "j.json"
+  },
+  "kaay": {
+    "f": 9500,
+    "file": "k.json"
+  },
+  "kai": {
+    "f": 9450,
+    "file": "k.json"
+  },
+  "kasa": {
+    "f": 9300,
+    "file": "k.json"
+  },
+  "kashi": {
+    "f": 9200,
+    "file": "k.json"
+  },
+  "kase": {
+    "f": 9250,
+    "file": "k.json"
+  },
+  "kaslya": {
+    "f": 8900,
+    "file": "k.json"
+  },
+  "kuthe": {
+    "f": 9300,
+    "file": "k.json"
+  },
+  "kutha": {
+    "f": 9200,
+    "file": "k.json"
+  },
+  "kadhi": {
+    "f": 9100,
+    "file": "k.json"
+  },
+  "kashala": {
+    "f": 9000,
+    "file": "k.json"
+  },
+  "kashasathi": {
+    "f": 8950,
+    "file": "k.json"
+  },
+  "kashamule": {
+    "f": 8900,
+    "file": "k.json"
+  },
+  "kasha": {
+    "f": 9100,
+    "file": "k.json"
+  },
+  "kon": {
+    "f": 9200,
+    "file": "k.json"
+  },
+  "kiti": {
+    "f": 9100,
+    "file": "k.json"
+  },
+  "kal": {
+    "f": 9200,
+    "file": "k.json"
+  },
+  "khup": {
+    "f": 9350,
+    "file": "k.json"
+  },
+  "kami": {
+    "f": 9000,
+    "file": "k.json"
+  },
+  "kele": {
+    "f": 9100,
+    "file": "k.json"
+  },
+  "karat": {
+    "f": 9200,
+    "file": "k.json"
+  },
+  "karan": {
+    "f": 8800,
+    "file": "k.json"
+  },
+  "khali": {
+    "f": 7400,
+    "file": "k.json"
+  },
+  "kasht": {
+    "f": 7300,
+    "file": "k.json"
+  },
+  "kaam": {
+    "f": 7850,
+    "file": "k.json"
+  },
+  "kaamla": {
+    "f": 7050,
+    "file": "k.json"
+  },
+  "kaamna": {
+    "f": 7150,
+    "file": "k.json"
+  },
+  "kaamt": {
+    "f": 6950,
+    "file": "k.json"
+  },
+  "kaamat": {
+    "f": 7000,
+    "file": "k.json"
+  },
+  "kaamaat": {
+    "f": 7100,
+    "file": "k.json"
+  },
+  "kaammadhe": {
+    "f": 6900,
+    "file": "k.json"
+  },
+  "kaamcha": {
+    "f": 6950,
+    "file": "k.json"
+  },
+  "kaamchi": {
+    "f": 6970,
+    "file": "k.json"
+  },
+  "kaamche": {
+    "f": 6970,
+    "file": "k.json"
+  },
+  "kaamchya": {
+    "f": 7000,
+    "file": "k.json"
+  },
+  "kaamsathi": {
+    "f": 7000,
+    "file": "k.json"
+  },
+  "kaammule": {
+    "f": 7050,
+    "file": "k.json"
+  },
+  "kaamvar": {
+    "f": 6950,
+    "file": "k.json"
+  },
+  "kaampasun": {
+    "f": 7100,
+    "file": "k.json"
+  },
+  "kaamkadun": {
+    "f": 7150,
+    "file": "k.json"
+  },
+  "kaamch": {
+    "f": 7050,
+    "file": "k.json"
+  },
+  "kaamshi": {
+    "f": 7150,
+    "file": "k.json"
+  },
+  "kaambaddal": {
+    "f": 7150,
+    "file": "k.json"
+  },
+  "kaamsarkha": {
+    "f": 7200,
+    "file": "k.json"
+  },
+  "kaka": {
+    "f": 7100,
+    "file": "k.json"
+  },
+  "kakala": {
+    "f": 6300,
+    "file": "k.json"
+  },
+  "kakana": {
+    "f": 6400,
+    "file": "k.json"
+  },
+  "kakat": {
+    "f": 6200,
+    "file": "k.json"
+  },
+  "kakaat": {
+    "f": 6250,
+    "file": "k.json"
+  },
+  "kakaaat": {
+    "f": 6350,
+    "file": "k.json"
+  },
+  "kakamadhe": {
+    "f": 6150,
+    "file": "k.json"
+  },
+  "kakacha": {
+    "f": 6200,
+    "file": "k.json"
+  },
+  "kakachi": {
+    "f": 6220,
+    "file": "k.json"
+  },
+  "kakache": {
+    "f": 6220,
+    "file": "k.json"
+  },
+  "kakachya": {
+    "f": 6250,
+    "file": "k.json"
+  },
+  "kakasathi": {
+    "f": 6250,
+    "file": "k.json"
+  },
+  "kakamule": {
+    "f": 6300,
+    "file": "k.json"
+  },
+  "kakavar": {
+    "f": 6200,
+    "file": "k.json"
+  },
+  "kakapasun": {
+    "f": 6350,
+    "file": "k.json"
+  },
+  "kakakadun": {
+    "f": 6400,
+    "file": "k.json"
+  },
+  "kakach": {
+    "f": 6300,
+    "file": "k.json"
+  },
+  "kakashi": {
+    "f": 6400,
+    "file": "k.json"
+  },
+  "kakabaddal": {
+    "f": 6400,
+    "file": "k.json"
+  },
+  "kakasarkha": {
+    "f": 6450,
+    "file": "k.json"
+  },
+  "kaki": {
+    "f": 7000,
+    "file": "k.json"
+  },
+  "kakila": {
+    "f": 6200,
+    "file": "k.json"
+  },
+  "kakina": {
+    "f": 6300,
+    "file": "k.json"
+  },
+  "kakit": {
+    "f": 6100,
+    "file": "k.json"
+  },
+  "kakiat": {
+    "f": 6150,
+    "file": "k.json"
+  },
+  "kakiaat": {
+    "f": 6250,
+    "file": "k.json"
+  },
+  "kakimadhe": {
+    "f": 6050,
+    "file": "k.json"
+  },
+  "kakicha": {
+    "f": 6100,
+    "file": "k.json"
+  },
+  "kakichi": {
+    "f": 6120,
+    "file": "k.json"
+  },
+  "kakiche": {
+    "f": 6120,
+    "file": "k.json"
+  },
+  "kakichya": {
+    "f": 6150,
+    "file": "k.json"
+  },
+  "kakisathi": {
+    "f": 6150,
+    "file": "k.json"
+  },
+  "kakimule": {
+    "f": 6200,
+    "file": "k.json"
+  },
+  "kakivar": {
+    "f": 6100,
+    "file": "k.json"
+  },
+  "kakipasun": {
+    "f": 6250,
+    "file": "k.json"
+  },
+  "kakikadun": {
+    "f": 6300,
+    "file": "k.json"
+  },
+  "kakich": {
+    "f": 6200,
+    "file": "k.json"
+  },
+  "kakishi": {
+    "f": 6300,
+    "file": "k.json"
+  },
+  "kakibaddal": {
+    "f": 6300,
+    "file": "k.json"
+  },
+  "kakisarkha": {
+    "f": 6350,
+    "file": "k.json"
+  },
+  "khel": {
+    "f": 7300,
+    "file": "k.json"
+  },
+  "khella": {
+    "f": 6600,
+    "file": "k.json"
+  },
+  "khelna": {
+    "f": 6600,
+    "file": "k.json"
+  },
+  "khelt": {
+    "f": 6400,
+    "file": "k.json"
+  },
+  "khelat": {
+    "f": 6450,
+    "file": "k.json"
+  },
+  "khelaat": {
+    "f": 6550,
+    "file": "k.json"
+  },
+  "khelmadhe": {
+    "f": 6350,
+    "file": "k.json"
+  },
+  "khelcha": {
+    "f": 6400,
+    "file": "k.json"
+  },
+  "khelchi": {
+    "f": 6420,
+    "file": "k.json"
+  },
+  "khelche": {
+    "f": 6420,
+    "file": "k.json"
+  },
+  "khelchya": {
+    "f": 6450,
+    "file": "k.json"
+  },
+  "khelsathi": {
+    "f": 6450,
+    "file": "k.json"
+  },
+  "khelmule": {
+    "f": 6500,
+    "file": "k.json"
+  },
+  "khelvar": {
+    "f": 6400,
+    "file": "k.json"
+  },
+  "khelpasun": {
+    "f": 6550,
+    "file": "k.json"
+  },
+  "khelkadun": {
+    "f": 6600,
+    "file": "k.json"
+  },
+  "khelch": {
+    "f": 6500,
+    "file": "k.json"
+  },
+  "khelshi": {
+    "f": 6600,
+    "file": "k.json"
+  },
+  "khelbaddal": {
+    "f": 6600,
+    "file": "k.json"
+  },
+  "khelsarkha": {
+    "f": 6650,
+    "file": "k.json"
+  },
+  "khol": {
+    "f": 7100,
+    "file": "k.json"
+  },
+  "kholla": {
+    "f": 6300,
+    "file": "k.json"
+  },
+  "kholna": {
+    "f": 6400,
+    "file": "k.json"
+  },
+  "kholt": {
+    "f": 6200,
+    "file": "k.json"
+  },
+  "kholat": {
+    "f": 6250,
+    "file": "k.json"
+  },
+  "kholaat": {
+    "f": 6350,
+    "file": "k.json"
+  },
+  "kholmadhe": {
+    "f": 6150,
+    "file": "k.json"
+  },
+  "kholcha": {
+    "f": 6200,
+    "file": "k.json"
+  },
+  "kholchi": {
+    "f": 6220,
+    "file": "k.json"
+  },
+  "kholche": {
+    "f": 6220,
+    "file": "k.json"
+  },
+  "kholchya": {
+    "f": 6250,
+    "file": "k.json"
+  },
+  "kholsathi": {
+    "f": 6250,
+    "file": "k.json"
+  },
+  "kholmule": {
+    "f": 6300,
+    "file": "k.json"
+  },
+  "kholvar": {
+    "f": 6200,
+    "file": "k.json"
+  },
+  "kholpasun": {
+    "f": 6350,
+    "file": "k.json"
+  },
+  "kholkadun": {
+    "f": 6400,
+    "file": "k.json"
+  },
+  "kholch": {
+    "f": 6300,
+    "file": "k.json"
+  },
+  "kholshi": {
+    "f": 6400,
+    "file": "k.json"
+  },
+  "kholbaddal": {
+    "f": 6400,
+    "file": "k.json"
+  },
+  "kholsarkha": {
+    "f": 6450,
+    "file": "k.json"
+  },
+  "khidki": {
+    "f": 7100,
+    "file": "k.json"
+  },
+  "khidkila": {
+    "f": 6300,
+    "file": "k.json"
+  },
+  "khidkina": {
+    "f": 6400,
+    "file": "k.json"
+  },
+  "khidkit": {
+    "f": 6200,
+    "file": "k.json"
+  },
+  "khidkiat": {
+    "f": 6250,
+    "file": "k.json"
+  },
+  "khidkiaat": {
+    "f": 6350,
+    "file": "k.json"
+  },
+  "khidkimadhe": {
+    "f": 6150,
+    "file": "k.json"
+  },
+  "khidkicha": {
+    "f": 6200,
+    "file": "k.json"
+  },
+  "khidkichi": {
+    "f": 6220,
+    "file": "k.json"
+  },
+  "khidkiche": {
+    "f": 6220,
+    "file": "k.json"
+  },
+  "khidkichya": {
+    "f": 6250,
+    "file": "k.json"
+  },
+  "khidkisathi": {
+    "f": 6250,
+    "file": "k.json"
+  },
+  "khidkimule": {
+    "f": 6300,
+    "file": "k.json"
+  },
+  "khidkivar": {
+    "f": 6200,
+    "file": "k.json"
+  },
+  "khidkipasun": {
+    "f": 6350,
+    "file": "k.json"
+  },
+  "khidkikadun": {
+    "f": 6400,
+    "file": "k.json"
+  },
+  "khidkich": {
+    "f": 6300,
+    "file": "k.json"
+  },
+  "khidkishi": {
+    "f": 6400,
+    "file": "k.json"
+  },
+  "khidkibaddal": {
+    "f": 6400,
+    "file": "k.json"
+  },
+  "khidkisarkha": {
+    "f": 6450,
+    "file": "k.json"
+  },
+  "killa": {
+    "f": 7100,
+    "file": "k.json"
+  },
+  "killala": {
+    "f": 6300,
+    "file": "k.json"
+  },
+  "killana": {
+    "f": 6400,
+    "file": "k.json"
+  },
+  "killat": {
+    "f": 6200,
+    "file": "k.json"
+  },
+  "killaat": {
+    "f": 6250,
+    "file": "k.json"
+  },
+  "killaaat": {
+    "f": 6350,
+    "file": "k.json"
+  },
+  "killamadhe": {
+    "f": 6150,
+    "file": "k.json"
+  },
+  "killacha": {
+    "f": 6200,
+    "file": "k.json"
+  },
+  "killachi": {
+    "f": 6220,
+    "file": "k.json"
+  },
+  "killache": {
+    "f": 6220,
+    "file": "k.json"
+  },
+  "killachya": {
+    "f": 6250,
+    "file": "k.json"
+  },
+  "killasathi": {
+    "f": 6250,
+    "file": "k.json"
+  },
+  "killamule": {
+    "f": 6300,
+    "file": "k.json"
+  },
+  "killavar": {
+    "f": 6200,
+    "file": "k.json"
+  },
+  "killapasun": {
+    "f": 6350,
+    "file": "k.json"
+  },
+  "killakadun": {
+    "f": 6400,
+    "file": "k.json"
+  },
+  "killach": {
+    "f": 6300,
+    "file": "k.json"
+  },
+  "killashi": {
+    "f": 6400,
+    "file": "k.json"
+  },
+  "killabaddal": {
+    "f": 6400,
+    "file": "k.json"
+  },
+  "killasarkha": {
+    "f": 6450,
+    "file": "k.json"
+  },
+  "kaan": {
+    "f": 7200,
+    "file": "k.json"
+  },
+  "kaanla": {
+    "f": 6400,
+    "file": "k.json"
+  },
+  "kaanna": {
+    "f": 6500,
+    "file": "k.json"
+  },
+  "kaant": {
+    "f": 6300,
+    "file": "k.json"
+  },
+  "kaanat": {
+    "f": 6350,
+    "file": "k.json"
+  },
+  "kaanaat": {
+    "f": 6450,
+    "file": "k.json"
+  },
+  "kaanmadhe": {
+    "f": 6250,
+    "file": "k.json"
+  },
+  "kaancha": {
+    "f": 6300,
+    "file": "k.json"
+  },
+  "kaanchi": {
+    "f": 6320,
+    "file": "k.json"
+  },
+  "kaanche": {
+    "f": 6320,
+    "file": "k.json"
+  },
+  "kaanchya": {
+    "f": 6350,
+    "file": "k.json"
+  },
+  "kaansathi": {
+    "f": 6350,
+    "file": "k.json"
+  },
+  "kaanmule": {
+    "f": 6400,
+    "file": "k.json"
+  },
+  "kaanvar": {
+    "f": 6300,
+    "file": "k.json"
+  },
+  "kaanpasun": {
+    "f": 6450,
+    "file": "k.json"
+  },
+  "kaankadun": {
+    "f": 6500,
+    "file": "k.json"
+  },
+  "kaanch": {
+    "f": 6400,
+    "file": "k.json"
+  },
+  "kaanshi": {
+    "f": 6500,
+    "file": "k.json"
+  },
+  "kaanbaddal": {
+    "f": 6500,
+    "file": "k.json"
+  },
+  "kaansarkha": {
+    "f": 6550,
+    "file": "k.json"
+  },
+  "kar": {
+    "f": 7900,
+    "file": "k.json"
+  },
+  "karla": {
+    "f": 7200,
+    "file": "k.json"
+  },
+  "karli": {
+    "f": 7220,
+    "file": "k.json"
+  },
+  "karle": {
+    "f": 7220,
+    "file": "k.json"
+  },
+  "karlo": {
+    "f": 7250,
+    "file": "k.json"
+  },
+  "karlya": {
+    "f": 7300,
+    "file": "k.json"
+  },
+  "karrat": {
+    "f": 7100,
+    "file": "k.json"
+  },
+  "karratana": {
+    "f": 7250,
+    "file": "k.json"
+  },
+  "karnar": {
+    "f": 7150,
+    "file": "k.json"
+  },
+  "karnaar": {
+    "f": 7200,
+    "file": "k.json"
+  },
+  "karaycha": {
+    "f": 7180,
+    "file": "k.json"
+  },
+  "karaychi": {
+    "f": 7200,
+    "file": "k.json"
+  },
+  "karayche": {
+    "f": 7200,
+    "file": "k.json"
+  },
+  "karil": {
+    "f": 7150,
+    "file": "k.json"
+  },
+  "karu": {
+    "f": 7200,
+    "file": "k.json"
+  },
+  "karuy": {
+    "f": 7220,
+    "file": "k.json"
+  },
+  "karun": {
+    "f": 7180,
+    "file": "k.json"
+  },
+  "karoon": {
+    "f": 7300,
+    "file": "k.json"
+  },
+  "karave": {
+    "f": 7300,
+    "file": "k.json"
+  },
+  "kartat": {
+    "f": 7250,
+    "file": "k.json"
+  },
+  "karta": {
+    "f": 7220,
+    "file": "k.json"
+  },
+  "karto": {
+    "f": 7200,
+    "file": "k.json"
+  },
+  "karte": {
+    "f": 7200,
+    "file": "k.json"
+  },
+  "kha": {
+    "f": 7400,
+    "file": "k.json"
+  },
+  "khala": {
+    "f": 6700,
+    "file": "k.json"
+  },
+  "khale": {
+    "f": 6720,
+    "file": "k.json"
+  },
+  "khalo": {
+    "f": 6750,
+    "file": "k.json"
+  },
+  "khalya": {
+    "f": 6800,
+    "file": "k.json"
+  },
+  "kharat": {
+    "f": 6600,
+    "file": "k.json"
+  },
+  "kharatana": {
+    "f": 6750,
+    "file": "k.json"
+  },
+  "khanar": {
+    "f": 6650,
+    "file": "k.json"
+  },
+  "khanaar": {
+    "f": 6700,
+    "file": "k.json"
+  },
+  "khaaycha": {
+    "f": 6680,
+    "file": "k.json"
+  },
+  "khaaychi": {
+    "f": 6700,
+    "file": "k.json"
+  },
+  "khaayche": {
+    "f": 6700,
+    "file": "k.json"
+  },
+  "khail": {
+    "f": 6650,
+    "file": "k.json"
+  },
+  "khau": {
+    "f": 6700,
+    "file": "k.json"
+  },
+  "khauy": {
+    "f": 6720,
+    "file": "k.json"
+  },
+  "khaun": {
+    "f": 6680,
+    "file": "k.json"
+  },
+  "khaoon": {
+    "f": 6800,
+    "file": "k.json"
+  },
+  "khaave": {
+    "f": 6800,
+    "file": "k.json"
+  },
+  "khatat": {
+    "f": 6750,
+    "file": "k.json"
+  },
+  "khata": {
+    "f": 6720,
+    "file": "k.json"
+  },
+  "khato": {
+    "f": 6700,
+    "file": "k.json"
+  },
+  "khate": {
+    "f": 6700,
+    "file": "k.json"
+  },
+  "kadh": {
+    "f": 7200,
+    "file": "k.json"
+  },
+  "kadhla": {
+    "f": 6500,
+    "file": "k.json"
+  },
+  "kadhli": {
+    "f": 6520,
+    "file": "k.json"
+  },
+  "kadhle": {
+    "f": 6520,
+    "file": "k.json"
+  },
+  "kadhlo": {
+    "f": 6550,
+    "file": "k.json"
+  },
+  "kadhlya": {
+    "f": 6600,
+    "file": "k.json"
+  },
+  "kadhrat": {
+    "f": 6400,
+    "file": "k.json"
+  },
+  "kadhratana": {
+    "f": 6550,
+    "file": "k.json"
+  },
+  "kadhnar": {
+    "f": 6450,
+    "file": "k.json"
+  },
+  "kadhnaar": {
+    "f": 6500,
+    "file": "k.json"
+  },
+  "kadhaycha": {
+    "f": 6480,
+    "file": "k.json"
+  },
+  "kadhaychi": {
+    "f": 6500,
+    "file": "k.json"
+  },
+  "kadhayche": {
+    "f": 6500,
+    "file": "k.json"
+  },
+  "kadhil": {
+    "f": 6450,
+    "file": "k.json"
+  },
+  "kadhu": {
+    "f": 6500,
+    "file": "k.json"
+  },
+  "kadhuy": {
+    "f": 6520,
+    "file": "k.json"
+  },
+  "kadhun": {
+    "f": 6480,
+    "file": "k.json"
+  },
+  "kadhoon": {
+    "f": 6600,
+    "file": "k.json"
+  },
+  "kadhave": {
+    "f": 6600,
+    "file": "k.json"
+  },
+  "kadhtat": {
+    "f": 6550,
+    "file": "k.json"
+  },
+  "kadhta": {
+    "f": 6520,
+    "file": "k.json"
+  },
+  "kadhto": {
+    "f": 6500,
+    "file": "k.json"
+  },
+  "kadhte": {
+    "f": 6500,
+    "file": "k.json"
+  },
+  "khelli": {
+    "f": 6620,
+    "file": "k.json"
+  },
+  "khelle": {
+    "f": 6620,
+    "file": "k.json"
+  },
+  "khello": {
+    "f": 6650,
+    "file": "k.json"
+  },
+  "khellya": {
+    "f": 6700,
+    "file": "k.json"
+  },
+  "khelrat": {
+    "f": 6500,
+    "file": "k.json"
+  },
+  "khelratana": {
+    "f": 6650,
+    "file": "k.json"
+  },
+  "khelnar": {
+    "f": 6550,
+    "file": "k.json"
+  },
+  "khelnaar": {
+    "f": 6600,
+    "file": "k.json"
+  },
+  "khelaycha": {
+    "f": 6580,
+    "file": "k.json"
+  },
+  "khelaychi": {
+    "f": 6600,
+    "file": "k.json"
+  },
+  "khelayche": {
+    "f": 6600,
+    "file": "k.json"
+  },
+  "khelil": {
+    "f": 6550,
+    "file": "k.json"
+  },
+  "khelu": {
+    "f": 6600,
+    "file": "k.json"
+  },
+  "kheluy": {
+    "f": 6620,
+    "file": "k.json"
+  },
+  "khelun": {
+    "f": 6580,
+    "file": "k.json"
+  },
+  "kheloon": {
+    "f": 6700,
+    "file": "k.json"
+  },
+  "khelave": {
+    "f": 6700,
+    "file": "k.json"
+  },
+  "kheltat": {
+    "f": 6650,
+    "file": "k.json"
+  },
+  "khelta": {
+    "f": 6620,
+    "file": "k.json"
+  },
+  "khelto": {
+    "f": 6600,
+    "file": "k.json"
+  },
+  "khelte": {
+    "f": 6600,
+    "file": "k.json"
+  },
+  "laukhar": {
+    "f": 7300,
+    "file": "l.json"
+  },
+  "lokar": {
+    "f": 7250,
+    "file": "l.json"
+  },
+  "lok": {
+    "f": 7700,
+    "file": "l.json"
+  },
+  "lokla": {
+    "f": 6900,
+    "file": "l.json"
+  },
+  "lokna": {
+    "f": 7000,
+    "file": "l.json"
+  },
+  "lokt": {
+    "f": 6800,
+    "file": "l.json"
+  },
+  "lokat": {
+    "f": 6850,
+    "file": "l.json"
+  },
+  "lokaat": {
+    "f": 6950,
+    "file": "l.json"
+  },
+  "lokmadhe": {
+    "f": 6750,
+    "file": "l.json"
+  },
+  "lokcha": {
+    "f": 6800,
+    "file": "l.json"
+  },
+  "lokchi": {
+    "f": 6820,
+    "file": "l.json"
+  },
+  "lokche": {
+    "f": 6820,
+    "file": "l.json"
+  },
+  "lokchya": {
+    "f": 6850,
+    "file": "l.json"
+  },
+  "loksathi": {
+    "f": 6850,
+    "file": "l.json"
+  },
+  "lokmule": {
+    "f": 6900,
+    "file": "l.json"
+  },
+  "lokvar": {
+    "f": 6800,
+    "file": "l.json"
+  },
+  "lokpasun": {
+    "f": 6950,
+    "file": "l.json"
+  },
+  "lokkadun": {
+    "f": 7000,
+    "file": "l.json"
+  },
+  "lokch": {
+    "f": 6900,
+    "file": "l.json"
+  },
+  "lokshi": {
+    "f": 7000,
+    "file": "l.json"
+  },
+  "lokbaddal": {
+    "f": 7000,
+    "file": "l.json"
+  },
+  "loksarkha": {
+    "f": 7050,
+    "file": "l.json"
+  },
+  "lih": {
+    "f": 7200,
+    "file": "l.json"
+  },
+  "lihla": {
+    "f": 6500,
+    "file": "l.json"
+  },
+  "lihli": {
+    "f": 6520,
+    "file": "l.json"
+  },
+  "lihle": {
+    "f": 6520,
+    "file": "l.json"
+  },
+  "lihlo": {
+    "f": 6550,
+    "file": "l.json"
+  },
+  "lihlya": {
+    "f": 6600,
+    "file": "l.json"
+  },
+  "lihrat": {
+    "f": 6400,
+    "file": "l.json"
+  },
+  "lihratana": {
+    "f": 6550,
+    "file": "l.json"
+  },
+  "lihnar": {
+    "f": 6450,
+    "file": "l.json"
+  },
+  "lihnaar": {
+    "f": 6500,
+    "file": "l.json"
+  },
+  "lihaycha": {
+    "f": 6480,
+    "file": "l.json"
+  },
+  "lihaychi": {
+    "f": 6500,
+    "file": "l.json"
+  },
+  "lihayche": {
+    "f": 6500,
+    "file": "l.json"
+  },
+  "lihil": {
+    "f": 6450,
+    "file": "l.json"
+  },
+  "lihu": {
+    "f": 6500,
+    "file": "l.json"
+  },
+  "lihuy": {
+    "f": 6520,
+    "file": "l.json"
+  },
+  "lihun": {
+    "f": 6480,
+    "file": "l.json"
+  },
+  "lihoon": {
+    "f": 6600,
+    "file": "l.json"
+  },
+  "lihave": {
+    "f": 6600,
+    "file": "l.json"
+  },
+  "lihtat": {
+    "f": 6550,
+    "file": "l.json"
+  },
+  "lihta": {
+    "f": 6520,
+    "file": "l.json"
+  },
+  "lihto": {
+    "f": 6500,
+    "file": "l.json"
+  },
+  "lihte": {
+    "f": 6500,
+    "file": "l.json"
+  },
+  "mhanje": {
+    "f": 9600,
+    "file": "m.json"
+  },
+  "majha": {
+    "f": 7900,
+    "file": "m.json"
+  },
+  "majhi": {
+    "f": 7850,
+    "file": "m.json"
+  },
+  "majhe": {
+    "f": 7800,
+    "file": "m.json"
+  },
+  "mala": {
+    "f": 8500,
+    "file": "m.json"
+  },
+  "mhanun": {
+    "f": 8800,
+    "file": "m.json"
+  },
+  "mhanjech": {
+    "f": 8700,
+    "file": "m.json"
+  },
+  "mage": {
+    "f": 7200,
+    "file": "m.json"
+  },
+  "mahit": {
+    "f": 7700,
+    "file": "m.json"
+  },
+  "mahiti": {
+    "f": 7600,
+    "file": "m.json"
+  },
+  "madat": {
+    "f": 7500,
+    "file": "m.json"
+  },
+  "mehnat": {
+    "f": 7200,
+    "file": "m.json"
+  },
+  "mitra": {
+    "f": 7800,
+    "file": "m.json"
+  },
+  "mitrala": {
+    "f": 7000,
+    "file": "m.json"
+  },
+  "mitrana": {
+    "f": 7100,
+    "file": "m.json"
+  },
+  "mitrat": {
+    "f": 6900,
+    "file": "m.json"
+  },
+  "mitraat": {
+    "f": 6950,
+    "file": "m.json"
+  },
+  "mitraaat": {
+    "f": 7050,
+    "file": "m.json"
+  },
+  "mitramadhe": {
+    "f": 6850,
+    "file": "m.json"
+  },
+  "mitracha": {
+    "f": 6900,
+    "file": "m.json"
+  },
+  "mitrachi": {
+    "f": 6920,
+    "file": "m.json"
+  },
+  "mitrache": {
+    "f": 6920,
+    "file": "m.json"
+  },
+  "mitrachya": {
+    "f": 6950,
+    "file": "m.json"
+  },
+  "mitrasathi": {
+    "f": 6950,
+    "file": "m.json"
+  },
+  "mitramule": {
+    "f": 7000,
+    "file": "m.json"
+  },
+  "mitravar": {
+    "f": 6900,
+    "file": "m.json"
+  },
+  "mitrapasun": {
+    "f": 7050,
+    "file": "m.json"
+  },
+  "mitrakadun": {
+    "f": 7100,
+    "file": "m.json"
+  },
+  "mitrach": {
+    "f": 7000,
+    "file": "m.json"
+  },
+  "mitrashi": {
+    "f": 7100,
+    "file": "m.json"
+  },
+  "mitrabaddal": {
+    "f": 7100,
+    "file": "m.json"
+  },
+  "mitrasarkha": {
+    "f": 7150,
+    "file": "m.json"
+  },
+  "maitrin": {
+    "f": 7400,
+    "file": "m.json"
+  },
+  "maitrinla": {
+    "f": 6600,
+    "file": "m.json"
+  },
+  "maitrinna": {
+    "f": 6700,
+    "file": "m.json"
+  },
+  "maitrint": {
+    "f": 6500,
+    "file": "m.json"
+  },
+  "maitrinat": {
+    "f": 6550,
+    "file": "m.json"
+  },
+  "maitrinaat": {
+    "f": 6650,
+    "file": "m.json"
+  },
+  "maitrinmadhe": {
+    "f": 6450,
+    "file": "m.json"
+  },
+  "maitrincha": {
+    "f": 6500,
+    "file": "m.json"
+  },
+  "maitrinchi": {
+    "f": 6520,
+    "file": "m.json"
+  },
+  "maitrinche": {
+    "f": 6520,
+    "file": "m.json"
+  },
+  "maitrinchya": {
+    "f": 6550,
+    "file": "m.json"
+  },
+  "maitrinsathi": {
+    "f": 6550,
+    "file": "m.json"
+  },
+  "maitrinmule": {
+    "f": 6600,
+    "file": "m.json"
+  },
+  "maitrinvar": {
+    "f": 6500,
+    "file": "m.json"
+  },
+  "maitrinpasun": {
+    "f": 6650,
+    "file": "m.json"
+  },
+  "maitrinkadun": {
+    "f": 6700,
+    "file": "m.json"
+  },
+  "maitrinch": {
+    "f": 6600,
+    "file": "m.json"
+  },
+  "maitrinshi": {
+    "f": 6700,
+    "file": "m.json"
+  },
+  "maitrinbaddal": {
+    "f": 6700,
+    "file": "m.json"
+  },
+  "maitrinsarkha": {
+    "f": 6750,
+    "file": "m.json"
+  },
+  "mula": {
+    "f": 7600,
+    "file": "m.json"
+  },
+  "mulala": {
+    "f": 6800,
+    "file": "m.json"
+  },
+  "mulana": {
+    "f": 6900,
+    "file": "m.json"
+  },
+  "mulat": {
+    "f": 6700,
+    "file": "m.json"
+  },
+  "mulaat": {
+    "f": 6750,
+    "file": "m.json"
+  },
+  "mulaaat": {
+    "f": 6850,
+    "file": "m.json"
+  },
+  "mulamadhe": {
+    "f": 6650,
+    "file": "m.json"
+  },
+  "mulacha": {
+    "f": 6700,
+    "file": "m.json"
+  },
+  "mulachi": {
+    "f": 6720,
+    "file": "m.json"
+  },
+  "mulache": {
+    "f": 6720,
+    "file": "m.json"
+  },
+  "mulachya": {
+    "f": 6750,
+    "file": "m.json"
+  },
+  "mulasathi": {
+    "f": 6750,
+    "file": "m.json"
+  },
+  "mulamule": {
+    "f": 6800,
+    "file": "m.json"
+  },
+  "mulavar": {
+    "f": 6700,
+    "file": "m.json"
+  },
+  "mulapasun": {
+    "f": 6850,
+    "file": "m.json"
+  },
+  "mulakadun": {
+    "f": 6900,
+    "file": "m.json"
+  },
+  "mulach": {
+    "f": 6800,
+    "file": "m.json"
+  },
+  "mulashi": {
+    "f": 6900,
+    "file": "m.json"
+  },
+  "mulabaddal": {
+    "f": 6900,
+    "file": "m.json"
+  },
+  "mulasarkha": {
+    "f": 6950,
+    "file": "m.json"
+  },
+  "muli": {
+    "f": 7500,
+    "file": "m.json"
+  },
+  "mulila": {
+    "f": 6700,
+    "file": "m.json"
+  },
+  "mulina": {
+    "f": 6800,
+    "file": "m.json"
+  },
+  "mulit": {
+    "f": 6600,
+    "file": "m.json"
+  },
+  "muliat": {
+    "f": 6650,
+    "file": "m.json"
+  },
+  "muliaat": {
+    "f": 6750,
+    "file": "m.json"
+  },
+  "mulimadhe": {
+    "f": 6550,
+    "file": "m.json"
+  },
+  "mulicha": {
+    "f": 6600,
+    "file": "m.json"
+  },
+  "mulichi": {
+    "f": 6620,
+    "file": "m.json"
+  },
+  "muliche": {
+    "f": 6620,
+    "file": "m.json"
+  },
+  "mulichya": {
+    "f": 6650,
+    "file": "m.json"
+  },
+  "mulisathi": {
+    "f": 6650,
+    "file": "m.json"
+  },
+  "mulimule": {
+    "f": 6700,
+    "file": "m.json"
+  },
+  "mulivar": {
+    "f": 6600,
+    "file": "m.json"
+  },
+  "mulipasun": {
+    "f": 6750,
+    "file": "m.json"
+  },
+  "mulikadun": {
+    "f": 6800,
+    "file": "m.json"
+  },
+  "mulich": {
+    "f": 6700,
+    "file": "m.json"
+  },
+  "mulishi": {
+    "f": 6800,
+    "file": "m.json"
+  },
+  "mulibaddal": {
+    "f": 6800,
+    "file": "m.json"
+  },
+  "mulisarkha": {
+    "f": 6850,
+    "file": "m.json"
+  },
+  "mule": {
+    "f": 7400,
+    "file": "m.json"
+  },
+  "mulela": {
+    "f": 6600,
+    "file": "m.json"
+  },
+  "mulena": {
+    "f": 6700,
+    "file": "m.json"
+  },
+  "mulet": {
+    "f": 6500,
+    "file": "m.json"
+  },
+  "muleat": {
+    "f": 6550,
+    "file": "m.json"
+  },
+  "muleaat": {
+    "f": 6650,
+    "file": "m.json"
+  },
+  "mulemadhe": {
+    "f": 6450,
+    "file": "m.json"
+  },
+  "mulecha": {
+    "f": 6500,
+    "file": "m.json"
+  },
+  "mulechi": {
+    "f": 6520,
+    "file": "m.json"
+  },
+  "muleche": {
+    "f": 6520,
+    "file": "m.json"
+  },
+  "mulechya": {
+    "f": 6550,
+    "file": "m.json"
+  },
+  "mulesathi": {
+    "f": 6550,
+    "file": "m.json"
+  },
+  "mulemule": {
+    "f": 6600,
+    "file": "m.json"
+  },
+  "mulevar": {
+    "f": 6500,
+    "file": "m.json"
+  },
+  "mulepasun": {
+    "f": 6650,
+    "file": "m.json"
+  },
+  "mulekadun": {
+    "f": 6700,
+    "file": "m.json"
+  },
+  "mulech": {
+    "f": 6600,
+    "file": "m.json"
+  },
+  "muleshi": {
+    "f": 6700,
+    "file": "m.json"
+  },
+  "mulebaddal": {
+    "f": 6700,
+    "file": "m.json"
+  },
+  "mulesarkha": {
+    "f": 6750,
+    "file": "m.json"
+  },
+  "manus": {
+    "f": 7300,
+    "file": "m.json"
+  },
+  "manusla": {
+    "f": 6500,
+    "file": "m.json"
+  },
+  "manusna": {
+    "f": 6600,
+    "file": "m.json"
+  },
+  "manust": {
+    "f": 6400,
+    "file": "m.json"
+  },
+  "manusat": {
+    "f": 6450,
+    "file": "m.json"
+  },
+  "manusaat": {
+    "f": 6550,
+    "file": "m.json"
+  },
+  "manusmadhe": {
+    "f": 6350,
+    "file": "m.json"
+  },
+  "manuscha": {
+    "f": 6400,
+    "file": "m.json"
+  },
+  "manuschi": {
+    "f": 6420,
+    "file": "m.json"
+  },
+  "manusche": {
+    "f": 6420,
+    "file": "m.json"
+  },
+  "manuschya": {
+    "f": 6450,
+    "file": "m.json"
+  },
+  "manussathi": {
+    "f": 6450,
+    "file": "m.json"
+  },
+  "manusmule": {
+    "f": 6500,
+    "file": "m.json"
+  },
+  "manusvar": {
+    "f": 6400,
+    "file": "m.json"
+  },
+  "manuspasun": {
+    "f": 6550,
+    "file": "m.json"
+  },
+  "manuskadun": {
+    "f": 6600,
+    "file": "m.json"
+  },
+  "manusch": {
+    "f": 6500,
+    "file": "m.json"
+  },
+  "manusshi": {
+    "f": 6600,
+    "file": "m.json"
+  },
+  "manusbaddal": {
+    "f": 6600,
+    "file": "m.json"
+  },
+  "manussarkha": {
+    "f": 6650,
+    "file": "m.json"
+  },
+  "mama": {
+    "f": 7100,
+    "file": "m.json"
+  },
+  "mamala": {
+    "f": 6300,
+    "file": "m.json"
+  },
+  "mamana": {
+    "f": 6400,
+    "file": "m.json"
+  },
+  "mamat": {
+    "f": 6200,
+    "file": "m.json"
+  },
+  "mamaat": {
+    "f": 6250,
+    "file": "m.json"
+  },
+  "mamaaat": {
+    "f": 6350,
+    "file": "m.json"
+  },
+  "mamamadhe": {
+    "f": 6150,
+    "file": "m.json"
+  },
+  "mamacha": {
+    "f": 6200,
+    "file": "m.json"
+  },
+  "mamachi": {
+    "f": 6220,
+    "file": "m.json"
+  },
+  "mamache": {
+    "f": 6220,
+    "file": "m.json"
+  },
+  "mamachya": {
+    "f": 6250,
+    "file": "m.json"
+  },
+  "mamasathi": {
+    "f": 6250,
+    "file": "m.json"
+  },
+  "mamamule": {
+    "f": 6300,
+    "file": "m.json"
+  },
+  "mamavar": {
+    "f": 6200,
+    "file": "m.json"
+  },
+  "mamapasun": {
+    "f": 6350,
+    "file": "m.json"
+  },
+  "mamakadun": {
+    "f": 6400,
+    "file": "m.json"
+  },
+  "mamach": {
+    "f": 6300,
+    "file": "m.json"
+  },
+  "mamashi": {
+    "f": 6400,
+    "file": "m.json"
+  },
+  "mamabaddal": {
+    "f": 6400,
+    "file": "m.json"
+  },
+  "mamasarkha": {
+    "f": 6450,
+    "file": "m.json"
+  },
+  "mami": {
+    "f": 7000,
+    "file": "m.json"
+  },
+  "mamila": {
+    "f": 6200,
+    "file": "m.json"
+  },
+  "mamina": {
+    "f": 6300,
+    "file": "m.json"
+  },
+  "mamit": {
+    "f": 6100,
+    "file": "m.json"
+  },
+  "mamiat": {
+    "f": 6150,
+    "file": "m.json"
+  },
+  "mamiaat": {
+    "f": 6250,
+    "file": "m.json"
+  },
+  "mamimadhe": {
+    "f": 6050,
+    "file": "m.json"
+  },
+  "mamicha": {
+    "f": 6100,
+    "file": "m.json"
+  },
+  "mamichi": {
+    "f": 6120,
+    "file": "m.json"
+  },
+  "mamiche": {
+    "f": 6120,
+    "file": "m.json"
+  },
+  "mamichya": {
+    "f": 6150,
+    "file": "m.json"
+  },
+  "mamisathi": {
+    "f": 6150,
+    "file": "m.json"
+  },
+  "mamimule": {
+    "f": 6200,
+    "file": "m.json"
+  },
+  "mamivar": {
+    "f": 6100,
+    "file": "m.json"
+  },
+  "mamipasun": {
+    "f": 6250,
+    "file": "m.json"
+  },
+  "mamikadun": {
+    "f": 6300,
+    "file": "m.json"
+  },
+  "mamich": {
+    "f": 6200,
+    "file": "m.json"
+  },
+  "mamishi": {
+    "f": 6300,
+    "file": "m.json"
+  },
+  "mamibaddal": {
+    "f": 6300,
+    "file": "m.json"
+  },
+  "mamisarkha": {
+    "f": 6350,
+    "file": "m.json"
+  },
+  "mavshi": {
+    "f": 7000,
+    "file": "m.json"
+  },
+  "mavshila": {
+    "f": 6200,
+    "file": "m.json"
+  },
+  "mavshina": {
+    "f": 6300,
+    "file": "m.json"
+  },
+  "mavshit": {
+    "f": 6100,
+    "file": "m.json"
+  },
+  "mavshiat": {
+    "f": 6150,
+    "file": "m.json"
+  },
+  "mavshiaat": {
+    "f": 6250,
+    "file": "m.json"
+  },
+  "mavshimadhe": {
+    "f": 6050,
+    "file": "m.json"
+  },
+  "mavshicha": {
+    "f": 6100,
+    "file": "m.json"
+  },
+  "mavshichi": {
+    "f": 6120,
+    "file": "m.json"
+  },
+  "mavshiche": {
+    "f": 6120,
+    "file": "m.json"
+  },
+  "mavshichya": {
+    "f": 6150,
+    "file": "m.json"
+  },
+  "mavshisathi": {
+    "f": 6150,
+    "file": "m.json"
+  },
+  "mavshimule": {
+    "f": 6200,
+    "file": "m.json"
+  },
+  "mavshivar": {
+    "f": 6100,
+    "file": "m.json"
+  },
+  "mavshipasun": {
+    "f": 6250,
+    "file": "m.json"
+  },
+  "mavshikadun": {
+    "f": 6300,
+    "file": "m.json"
+  },
+  "mavshich": {
+    "f": 6200,
+    "file": "m.json"
+  },
+  "mavshishi": {
+    "f": 6300,
+    "file": "m.json"
+  },
+  "mavshibaddal": {
+    "f": 6300,
+    "file": "m.json"
+  },
+  "mavshisarkha": {
+    "f": 6350,
+    "file": "m.json"
+  },
+  "mati": {
+    "f": 7100,
+    "file": "m.json"
+  },
+  "matila": {
+    "f": 6300,
+    "file": "m.json"
+  },
+  "matina": {
+    "f": 6400,
+    "file": "m.json"
+  },
+  "matit": {
+    "f": 6200,
+    "file": "m.json"
+  },
+  "matiat": {
+    "f": 6250,
+    "file": "m.json"
+  },
+  "matiaat": {
+    "f": 6350,
+    "file": "m.json"
+  },
+  "matimadhe": {
+    "f": 6150,
+    "file": "m.json"
+  },
+  "maticha": {
+    "f": 6200,
+    "file": "m.json"
+  },
+  "matichi": {
+    "f": 6220,
+    "file": "m.json"
+  },
+  "matiche": {
+    "f": 6220,
+    "file": "m.json"
+  },
+  "matichya": {
+    "f": 6250,
+    "file": "m.json"
+  },
+  "matisathi": {
+    "f": 6250,
+    "file": "m.json"
+  },
+  "matimule": {
+    "f": 6300,
+    "file": "m.json"
+  },
+  "mativar": {
+    "f": 6200,
+    "file": "m.json"
+  },
+  "matipasun": {
+    "f": 6350,
+    "file": "m.json"
+  },
+  "matikadun": {
+    "f": 6400,
+    "file": "m.json"
+  },
+  "matich": {
+    "f": 6300,
+    "file": "m.json"
+  },
+  "matishi": {
+    "f": 6400,
+    "file": "m.json"
+  },
+  "matibaddal": {
+    "f": 6400,
+    "file": "m.json"
+  },
+  "matisarkha": {
+    "f": 6450,
+    "file": "m.json"
+  },
+  "mag": {
+    "f": 7200,
+    "file": "m.json"
+  },
+  "magla": {
+    "f": 6500,
+    "file": "m.json"
+  },
+  "magli": {
+    "f": 6520,
+    "file": "m.json"
+  },
+  "magle": {
+    "f": 6520,
+    "file": "m.json"
+  },
+  "maglo": {
+    "f": 6550,
+    "file": "m.json"
+  },
+  "maglya": {
+    "f": 6600,
+    "file": "m.json"
+  },
+  "magrat": {
+    "f": 6400,
+    "file": "m.json"
+  },
+  "magratana": {
+    "f": 6550,
+    "file": "m.json"
+  },
+  "magnar": {
+    "f": 6450,
+    "file": "m.json"
+  },
+  "magnaar": {
+    "f": 6500,
+    "file": "m.json"
+  },
+  "magaycha": {
+    "f": 6480,
+    "file": "m.json"
+  },
+  "magaychi": {
+    "f": 6500,
+    "file": "m.json"
+  },
+  "magayche": {
+    "f": 6500,
+    "file": "m.json"
+  },
+  "magil": {
+    "f": 6450,
+    "file": "m.json"
+  },
+  "magu": {
+    "f": 6500,
+    "file": "m.json"
+  },
+  "maguy": {
+    "f": 6520,
+    "file": "m.json"
+  },
+  "magun": {
+    "f": 6480,
+    "file": "m.json"
+  },
+  "magoon": {
+    "f": 6600,
+    "file": "m.json"
+  },
+  "magave": {
+    "f": 6600,
+    "file": "m.json"
+  },
+  "magtat": {
+    "f": 6550,
+    "file": "m.json"
+  },
+  "magta": {
+    "f": 6520,
+    "file": "m.json"
+  },
+  "magto": {
+    "f": 6500,
+    "file": "m.json"
+  },
+  "magte": {
+    "f": 6500,
+    "file": "m.json"
+  },
+  "mar": {
+    "f": 7100,
+    "file": "m.json"
+  },
+  "marla": {
+    "f": 6400,
+    "file": "m.json"
+  },
+  "marli": {
+    "f": 6420,
+    "file": "m.json"
+  },
+  "marle": {
+    "f": 6420,
+    "file": "m.json"
+  },
+  "marlo": {
+    "f": 6450,
+    "file": "m.json"
+  },
+  "marlya": {
+    "f": 6500,
+    "file": "m.json"
+  },
+  "marrat": {
+    "f": 6300,
+    "file": "m.json"
+  },
+  "marratana": {
+    "f": 6450,
+    "file": "m.json"
+  },
+  "marnar": {
+    "f": 6350,
+    "file": "m.json"
+  },
+  "marnaar": {
+    "f": 6400,
+    "file": "m.json"
+  },
+  "maraycha": {
+    "f": 6380,
+    "file": "m.json"
+  },
+  "maraychi": {
+    "f": 6400,
+    "file": "m.json"
+  },
+  "marayche": {
+    "f": 6400,
+    "file": "m.json"
+  },
+  "maril": {
+    "f": 6350,
+    "file": "m.json"
+  },
+  "maru": {
+    "f": 6400,
+    "file": "m.json"
+  },
+  "maruy": {
+    "f": 6420,
+    "file": "m.json"
+  },
+  "marun": {
+    "f": 6380,
+    "file": "m.json"
+  },
+  "maroon": {
+    "f": 6500,
+    "file": "m.json"
+  },
+  "marave": {
+    "f": 6500,
+    "file": "m.json"
+  },
+  "martat": {
+    "f": 6450,
+    "file": "m.json"
+  },
+  "marta": {
+    "f": 6420,
+    "file": "m.json"
+  },
+  "marto": {
+    "f": 6400,
+    "file": "m.json"
+  },
+  "marte": {
+    "f": 6400,
+    "file": "m.json"
+  },
+  "mhan": {
+    "f": 7500,
+    "file": "m.json"
+  },
+  "mhanla": {
+    "f": 6800,
+    "file": "m.json"
+  },
+  "mhanli": {
+    "f": 6820,
+    "file": "m.json"
+  },
+  "mhanle": {
+    "f": 6820,
+    "file": "m.json"
+  },
+  "mhanlo": {
+    "f": 6850,
+    "file": "m.json"
+  },
+  "mhanlya": {
+    "f": 6900,
+    "file": "m.json"
+  },
+  "mhanrat": {
+    "f": 6700,
+    "file": "m.json"
+  },
+  "mhanratana": {
+    "f": 6850,
+    "file": "m.json"
+  },
+  "mhannar": {
+    "f": 6750,
+    "file": "m.json"
+  },
+  "mhannaar": {
+    "f": 6800,
+    "file": "m.json"
+  },
+  "mhanaycha": {
+    "f": 6780,
+    "file": "m.json"
+  },
+  "mhanaychi": {
+    "f": 6800,
+    "file": "m.json"
+  },
+  "mhanayche": {
+    "f": 6800,
+    "file": "m.json"
+  },
+  "mhanil": {
+    "f": 6750,
+    "file": "m.json"
+  },
+  "mhanu": {
+    "f": 6800,
+    "file": "m.json"
+  },
+  "mhanuy": {
+    "f": 6820,
+    "file": "m.json"
+  },
+  "mhanoon": {
+    "f": 6900,
+    "file": "m.json"
+  },
+  "mhanave": {
+    "f": 6900,
+    "file": "m.json"
+  },
+  "mhantat": {
+    "f": 6850,
+    "file": "m.json"
+  },
+  "mhanta": {
+    "f": 6820,
+    "file": "m.json"
+  },
+  "mhanto": {
+    "f": 6800,
+    "file": "m.json"
+  },
+  "mhante": {
+    "f": 6800,
+    "file": "m.json"
+  },
+  "nahi": {
+    "f": 9500,
+    "file": "n.json"
+  },
+  "nako": {
+    "f": 9300,
+    "file": "n.json"
+  },
+  "nantar": {
+    "f": 7500,
+    "file": "n.json"
+  },
+  "navra": {
+    "f": 7200,
+    "file": "n.json"
+  },
+  "navrala": {
+    "f": 6400,
+    "file": "n.json"
+  },
+  "navrana": {
+    "f": 6500,
+    "file": "n.json"
+  },
+  "navrat": {
+    "f": 6300,
+    "file": "n.json"
+  },
+  "navraat": {
+    "f": 6350,
+    "file": "n.json"
+  },
+  "navraaat": {
+    "f": 6450,
+    "file": "n.json"
+  },
+  "navramadhe": {
+    "f": 6250,
+    "file": "n.json"
+  },
+  "navracha": {
+    "f": 6300,
+    "file": "n.json"
+  },
+  "navrachi": {
+    "f": 6320,
+    "file": "n.json"
+  },
+  "navrache": {
+    "f": 6320,
+    "file": "n.json"
+  },
+  "navrachya": {
+    "f": 6350,
+    "file": "n.json"
+  },
+  "navrasathi": {
+    "f": 6350,
+    "file": "n.json"
+  },
+  "navramule": {
+    "f": 6400,
+    "file": "n.json"
+  },
+  "navravar": {
+    "f": 6300,
+    "file": "n.json"
+  },
+  "navrapasun": {
+    "f": 6450,
+    "file": "n.json"
+  },
+  "navrakadun": {
+    "f": 6500,
+    "file": "n.json"
+  },
+  "navrach": {
+    "f": 6400,
+    "file": "n.json"
+  },
+  "navrashi": {
+    "f": 6500,
+    "file": "n.json"
+  },
+  "navrabaddal": {
+    "f": 6500,
+    "file": "n.json"
+  },
+  "navrasarkha": {
+    "f": 6550,
+    "file": "n.json"
+  },
+  "nadi": {
+    "f": 7200,
+    "file": "n.json"
+  },
+  "nadila": {
+    "f": 6400,
+    "file": "n.json"
+  },
+  "nadina": {
+    "f": 6500,
+    "file": "n.json"
+  },
+  "nadit": {
+    "f": 6300,
+    "file": "n.json"
+  },
+  "nadiat": {
+    "f": 6350,
+    "file": "n.json"
+  },
+  "nadiaat": {
+    "f": 6450,
+    "file": "n.json"
+  },
+  "nadimadhe": {
+    "f": 6250,
+    "file": "n.json"
+  },
+  "nadicha": {
+    "f": 6300,
+    "file": "n.json"
+  },
+  "nadichi": {
+    "f": 6320,
+    "file": "n.json"
+  },
+  "nadiche": {
+    "f": 6320,
+    "file": "n.json"
+  },
+  "nadichya": {
+    "f": 6350,
+    "file": "n.json"
+  },
+  "nadisathi": {
+    "f": 6350,
+    "file": "n.json"
+  },
+  "nadimule": {
+    "f": 6400,
+    "file": "n.json"
+  },
+  "nadivar": {
+    "f": 6300,
+    "file": "n.json"
+  },
+  "nadipasun": {
+    "f": 6450,
+    "file": "n.json"
+  },
+  "nadikadun": {
+    "f": 6500,
+    "file": "n.json"
+  },
+  "nadich": {
+    "f": 6400,
+    "file": "n.json"
+  },
+  "nadishi": {
+    "f": 6500,
+    "file": "n.json"
+  },
+  "nadibaddal": {
+    "f": 6500,
+    "file": "n.json"
+  },
+  "nadisarkha": {
+    "f": 6550,
+    "file": "n.json"
+  },
+  "naach": {
+    "f": 7000,
+    "file": "n.json"
+  },
+  "naachla": {
+    "f": 6300,
+    "file": "n.json"
+  },
+  "naachli": {
+    "f": 6320,
+    "file": "n.json"
+  },
+  "naachle": {
+    "f": 6320,
+    "file": "n.json"
+  },
+  "naachlo": {
+    "f": 6350,
+    "file": "n.json"
+  },
+  "naachlya": {
+    "f": 6400,
+    "file": "n.json"
+  },
+  "naachrat": {
+    "f": 6200,
+    "file": "n.json"
+  },
+  "naachratana": {
+    "f": 6350,
+    "file": "n.json"
+  },
+  "naachnar": {
+    "f": 6250,
+    "file": "n.json"
+  },
+  "naachnaar": {
+    "f": 6300,
+    "file": "n.json"
+  },
+  "naachaycha": {
+    "f": 6280,
+    "file": "n.json"
+  },
+  "naachaychi": {
+    "f": 6300,
+    "file": "n.json"
+  },
+  "naachayche": {
+    "f": 6300,
+    "file": "n.json"
+  },
+  "naachil": {
+    "f": 6250,
+    "file": "n.json"
+  },
+  "naachu": {
+    "f": 6300,
+    "file": "n.json"
+  },
+  "naachuy": {
+    "f": 6320,
+    "file": "n.json"
+  },
+  "naachun": {
+    "f": 6280,
+    "file": "n.json"
+  },
+  "naachoon": {
+    "f": 6400,
+    "file": "n.json"
+  },
+  "naachave": {
+    "f": 6400,
+    "file": "n.json"
+  },
+  "naachtat": {
+    "f": 6350,
+    "file": "n.json"
+  },
+  "naachta": {
+    "f": 6320,
+    "file": "n.json"
+  },
+  "naachto": {
+    "f": 6300,
+    "file": "n.json"
+  },
+  "naachte": {
+    "f": 6300,
+    "file": "n.json"
+  },
+  "pan": {
+    "f": 9400,
+    "file": "p.json"
+  },
+  "pn": {
+    "f": 9300,
+    "file": "p.json"
+  },
+  "pahije": {
+    "f": 9250,
+    "file": "p.json"
+  },
+  "punha": {
+    "f": 7100,
+    "file": "p.json"
+  },
+  "poli": {
+    "f": 7400,
+    "file": "p.json"
+  },
+  "polila": {
+    "f": 6600,
+    "file": "p.json"
+  },
+  "polina": {
+    "f": 6700,
+    "file": "p.json"
+  },
+  "polit": {
+    "f": 6500,
+    "file": "p.json"
+  },
+  "poliat": {
+    "f": 6550,
+    "file": "p.json"
+  },
+  "poliaat": {
+    "f": 6650,
+    "file": "p.json"
+  },
+  "polimadhe": {
+    "f": 6450,
+    "file": "p.json"
+  },
+  "policha": {
+    "f": 6500,
+    "file": "p.json"
+  },
+  "polichi": {
+    "f": 6520,
+    "file": "p.json"
+  },
+  "poliche": {
+    "f": 6520,
+    "file": "p.json"
+  },
+  "polichya": {
+    "f": 6550,
+    "file": "p.json"
+  },
+  "polisathi": {
+    "f": 6550,
+    "file": "p.json"
+  },
+  "polimule": {
+    "f": 6600,
+    "file": "p.json"
+  },
+  "polivar": {
+    "f": 6500,
+    "file": "p.json"
+  },
+  "polipasun": {
+    "f": 6650,
+    "file": "p.json"
+  },
+  "polikadun": {
+    "f": 6700,
+    "file": "p.json"
+  },
+  "polich": {
+    "f": 6600,
+    "file": "p.json"
+  },
+  "polishi": {
+    "f": 6700,
+    "file": "p.json"
+  },
+  "polibaddal": {
+    "f": 6700,
+    "file": "p.json"
+  },
+  "polisarkha": {
+    "f": 6750,
+    "file": "p.json"
+  },
+  "paani": {
+    "f": 7800,
+    "file": "p.json"
+  },
+  "paanila": {
+    "f": 7000,
+    "file": "p.json"
+  },
+  "paanina": {
+    "f": 7100,
+    "file": "p.json"
+  },
+  "paanit": {
+    "f": 6900,
+    "file": "p.json"
+  },
+  "paaniat": {
+    "f": 6950,
+    "file": "p.json"
+  },
+  "paaniaat": {
+    "f": 7050,
+    "file": "p.json"
+  },
+  "paanimadhe": {
+    "f": 6850,
+    "file": "p.json"
+  },
+  "paanicha": {
+    "f": 6900,
+    "file": "p.json"
+  },
+  "paanichi": {
+    "f": 6920,
+    "file": "p.json"
+  },
+  "paaniche": {
+    "f": 6920,
+    "file": "p.json"
+  },
+  "paanichya": {
+    "f": 6950,
+    "file": "p.json"
+  },
+  "paanisathi": {
+    "f": 6950,
+    "file": "p.json"
+  },
+  "paanimule": {
+    "f": 7000,
+    "file": "p.json"
+  },
+  "paanivar": {
+    "f": 6900,
+    "file": "p.json"
+  },
+  "paanipasun": {
+    "f": 7050,
+    "file": "p.json"
+  },
+  "paanikadun": {
+    "f": 7100,
+    "file": "p.json"
+  },
+  "paanich": {
+    "f": 7000,
+    "file": "p.json"
+  },
+  "paanishi": {
+    "f": 7100,
+    "file": "p.json"
+  },
+  "paanibaddal": {
+    "f": 7100,
+    "file": "p.json"
+  },
+  "paanisarkha": {
+    "f": 7150,
+    "file": "p.json"
+  },
+  "prashna": {
+    "f": 7400,
+    "file": "p.json"
+  },
+  "prashnala": {
+    "f": 6600,
+    "file": "p.json"
+  },
+  "prashnana": {
+    "f": 6700,
+    "file": "p.json"
+  },
+  "prashnat": {
+    "f": 6500,
+    "file": "p.json"
+  },
+  "prashnaat": {
+    "f": 6550,
+    "file": "p.json"
+  },
+  "prashnaaat": {
+    "f": 6650,
+    "file": "p.json"
+  },
+  "prashnamadhe": {
+    "f": 6450,
+    "file": "p.json"
+  },
+  "prashnacha": {
+    "f": 6500,
+    "file": "p.json"
+  },
+  "prashnachi": {
+    "f": 6520,
+    "file": "p.json"
+  },
+  "prashnache": {
+    "f": 6520,
+    "file": "p.json"
+  },
+  "prashnachya": {
+    "f": 6550,
+    "file": "p.json"
+  },
+  "prashnasathi": {
+    "f": 6550,
+    "file": "p.json"
+  },
+  "prashnamule": {
+    "f": 6600,
+    "file": "p.json"
+  },
+  "prashnavar": {
+    "f": 6500,
+    "file": "p.json"
+  },
+  "prashnapasun": {
+    "f": 6650,
+    "file": "p.json"
+  },
+  "prashnakadun": {
+    "f": 6700,
+    "file": "p.json"
+  },
+  "prashnach": {
+    "f": 6600,
+    "file": "p.json"
+  },
+  "prashnashi": {
+    "f": 6700,
+    "file": "p.json"
+  },
+  "prashnabaddal": {
+    "f": 6700,
+    "file": "p.json"
+  },
+  "prashnasarkha": {
+    "f": 6750,
+    "file": "p.json"
+  },
+  "porga": {
+    "f": 7100,
+    "file": "p.json"
+  },
+  "porgala": {
+    "f": 6300,
+    "file": "p.json"
+  },
+  "porgana": {
+    "f": 6400,
+    "file": "p.json"
+  },
+  "porgat": {
+    "f": 6200,
+    "file": "p.json"
+  },
+  "porgaat": {
+    "f": 6250,
+    "file": "p.json"
+  },
+  "porgaaat": {
+    "f": 6350,
+    "file": "p.json"
+  },
+  "porgamadhe": {
+    "f": 6150,
+    "file": "p.json"
+  },
+  "porgacha": {
+    "f": 6200,
+    "file": "p.json"
+  },
+  "porgachi": {
+    "f": 6220,
+    "file": "p.json"
+  },
+  "porgache": {
+    "f": 6220,
+    "file": "p.json"
+  },
+  "porgachya": {
+    "f": 6250,
+    "file": "p.json"
+  },
+  "porgasathi": {
+    "f": 6250,
+    "file": "p.json"
+  },
+  "porgamule": {
+    "f": 6300,
+    "file": "p.json"
+  },
+  "porgavar": {
+    "f": 6200,
+    "file": "p.json"
+  },
+  "porgapasun": {
+    "f": 6350,
+    "file": "p.json"
+  },
+  "porgakadun": {
+    "f": 6400,
+    "file": "p.json"
+  },
+  "porgach": {
+    "f": 6300,
+    "file": "p.json"
+  },
+  "porgashi": {
+    "f": 6400,
+    "file": "p.json"
+  },
+  "porgabaddal": {
+    "f": 6400,
+    "file": "p.json"
+  },
+  "porgasarkha": {
+    "f": 6450,
+    "file": "p.json"
+  },
+  "porgi": {
+    "f": 7000,
+    "file": "p.json"
+  },
+  "porgila": {
+    "f": 6200,
+    "file": "p.json"
+  },
+  "porgina": {
+    "f": 6300,
+    "file": "p.json"
+  },
+  "porgit": {
+    "f": 6100,
+    "file": "p.json"
+  },
+  "porgiat": {
+    "f": 6150,
+    "file": "p.json"
+  },
+  "porgiaat": {
+    "f": 6250,
+    "file": "p.json"
+  },
+  "porgimadhe": {
+    "f": 6050,
+    "file": "p.json"
+  },
+  "porgicha": {
+    "f": 6100,
+    "file": "p.json"
+  },
+  "porgichi": {
+    "f": 6120,
+    "file": "p.json"
+  },
+  "porgiche": {
+    "f": 6120,
+    "file": "p.json"
+  },
+  "porgichya": {
+    "f": 6150,
+    "file": "p.json"
+  },
+  "porgisathi": {
+    "f": 6150,
+    "file": "p.json"
+  },
+  "porgimule": {
+    "f": 6200,
+    "file": "p.json"
+  },
+  "porgivar": {
+    "f": 6100,
+    "file": "p.json"
+  },
+  "porgipasun": {
+    "f": 6250,
+    "file": "p.json"
+  },
+  "porgikadun": {
+    "f": 6300,
+    "file": "p.json"
+  },
+  "porgich": {
+    "f": 6200,
+    "file": "p.json"
+  },
+  "porgishi": {
+    "f": 6300,
+    "file": "p.json"
+  },
+  "porgibaddal": {
+    "f": 6300,
+    "file": "p.json"
+  },
+  "porgisarkha": {
+    "f": 6350,
+    "file": "p.json"
+  },
+  "paus": {
+    "f": 7300,
+    "file": "p.json"
+  },
+  "pausla": {
+    "f": 6500,
+    "file": "p.json"
+  },
+  "pausna": {
+    "f": 6600,
+    "file": "p.json"
+  },
+  "paust": {
+    "f": 6400,
+    "file": "p.json"
+  },
+  "pausat": {
+    "f": 6450,
+    "file": "p.json"
+  },
+  "pausaat": {
+    "f": 6550,
+    "file": "p.json"
+  },
+  "pausmadhe": {
+    "f": 6350,
+    "file": "p.json"
+  },
+  "pauscha": {
+    "f": 6400,
+    "file": "p.json"
+  },
+  "pauschi": {
+    "f": 6420,
+    "file": "p.json"
+  },
+  "pausche": {
+    "f": 6420,
+    "file": "p.json"
+  },
+  "pauschya": {
+    "f": 6450,
+    "file": "p.json"
+  },
+  "paussathi": {
+    "f": 6450,
+    "file": "p.json"
+  },
+  "pausmule": {
+    "f": 6500,
+    "file": "p.json"
+  },
+  "pausvar": {
+    "f": 6400,
+    "file": "p.json"
+  },
+  "pauspasun": {
+    "f": 6550,
+    "file": "p.json"
+  },
+  "pauskadun": {
+    "f": 6600,
+    "file": "p.json"
+  },
+  "pausch": {
+    "f": 6500,
+    "file": "p.json"
+  },
+  "pausshi": {
+    "f": 6600,
+    "file": "p.json"
+  },
+  "pausbaddal": {
+    "f": 6600,
+    "file": "p.json"
+  },
+  "paussarkha": {
+    "f": 6650,
+    "file": "p.json"
+  },
+  "phala": {
+    "f": 7100,
+    "file": "p.json"
+  },
+  "phalala": {
+    "f": 6300,
+    "file": "p.json"
+  },
+  "phalana": {
+    "f": 6400,
+    "file": "p.json"
+  },
+  "phalat": {
+    "f": 6200,
+    "file": "p.json"
+  },
+  "phalaat": {
+    "f": 6250,
+    "file": "p.json"
+  },
+  "phalaaat": {
+    "f": 6350,
+    "file": "p.json"
+  },
+  "phalamadhe": {
+    "f": 6150,
+    "file": "p.json"
+  },
+  "phalacha": {
+    "f": 6200,
+    "file": "p.json"
+  },
+  "phalachi": {
+    "f": 6220,
+    "file": "p.json"
+  },
+  "phalache": {
+    "f": 6220,
+    "file": "p.json"
+  },
+  "phalachya": {
+    "f": 6250,
+    "file": "p.json"
+  },
+  "phalasathi": {
+    "f": 6250,
+    "file": "p.json"
+  },
+  "phalamule": {
+    "f": 6300,
+    "file": "p.json"
+  },
+  "phalavar": {
+    "f": 6200,
+    "file": "p.json"
+  },
+  "phalapasun": {
+    "f": 6350,
+    "file": "p.json"
+  },
+  "phalakadun": {
+    "f": 6400,
+    "file": "p.json"
+  },
+  "phalach": {
+    "f": 6300,
+    "file": "p.json"
+  },
+  "phalashi": {
+    "f": 6400,
+    "file": "p.json"
+  },
+  "phalabaddal": {
+    "f": 6400,
+    "file": "p.json"
+  },
+  "phalasarkha": {
+    "f": 6450,
+    "file": "p.json"
+  },
+  "pot": {
+    "f": 7200,
+    "file": "p.json"
+  },
+  "potla": {
+    "f": 6400,
+    "file": "p.json"
+  },
+  "potna": {
+    "f": 6500,
+    "file": "p.json"
+  },
+  "pott": {
+    "f": 6300,
+    "file": "p.json"
+  },
+  "potat": {
+    "f": 6350,
+    "file": "p.json"
+  },
+  "potaat": {
+    "f": 6450,
+    "file": "p.json"
+  },
+  "potmadhe": {
+    "f": 6250,
+    "file": "p.json"
+  },
+  "potcha": {
+    "f": 6300,
+    "file": "p.json"
+  },
+  "potchi": {
+    "f": 6320,
+    "file": "p.json"
+  },
+  "potche": {
+    "f": 6320,
+    "file": "p.json"
+  },
+  "potchya": {
+    "f": 6350,
+    "file": "p.json"
+  },
+  "potsathi": {
+    "f": 6350,
+    "file": "p.json"
+  },
+  "potmule": {
+    "f": 6400,
+    "file": "p.json"
+  },
+  "potvar": {
+    "f": 6300,
+    "file": "p.json"
+  },
+  "potpasun": {
+    "f": 6450,
+    "file": "p.json"
+  },
+  "potkadun": {
+    "f": 6500,
+    "file": "p.json"
+  },
+  "potch": {
+    "f": 6400,
+    "file": "p.json"
+  },
+  "potshi": {
+    "f": 6500,
+    "file": "p.json"
+  },
+  "potbaddal": {
+    "f": 6500,
+    "file": "p.json"
+  },
+  "potsarkha": {
+    "f": 6550,
+    "file": "p.json"
+  },
+  "paay": {
+    "f": 7400,
+    "file": "p.json"
+  },
+  "paayla": {
+    "f": 6600,
+    "file": "p.json"
+  },
+  "paayna": {
+    "f": 6700,
+    "file": "p.json"
+  },
+  "paayt": {
+    "f": 6500,
+    "file": "p.json"
+  },
+  "paayat": {
+    "f": 6550,
+    "file": "p.json"
+  },
+  "paayaat": {
+    "f": 6650,
+    "file": "p.json"
+  },
+  "paaymadhe": {
+    "f": 6450,
+    "file": "p.json"
+  },
+  "paaycha": {
+    "f": 6500,
+    "file": "p.json"
+  },
+  "paaychi": {
+    "f": 6520,
+    "file": "p.json"
+  },
+  "paayche": {
+    "f": 6520,
+    "file": "p.json"
+  },
+  "paaychya": {
+    "f": 6550,
+    "file": "p.json"
+  },
+  "paaysathi": {
+    "f": 6550,
+    "file": "p.json"
+  },
+  "paaymule": {
+    "f": 6600,
+    "file": "p.json"
+  },
+  "paayvar": {
+    "f": 6500,
+    "file": "p.json"
+  },
+  "paaypasun": {
+    "f": 6650,
+    "file": "p.json"
+  },
+  "paaykadun": {
+    "f": 6700,
+    "file": "p.json"
+  },
+  "paaych": {
+    "f": 6600,
+    "file": "p.json"
+  },
+  "paayshi": {
+    "f": 6700,
+    "file": "p.json"
+  },
+  "paaybaddal": {
+    "f": 6700,
+    "file": "p.json"
+  },
+  "paaysarkha": {
+    "f": 6750,
+    "file": "p.json"
+  },
+  "paisa": {
+    "f": 7500,
+    "file": "p.json"
+  },
+  "paisala": {
+    "f": 6700,
+    "file": "p.json"
+  },
+  "paisana": {
+    "f": 6800,
+    "file": "p.json"
+  },
+  "paisat": {
+    "f": 6600,
+    "file": "p.json"
+  },
+  "paisaat": {
+    "f": 6650,
+    "file": "p.json"
+  },
+  "paisaaat": {
+    "f": 6750,
+    "file": "p.json"
+  },
+  "paisamadhe": {
+    "f": 6550,
+    "file": "p.json"
+  },
+  "paisacha": {
+    "f": 6600,
+    "file": "p.json"
+  },
+  "paisachi": {
+    "f": 6620,
+    "file": "p.json"
+  },
+  "paisache": {
+    "f": 6620,
+    "file": "p.json"
+  },
+  "paisachya": {
+    "f": 6650,
+    "file": "p.json"
+  },
+  "paisasathi": {
+    "f": 6650,
+    "file": "p.json"
+  },
+  "paisamule": {
+    "f": 6700,
+    "file": "p.json"
+  },
+  "paisavar": {
+    "f": 6600,
+    "file": "p.json"
+  },
+  "paisapasun": {
+    "f": 6750,
+    "file": "p.json"
+  },
+  "paisakadun": {
+    "f": 6800,
+    "file": "p.json"
+  },
+  "paisach": {
+    "f": 6700,
+    "file": "p.json"
+  },
+  "paisashi": {
+    "f": 6800,
+    "file": "p.json"
+  },
+  "paisabaddal": {
+    "f": 6800,
+    "file": "p.json"
+  },
+  "paisasarkha": {
+    "f": 6850,
+    "file": "p.json"
+  },
+  "pustak": {
+    "f": 7400,
+    "file": "p.json"
+  },
+  "pustakla": {
+    "f": 6600,
+    "file": "p.json"
+  },
+  "pustakna": {
+    "f": 6700,
+    "file": "p.json"
+  },
+  "pustakt": {
+    "f": 6500,
+    "file": "p.json"
+  },
+  "pustakat": {
+    "f": 6550,
+    "file": "p.json"
+  },
+  "pustakaat": {
+    "f": 6650,
+    "file": "p.json"
+  },
+  "pustakmadhe": {
+    "f": 6450,
+    "file": "p.json"
+  },
+  "pustakcha": {
+    "f": 6500,
+    "file": "p.json"
+  },
+  "pustakchi": {
+    "f": 6520,
+    "file": "p.json"
+  },
+  "pustakche": {
+    "f": 6520,
+    "file": "p.json"
+  },
+  "pustakchya": {
+    "f": 6550,
+    "file": "p.json"
+  },
+  "pustaksathi": {
+    "f": 6550,
+    "file": "p.json"
+  },
+  "pustakmule": {
+    "f": 6600,
+    "file": "p.json"
+  },
+  "pustakvar": {
+    "f": 6500,
+    "file": "p.json"
+  },
+  "pustakpasun": {
+    "f": 6650,
+    "file": "p.json"
+  },
+  "pustakkadun": {
+    "f": 6700,
+    "file": "p.json"
+  },
+  "pustakch": {
+    "f": 6600,
+    "file": "p.json"
+  },
+  "pustakshi": {
+    "f": 6700,
+    "file": "p.json"
+  },
+  "pustakbaddal": {
+    "f": 6700,
+    "file": "p.json"
+  },
+  "pustaksarkha": {
+    "f": 6750,
+    "file": "p.json"
+  },
+  "pi": {
+    "f": 7300,
+    "file": "p.json"
+  },
+  "pila": {
+    "f": 6600,
+    "file": "p.json"
+  },
+  "pili": {
+    "f": 6620,
+    "file": "p.json"
+  },
+  "pile": {
+    "f": 6620,
+    "file": "p.json"
+  },
+  "pilo": {
+    "f": 6650,
+    "file": "p.json"
+  },
+  "pilya": {
+    "f": 6700,
+    "file": "p.json"
+  },
+  "pirat": {
+    "f": 6500,
+    "file": "p.json"
+  },
+  "piratana": {
+    "f": 6650,
+    "file": "p.json"
+  },
+  "pinar": {
+    "f": 6550,
+    "file": "p.json"
+  },
+  "pinaar": {
+    "f": 6600,
+    "file": "p.json"
+  },
+  "piaycha": {
+    "f": 6580,
+    "file": "p.json"
+  },
+  "piaychi": {
+    "f": 6600,
+    "file": "p.json"
+  },
+  "piayche": {
+    "f": 6600,
+    "file": "p.json"
+  },
+  "piil": {
+    "f": 6550,
+    "file": "p.json"
+  },
+  "piu": {
+    "f": 6600,
+    "file": "p.json"
+  },
+  "piuy": {
+    "f": 6620,
+    "file": "p.json"
+  },
+  "piun": {
+    "f": 6580,
+    "file": "p.json"
+  },
+  "pioon": {
+    "f": 6700,
+    "file": "p.json"
+  },
+  "piave": {
+    "f": 6700,
+    "file": "p.json"
+  },
+  "pitat": {
+    "f": 6650,
+    "file": "p.json"
+  },
+  "pita": {
+    "f": 6620,
+    "file": "p.json"
+  },
+  "pito": {
+    "f": 6600,
+    "file": "p.json"
+  },
+  "pite": {
+    "f": 6600,
+    "file": "p.json"
+  },
+  "pakad": {
+    "f": 7100,
+    "file": "p.json"
+  },
+  "pakadla": {
+    "f": 6400,
+    "file": "p.json"
+  },
+  "pakadli": {
+    "f": 6420,
+    "file": "p.json"
+  },
+  "pakadle": {
+    "f": 6420,
+    "file": "p.json"
+  },
+  "pakadlo": {
+    "f": 6450,
+    "file": "p.json"
+  },
+  "pakadlya": {
+    "f": 6500,
+    "file": "p.json"
+  },
+  "pakadrat": {
+    "f": 6300,
+    "file": "p.json"
+  },
+  "pakadratana": {
+    "f": 6450,
+    "file": "p.json"
+  },
+  "pakadnar": {
+    "f": 6350,
+    "file": "p.json"
+  },
+  "pakadnaar": {
+    "f": 6400,
+    "file": "p.json"
+  },
+  "pakadaycha": {
+    "f": 6380,
+    "file": "p.json"
+  },
+  "pakadaychi": {
+    "f": 6400,
+    "file": "p.json"
+  },
+  "pakadayche": {
+    "f": 6400,
+    "file": "p.json"
+  },
+  "pakadil": {
+    "f": 6350,
+    "file": "p.json"
+  },
+  "pakadu": {
+    "f": 6400,
+    "file": "p.json"
+  },
+  "pakaduy": {
+    "f": 6420,
+    "file": "p.json"
+  },
+  "pakadun": {
+    "f": 6380,
+    "file": "p.json"
+  },
+  "pakadoon": {
+    "f": 6500,
+    "file": "p.json"
+  },
+  "pakadave": {
+    "f": 6500,
+    "file": "p.json"
+  },
+  "pakadtat": {
+    "f": 6450,
+    "file": "p.json"
+  },
+  "pakadta": {
+    "f": 6420,
+    "file": "p.json"
+  },
+  "pakadto": {
+    "f": 6400,
+    "file": "p.json"
+  },
+  "pakadte": {
+    "f": 6400,
+    "file": "p.json"
+  },
+  "phir": {
+    "f": 7200,
+    "file": "p.json"
+  },
+  "phirla": {
+    "f": 6500,
+    "file": "p.json"
+  },
+  "phirli": {
+    "f": 6520,
+    "file": "p.json"
+  },
+  "phirle": {
+    "f": 6520,
+    "file": "p.json"
+  },
+  "phirlo": {
+    "f": 6550,
+    "file": "p.json"
+  },
+  "phirlya": {
+    "f": 6600,
+    "file": "p.json"
+  },
+  "phirrat": {
+    "f": 6400,
+    "file": "p.json"
+  },
+  "phirratana": {
+    "f": 6550,
+    "file": "p.json"
+  },
+  "phirnar": {
+    "f": 6450,
+    "file": "p.json"
+  },
+  "phirnaar": {
+    "f": 6500,
+    "file": "p.json"
+  },
+  "phiraycha": {
+    "f": 6480,
+    "file": "p.json"
+  },
+  "phiraychi": {
+    "f": 6500,
+    "file": "p.json"
+  },
+  "phirayche": {
+    "f": 6500,
+    "file": "p.json"
+  },
+  "phiril": {
+    "f": 6450,
+    "file": "p.json"
+  },
+  "phiru": {
+    "f": 6500,
+    "file": "p.json"
+  },
+  "phiruy": {
+    "f": 6520,
+    "file": "p.json"
+  },
+  "phirun": {
+    "f": 6480,
+    "file": "p.json"
+  },
+  "phiroon": {
+    "f": 6600,
+    "file": "p.json"
+  },
+  "phirave": {
+    "f": 6600,
+    "file": "p.json"
+  },
+  "phirtat": {
+    "f": 6550,
+    "file": "p.json"
+  },
+  "phirta": {
+    "f": 6520,
+    "file": "p.json"
+  },
+  "phirto": {
+    "f": 6500,
+    "file": "p.json"
+  },
+  "phirte": {
+    "f": 6500,
+    "file": "p.json"
+  },
+  "re": {
+    "f": 9200,
+    "file": "r.json"
+  },
+  "ratri": {
+    "f": 7400,
+    "file": "r.json"
+  },
+  "rasta": {
+    "f": 7400,
+    "file": "r.json"
+  },
+  "rastala": {
+    "f": 6600,
+    "file": "r.json"
+  },
+  "rastana": {
+    "f": 6700,
+    "file": "r.json"
+  },
+  "rastat": {
+    "f": 6500,
+    "file": "r.json"
+  },
+  "rastaat": {
+    "f": 6550,
+    "file": "r.json"
+  },
+  "rastaaat": {
+    "f": 6650,
+    "file": "r.json"
+  },
+  "rastamadhe": {
+    "f": 6450,
+    "file": "r.json"
+  },
+  "rastacha": {
+    "f": 6500,
+    "file": "r.json"
+  },
+  "rastachi": {
+    "f": 6520,
+    "file": "r.json"
+  },
+  "rastache": {
+    "f": 6520,
+    "file": "r.json"
+  },
+  "rastachya": {
+    "f": 6550,
+    "file": "r.json"
+  },
+  "rastasathi": {
+    "f": 6550,
+    "file": "r.json"
+  },
+  "rastamule": {
+    "f": 6600,
+    "file": "r.json"
+  },
+  "rastavar": {
+    "f": 6500,
+    "file": "r.json"
+  },
+  "rastapasun": {
+    "f": 6650,
+    "file": "r.json"
+  },
+  "rastakadun": {
+    "f": 6700,
+    "file": "r.json"
+  },
+  "rastach": {
+    "f": 6600,
+    "file": "r.json"
+  },
+  "rastashi": {
+    "f": 6700,
+    "file": "r.json"
+  },
+  "rastabaddal": {
+    "f": 6700,
+    "file": "r.json"
+  },
+  "rastasarkha": {
+    "f": 6750,
+    "file": "r.json"
+  },
+  "raajya": {
+    "f": 7200,
+    "file": "r.json"
+  },
+  "raajyala": {
+    "f": 6400,
+    "file": "r.json"
+  },
+  "raajyana": {
+    "f": 6500,
+    "file": "r.json"
+  },
+  "raajyat": {
+    "f": 6300,
+    "file": "r.json"
+  },
+  "raajyaat": {
+    "f": 6350,
+    "file": "r.json"
+  },
+  "raajyaaat": {
+    "f": 6450,
+    "file": "r.json"
+  },
+  "raajyamadhe": {
+    "f": 6250,
+    "file": "r.json"
+  },
+  "raajyacha": {
+    "f": 6300,
+    "file": "r.json"
+  },
+  "raajyachi": {
+    "f": 6320,
+    "file": "r.json"
+  },
+  "raajyache": {
+    "f": 6320,
+    "file": "r.json"
+  },
+  "raajyachya": {
+    "f": 6350,
+    "file": "r.json"
+  },
+  "raajyasathi": {
+    "f": 6350,
+    "file": "r.json"
+  },
+  "raajyamule": {
+    "f": 6400,
+    "file": "r.json"
+  },
+  "raajyavar": {
+    "f": 6300,
+    "file": "r.json"
+  },
+  "raajyapasun": {
+    "f": 6450,
+    "file": "r.json"
+  },
+  "raajyakadun": {
+    "f": 6500,
+    "file": "r.json"
+  },
+  "raajyach": {
+    "f": 6400,
+    "file": "r.json"
+  },
+  "raajyashi": {
+    "f": 6500,
+    "file": "r.json"
+  },
+  "raajyabaddal": {
+    "f": 6500,
+    "file": "r.json"
+  },
+  "raajyasarkha": {
+    "f": 6550,
+    "file": "r.json"
+  },
+  "rad": {
+    "f": 7000,
+    "file": "r.json"
+  },
+  "radla": {
+    "f": 6300,
+    "file": "r.json"
+  },
+  "radli": {
+    "f": 6320,
+    "file": "r.json"
+  },
+  "radle": {
+    "f": 6320,
+    "file": "r.json"
+  },
+  "radlo": {
+    "f": 6350,
+    "file": "r.json"
+  },
+  "radlya": {
+    "f": 6400,
+    "file": "r.json"
+  },
+  "radrat": {
+    "f": 6200,
+    "file": "r.json"
+  },
+  "radratana": {
+    "f": 6350,
+    "file": "r.json"
+  },
+  "radnar": {
+    "f": 6250,
+    "file": "r.json"
+  },
+  "radnaar": {
+    "f": 6300,
+    "file": "r.json"
+  },
+  "radaycha": {
+    "f": 6280,
+    "file": "r.json"
+  },
+  "radaychi": {
+    "f": 6300,
+    "file": "r.json"
+  },
+  "radayche": {
+    "f": 6300,
+    "file": "r.json"
+  },
+  "radil": {
+    "f": 6250,
+    "file": "r.json"
+  },
+  "radu": {
+    "f": 6300,
+    "file": "r.json"
+  },
+  "raduy": {
+    "f": 6320,
+    "file": "r.json"
+  },
+  "radun": {
+    "f": 6280,
+    "file": "r.json"
+  },
+  "radoon": {
+    "f": 6400,
+    "file": "r.json"
+  },
+  "radave": {
+    "f": 6400,
+    "file": "r.json"
+  },
+  "radtat": {
+    "f": 6350,
+    "file": "r.json"
+  },
+  "radta": {
+    "f": 6320,
+    "file": "r.json"
+  },
+  "radto": {
+    "f": 6300,
+    "file": "r.json"
+  },
+  "radte": {
+    "f": 6300,
+    "file": "r.json"
+  },
+  "sang": {
+    "f": 9200,
+    "file": "s.json"
+  },
+  "sakali": {
+    "f": 7400,
+    "file": "s.json"
+  },
+  "sandhyakali": {
+    "f": 7200,
+    "file": "s.json"
+  },
+  "samor": {
+    "f": 7300,
+    "file": "s.json"
+  },
+  "sobat": {
+    "f": 7400,
+    "file": "s.json"
+  },
+  "shanti": {
+    "f": 7100,
+    "file": "s.json"
+  },
+  "sukh": {
+    "f": 7300,
+    "file": "s.json"
+  },
+  "samadhan": {
+    "f": 7100,
+    "file": "s.json"
+  },
+  "shakya": {
+    "f": 7300,
+    "file": "s.json"
+  },
+  "sundar": {
+    "f": 7500,
+    "file": "s.json"
+  },
+  "sahaj": {
+    "f": 7300,
+    "file": "s.json"
+  },
+  "saheb": {
+    "f": 7500,
+    "file": "s.json"
+  },
+  "shrimant": {
+    "f": 7200,
+    "file": "s.json"
+  },
+  "shahar": {
+    "f": 7500,
+    "file": "s.json"
+  },
+  "shaharla": {
+    "f": 6700,
+    "file": "s.json"
+  },
+  "shaharna": {
+    "f": 6800,
+    "file": "s.json"
+  },
+  "shahart": {
+    "f": 6600,
+    "file": "s.json"
+  },
+  "shaharat": {
+    "f": 6650,
+    "file": "s.json"
+  },
+  "shaharaat": {
+    "f": 6750,
+    "file": "s.json"
+  },
+  "shaharmadhe": {
+    "f": 6550,
+    "file": "s.json"
+  },
+  "shaharcha": {
+    "f": 6600,
+    "file": "s.json"
+  },
+  "shaharchi": {
+    "f": 6620,
+    "file": "s.json"
+  },
+  "shaharche": {
+    "f": 6620,
+    "file": "s.json"
+  },
+  "shaharchya": {
+    "f": 6650,
+    "file": "s.json"
+  },
+  "shaharsathi": {
+    "f": 6650,
+    "file": "s.json"
+  },
+  "shaharmule": {
+    "f": 6700,
+    "file": "s.json"
+  },
+  "shaharvar": {
+    "f": 6600,
+    "file": "s.json"
+  },
+  "shaharpasun": {
+    "f": 6750,
+    "file": "s.json"
+  },
+  "shaharkadun": {
+    "f": 6800,
+    "file": "s.json"
+  },
+  "shaharch": {
+    "f": 6700,
+    "file": "s.json"
+  },
+  "shaharshi": {
+    "f": 6800,
+    "file": "s.json"
+  },
+  "shaharbaddal": {
+    "f": 6800,
+    "file": "s.json"
+  },
+  "shaharsarkha": {
+    "f": 6850,
+    "file": "s.json"
+  },
+  "shala": {
+    "f": 7500,
+    "file": "s.json"
+  },
+  "shalala": {
+    "f": 6700,
+    "file": "s.json"
+  },
+  "shalana": {
+    "f": 6800,
+    "file": "s.json"
+  },
+  "shalat": {
+    "f": 6600,
+    "file": "s.json"
+  },
+  "shalaat": {
+    "f": 6650,
+    "file": "s.json"
+  },
+  "shalaaat": {
+    "f": 6750,
+    "file": "s.json"
+  },
+  "shalamadhe": {
+    "f": 6550,
+    "file": "s.json"
+  },
+  "shalacha": {
+    "f": 6600,
+    "file": "s.json"
+  },
+  "shalachi": {
+    "f": 6620,
+    "file": "s.json"
+  },
+  "shalache": {
+    "f": 6620,
+    "file": "s.json"
+  },
+  "shalachya": {
+    "f": 6650,
+    "file": "s.json"
+  },
+  "shalasathi": {
+    "f": 6650,
+    "file": "s.json"
+  },
+  "shalamule": {
+    "f": 6700,
+    "file": "s.json"
+  },
+  "shalavar": {
+    "f": 6600,
+    "file": "s.json"
+  },
+  "shalapasun": {
+    "f": 6750,
+    "file": "s.json"
+  },
+  "shalakadun": {
+    "f": 6800,
+    "file": "s.json"
+  },
+  "shalach": {
+    "f": 6700,
+    "file": "s.json"
+  },
+  "shalashi": {
+    "f": 6800,
+    "file": "s.json"
+  },
+  "shalabaddal": {
+    "f": 6800,
+    "file": "s.json"
+  },
+  "shalasarkha": {
+    "f": 6850,
+    "file": "s.json"
+  },
+  "swapna": {
+    "f": 7200,
+    "file": "s.json"
+  },
+  "swapnala": {
+    "f": 6400,
+    "file": "s.json"
+  },
+  "swapnana": {
+    "f": 6500,
+    "file": "s.json"
+  },
+  "swapnat": {
+    "f": 6300,
+    "file": "s.json"
+  },
+  "swapnaat": {
+    "f": 6350,
+    "file": "s.json"
+  },
+  "swapnaaat": {
+    "f": 6450,
+    "file": "s.json"
+  },
+  "swapnamadhe": {
+    "f": 6250,
+    "file": "s.json"
+  },
+  "swapnacha": {
+    "f": 6300,
+    "file": "s.json"
+  },
+  "swapnachi": {
+    "f": 6320,
+    "file": "s.json"
+  },
+  "swapnache": {
+    "f": 6320,
+    "file": "s.json"
+  },
+  "swapnachya": {
+    "f": 6350,
+    "file": "s.json"
+  },
+  "swapnasathi": {
+    "f": 6350,
+    "file": "s.json"
+  },
+  "swapnamule": {
+    "f": 6400,
+    "file": "s.json"
+  },
+  "swapnavar": {
+    "f": 6300,
+    "file": "s.json"
+  },
+  "swapnapasun": {
+    "f": 6450,
+    "file": "s.json"
+  },
+  "swapnakadun": {
+    "f": 6500,
+    "file": "s.json"
+  },
+  "swapnach": {
+    "f": 6400,
+    "file": "s.json"
+  },
+  "swapnashi": {
+    "f": 6500,
+    "file": "s.json"
+  },
+  "swapnabaddal": {
+    "f": 6500,
+    "file": "s.json"
+  },
+  "swapnasarkha": {
+    "f": 6550,
+    "file": "s.json"
+  },
+  "satya": {
+    "f": 7200,
+    "file": "s.json"
+  },
+  "satyala": {
+    "f": 6400,
+    "file": "s.json"
+  },
+  "satyana": {
+    "f": 6500,
+    "file": "s.json"
+  },
+  "satyat": {
+    "f": 6300,
+    "file": "s.json"
+  },
+  "satyaat": {
+    "f": 6350,
+    "file": "s.json"
+  },
+  "satyaaat": {
+    "f": 6450,
+    "file": "s.json"
+  },
+  "satyamadhe": {
+    "f": 6250,
+    "file": "s.json"
+  },
+  "satyacha": {
+    "f": 6300,
+    "file": "s.json"
+  },
+  "satyachi": {
+    "f": 6320,
+    "file": "s.json"
+  },
+  "satyache": {
+    "f": 6320,
+    "file": "s.json"
+  },
+  "satyachya": {
+    "f": 6350,
+    "file": "s.json"
+  },
+  "satyasathi": {
+    "f": 6350,
+    "file": "s.json"
+  },
+  "satyamule": {
+    "f": 6400,
+    "file": "s.json"
+  },
+  "satyavar": {
+    "f": 6300,
+    "file": "s.json"
+  },
+  "satyapasun": {
+    "f": 6450,
+    "file": "s.json"
+  },
+  "satyakadun": {
+    "f": 6500,
+    "file": "s.json"
+  },
+  "satyach": {
+    "f": 6400,
+    "file": "s.json"
+  },
+  "satyashi": {
+    "f": 6500,
+    "file": "s.json"
+  },
+  "satyabaddal": {
+    "f": 6500,
+    "file": "s.json"
+  },
+  "satyasarkha": {
+    "f": 6550,
+    "file": "s.json"
+  },
+  "surya": {
+    "f": 7200,
+    "file": "s.json"
+  },
+  "suryala": {
+    "f": 6400,
+    "file": "s.json"
+  },
+  "suryana": {
+    "f": 6500,
+    "file": "s.json"
+  },
+  "suryat": {
+    "f": 6300,
+    "file": "s.json"
+  },
+  "suryaat": {
+    "f": 6350,
+    "file": "s.json"
+  },
+  "suryaaat": {
+    "f": 6450,
+    "file": "s.json"
+  },
+  "suryamadhe": {
+    "f": 6250,
+    "file": "s.json"
+  },
+  "suryacha": {
+    "f": 6300,
+    "file": "s.json"
+  },
+  "suryachi": {
+    "f": 6320,
+    "file": "s.json"
+  },
+  "suryache": {
+    "f": 6320,
+    "file": "s.json"
+  },
+  "suryachya": {
+    "f": 6350,
+    "file": "s.json"
+  },
+  "suryasathi": {
+    "f": 6350,
+    "file": "s.json"
+  },
+  "suryamule": {
+    "f": 6400,
+    "file": "s.json"
+  },
+  "suryavar": {
+    "f": 6300,
+    "file": "s.json"
+  },
+  "suryapasun": {
+    "f": 6450,
+    "file": "s.json"
+  },
+  "suryakadun": {
+    "f": 6500,
+    "file": "s.json"
+  },
+  "suryach": {
+    "f": 6400,
+    "file": "s.json"
+  },
+  "suryashi": {
+    "f": 6500,
+    "file": "s.json"
+  },
+  "suryabaddal": {
+    "f": 6500,
+    "file": "s.json"
+  },
+  "suryasarkha": {
+    "f": 6550,
+    "file": "s.json"
+  },
+  "samudra": {
+    "f": 7100,
+    "file": "s.json"
+  },
+  "samudrala": {
+    "f": 6300,
+    "file": "s.json"
+  },
+  "samudrana": {
+    "f": 6400,
+    "file": "s.json"
+  },
+  "samudrat": {
+    "f": 6200,
+    "file": "s.json"
+  },
+  "samudraat": {
+    "f": 6250,
+    "file": "s.json"
+  },
+  "samudraaat": {
+    "f": 6350,
+    "file": "s.json"
+  },
+  "samudramadhe": {
+    "f": 6150,
+    "file": "s.json"
+  },
+  "samudracha": {
+    "f": 6200,
+    "file": "s.json"
+  },
+  "samudrachi": {
+    "f": 6220,
+    "file": "s.json"
+  },
+  "samudrache": {
+    "f": 6220,
+    "file": "s.json"
+  },
+  "samudrachya": {
+    "f": 6250,
+    "file": "s.json"
+  },
+  "samudrasathi": {
+    "f": 6250,
+    "file": "s.json"
+  },
+  "samudramule": {
+    "f": 6300,
+    "file": "s.json"
+  },
+  "samudravar": {
+    "f": 6200,
+    "file": "s.json"
+  },
+  "samudrapasun": {
+    "f": 6350,
+    "file": "s.json"
+  },
+  "samudrakadun": {
+    "f": 6400,
+    "file": "s.json"
+  },
+  "samudrach": {
+    "f": 6300,
+    "file": "s.json"
+  },
+  "samudrashi": {
+    "f": 6400,
+    "file": "s.json"
+  },
+  "samudrabaddal": {
+    "f": 6400,
+    "file": "s.json"
+  },
+  "samudrasarkha": {
+    "f": 6450,
+    "file": "s.json"
+  },
+  "samashya": {
+    "f": 7200,
+    "file": "s.json"
+  },
+  "samashyala": {
+    "f": 6400,
+    "file": "s.json"
+  },
+  "samashyana": {
+    "f": 6500,
+    "file": "s.json"
+  },
+  "samashyat": {
+    "f": 6300,
+    "file": "s.json"
+  },
+  "samashyaat": {
+    "f": 6350,
+    "file": "s.json"
+  },
+  "samashyaaat": {
+    "f": 6450,
+    "file": "s.json"
+  },
+  "samashyamadhe": {
+    "f": 6250,
+    "file": "s.json"
+  },
+  "samashyacha": {
+    "f": 6300,
+    "file": "s.json"
+  },
+  "samashyachi": {
+    "f": 6320,
+    "file": "s.json"
+  },
+  "samashyache": {
+    "f": 6320,
+    "file": "s.json"
+  },
+  "samashyachya": {
+    "f": 6350,
+    "file": "s.json"
+  },
+  "samashyasathi": {
+    "f": 6350,
+    "file": "s.json"
+  },
+  "samashyamule": {
+    "f": 6400,
+    "file": "s.json"
+  },
+  "samashyavar": {
+    "f": 6300,
+    "file": "s.json"
+  },
+  "samashyapasun": {
+    "f": 6450,
+    "file": "s.json"
+  },
+  "samashyakadun": {
+    "f": 6500,
+    "file": "s.json"
+  },
+  "samashyach": {
+    "f": 6400,
+    "file": "s.json"
+  },
+  "samashyashi": {
+    "f": 6500,
+    "file": "s.json"
+  },
+  "samashyabaddal": {
+    "f": 6500,
+    "file": "s.json"
+  },
+  "samashyasarkha": {
+    "f": 6550,
+    "file": "s.json"
+  },
+  "sangla": {
+    "f": 7000,
+    "file": "s.json"
+  },
+  "sangli": {
+    "f": 7020,
+    "file": "s.json"
+  },
+  "sangle": {
+    "f": 7020,
+    "file": "s.json"
+  },
+  "sanglo": {
+    "f": 7050,
+    "file": "s.json"
+  },
+  "sanglya": {
+    "f": 7100,
+    "file": "s.json"
+  },
+  "sangrat": {
+    "f": 6900,
+    "file": "s.json"
+  },
+  "sangratana": {
+    "f": 7050,
+    "file": "s.json"
+  },
+  "sangnar": {
+    "f": 6950,
+    "file": "s.json"
+  },
+  "sangnaar": {
+    "f": 7000,
+    "file": "s.json"
+  },
+  "sangaycha": {
+    "f": 6980,
+    "file": "s.json"
+  },
+  "sangaychi": {
+    "f": 7000,
+    "file": "s.json"
+  },
+  "sangayche": {
+    "f": 7000,
+    "file": "s.json"
+  },
+  "sangil": {
+    "f": 6950,
+    "file": "s.json"
+  },
+  "sangu": {
+    "f": 7000,
+    "file": "s.json"
+  },
+  "sanguy": {
+    "f": 7020,
+    "file": "s.json"
+  },
+  "sangun": {
+    "f": 6980,
+    "file": "s.json"
+  },
+  "sangoon": {
+    "f": 7100,
+    "file": "s.json"
+  },
+  "sangave": {
+    "f": 7100,
+    "file": "s.json"
+  },
+  "sangtat": {
+    "f": 7050,
+    "file": "s.json"
+  },
+  "sangta": {
+    "f": 7020,
+    "file": "s.json"
+  },
+  "sangto": {
+    "f": 7000,
+    "file": "s.json"
+  },
+  "sangte": {
+    "f": 7000,
+    "file": "s.json"
+  },
+  "samaj": {
+    "f": 7300,
+    "file": "s.json"
+  },
+  "samajla": {
+    "f": 6600,
+    "file": "s.json"
+  },
+  "samajli": {
+    "f": 6620,
+    "file": "s.json"
+  },
+  "samajle": {
+    "f": 6620,
+    "file": "s.json"
+  },
+  "samajlo": {
+    "f": 6650,
+    "file": "s.json"
+  },
+  "samajlya": {
+    "f": 6700,
+    "file": "s.json"
+  },
+  "samajrat": {
+    "f": 6500,
+    "file": "s.json"
+  },
+  "samajratana": {
+    "f": 6650,
+    "file": "s.json"
+  },
+  "samajnar": {
+    "f": 6550,
+    "file": "s.json"
+  },
+  "samajnaar": {
+    "f": 6600,
+    "file": "s.json"
+  },
+  "samajaycha": {
+    "f": 6580,
+    "file": "s.json"
+  },
+  "samajaychi": {
+    "f": 6600,
+    "file": "s.json"
+  },
+  "samajayche": {
+    "f": 6600,
+    "file": "s.json"
+  },
+  "samajil": {
+    "f": 6550,
+    "file": "s.json"
+  },
+  "samaju": {
+    "f": 6600,
+    "file": "s.json"
+  },
+  "samajuy": {
+    "f": 6620,
+    "file": "s.json"
+  },
+  "samajun": {
+    "f": 6580,
+    "file": "s.json"
+  },
+  "samajoon": {
+    "f": 6700,
+    "file": "s.json"
+  },
+  "samajave": {
+    "f": 6700,
+    "file": "s.json"
+  },
+  "samajtat": {
+    "f": 6650,
+    "file": "s.json"
+  },
+  "samajta": {
+    "f": 6620,
+    "file": "s.json"
+  },
+  "samajto": {
+    "f": 6600,
+    "file": "s.json"
+  },
+  "samajte": {
+    "f": 6600,
+    "file": "s.json"
+  },
+  "shik": {
+    "f": 7200,
+    "file": "s.json"
+  },
+  "shikla": {
+    "f": 6500,
+    "file": "s.json"
+  },
+  "shikli": {
+    "f": 6520,
+    "file": "s.json"
+  },
+  "shikle": {
+    "f": 6520,
+    "file": "s.json"
+  },
+  "shiklo": {
+    "f": 6550,
+    "file": "s.json"
+  },
+  "shiklya": {
+    "f": 6600,
+    "file": "s.json"
+  },
+  "shikrat": {
+    "f": 6400,
+    "file": "s.json"
+  },
+  "shikratana": {
+    "f": 6550,
+    "file": "s.json"
+  },
+  "shiknar": {
+    "f": 6450,
+    "file": "s.json"
+  },
+  "shiknaar": {
+    "f": 6500,
+    "file": "s.json"
+  },
+  "shikaycha": {
+    "f": 6480,
+    "file": "s.json"
+  },
+  "shikaychi": {
+    "f": 6500,
+    "file": "s.json"
+  },
+  "shikayche": {
+    "f": 6500,
+    "file": "s.json"
+  },
+  "shikil": {
+    "f": 6450,
+    "file": "s.json"
+  },
+  "shiku": {
+    "f": 6500,
+    "file": "s.json"
+  },
+  "shikuy": {
+    "f": 6520,
+    "file": "s.json"
+  },
+  "shikun": {
+    "f": 6480,
+    "file": "s.json"
+  },
+  "shikoon": {
+    "f": 6600,
+    "file": "s.json"
+  },
+  "shikave": {
+    "f": 6600,
+    "file": "s.json"
+  },
+  "shiktat": {
+    "f": 6550,
+    "file": "s.json"
+  },
+  "shikta": {
+    "f": 6520,
+    "file": "s.json"
+  },
+  "shikto": {
+    "f": 6500,
+    "file": "s.json"
+  },
+  "shikte": {
+    "f": 6500,
+    "file": "s.json"
+  },
+  "sod": {
+    "f": 7200,
+    "file": "s.json"
+  },
+  "sodla": {
+    "f": 6500,
+    "file": "s.json"
+  },
+  "sodli": {
+    "f": 6520,
+    "file": "s.json"
+  },
+  "sodle": {
+    "f": 6520,
+    "file": "s.json"
+  },
+  "sodlo": {
+    "f": 6550,
+    "file": "s.json"
+  },
+  "sodlya": {
+    "f": 6600,
+    "file": "s.json"
+  },
+  "sodrat": {
+    "f": 6400,
+    "file": "s.json"
+  },
+  "sodratana": {
+    "f": 6550,
+    "file": "s.json"
+  },
+  "sodnar": {
+    "f": 6450,
+    "file": "s.json"
+  },
+  "sodnaar": {
+    "f": 6500,
+    "file": "s.json"
+  },
+  "sodaycha": {
+    "f": 6480,
+    "file": "s.json"
+  },
+  "sodaychi": {
+    "f": 6500,
+    "file": "s.json"
+  },
+  "sodayche": {
+    "f": 6500,
+    "file": "s.json"
+  },
+  "sodil": {
+    "f": 6450,
+    "file": "s.json"
+  },
+  "sodu": {
+    "f": 6500,
+    "file": "s.json"
+  },
+  "soduy": {
+    "f": 6520,
+    "file": "s.json"
+  },
+  "sodun": {
+    "f": 6480,
+    "file": "s.json"
+  },
+  "sodoon": {
+    "f": 6600,
+    "file": "s.json"
+  },
+  "sodave": {
+    "f": 6600,
+    "file": "s.json"
+  },
+  "sodtat": {
+    "f": 6550,
+    "file": "s.json"
+  },
+  "sodta": {
+    "f": 6520,
+    "file": "s.json"
+  },
+  "sodto": {
+    "f": 6500,
+    "file": "s.json"
+  },
+  "sodte": {
+    "f": 6500,
+    "file": "s.json"
+  },
+  "shodh": {
+    "f": 7200,
+    "file": "s.json"
+  },
+  "shodhla": {
+    "f": 6500,
+    "file": "s.json"
+  },
+  "shodhli": {
+    "f": 6520,
+    "file": "s.json"
+  },
+  "shodhle": {
+    "f": 6520,
+    "file": "s.json"
+  },
+  "shodhlo": {
+    "f": 6550,
+    "file": "s.json"
+  },
+  "shodhlya": {
+    "f": 6600,
+    "file": "s.json"
+  },
+  "shodhrat": {
+    "f": 6400,
+    "file": "s.json"
+  },
+  "shodhratana": {
+    "f": 6550,
+    "file": "s.json"
+  },
+  "shodhnar": {
+    "f": 6450,
+    "file": "s.json"
+  },
+  "shodhnaar": {
+    "f": 6500,
+    "file": "s.json"
+  },
+  "shodhaycha": {
+    "f": 6480,
+    "file": "s.json"
+  },
+  "shodhaychi": {
+    "f": 6500,
+    "file": "s.json"
+  },
+  "shodhayche": {
+    "f": 6500,
+    "file": "s.json"
+  },
+  "shodhil": {
+    "f": 6450,
+    "file": "s.json"
+  },
+  "shodhu": {
+    "f": 6500,
+    "file": "s.json"
+  },
+  "shodhuy": {
+    "f": 6520,
+    "file": "s.json"
+  },
+  "shodhun": {
+    "f": 6480,
+    "file": "s.json"
+  },
+  "shodhoon": {
+    "f": 6600,
+    "file": "s.json"
+  },
+  "shodhave": {
+    "f": 6600,
+    "file": "s.json"
+  },
+  "shodhtat": {
+    "f": 6550,
+    "file": "s.json"
+  },
+  "shodhta": {
+    "f": 6520,
+    "file": "s.json"
+  },
+  "shodhto": {
+    "f": 6500,
+    "file": "s.json"
+  },
+  "shodhte": {
+    "f": 6500,
+    "file": "s.json"
+  },
+  "suru": {
+    "f": 7300,
+    "file": "s.json"
+  },
+  "surula": {
+    "f": 6600,
+    "file": "s.json"
+  },
+  "suruli": {
+    "f": 6620,
+    "file": "s.json"
+  },
+  "surule": {
+    "f": 6620,
+    "file": "s.json"
+  },
+  "surulo": {
+    "f": 6650,
+    "file": "s.json"
+  },
+  "surulya": {
+    "f": 6700,
+    "file": "s.json"
+  },
+  "sururat": {
+    "f": 6500,
+    "file": "s.json"
+  },
+  "sururatana": {
+    "f": 6650,
+    "file": "s.json"
+  },
+  "surunar": {
+    "f": 6550,
+    "file": "s.json"
+  },
+  "surunaar": {
+    "f": 6600,
+    "file": "s.json"
+  },
+  "suruaycha": {
+    "f": 6580,
+    "file": "s.json"
+  },
+  "suruaychi": {
+    "f": 6600,
+    "file": "s.json"
+  },
+  "suruayche": {
+    "f": 6600,
+    "file": "s.json"
+  },
+  "suruil": {
+    "f": 6550,
+    "file": "s.json"
+  },
+  "suruu": {
+    "f": 6600,
+    "file": "s.json"
+  },
+  "suruuy": {
+    "f": 6620,
+    "file": "s.json"
+  },
+  "suruun": {
+    "f": 6580,
+    "file": "s.json"
+  },
+  "suruoon": {
+    "f": 6700,
+    "file": "s.json"
+  },
+  "suruave": {
+    "f": 6700,
+    "file": "s.json"
+  },
+  "surutat": {
+    "f": 6650,
+    "file": "s.json"
+  },
+  "suruta": {
+    "f": 6620,
+    "file": "s.json"
+  },
+  "suruto": {
+    "f": 6600,
+    "file": "s.json"
+  },
+  "surute": {
+    "f": 6600,
+    "file": "s.json"
+  },
+  "to": {
+    "f": 9200,
+    "file": "t.json"
+  },
+  "ti": {
+    "f": 9100,
+    "file": "t.json"
+  },
+  "te": {
+    "f": 9050,
+    "file": "t.json"
+  },
+  "tya": {
+    "f": 9000,
+    "file": "t.json"
+  },
+  "taai": {
+    "f": 9300,
+    "file": "t.json"
+  },
+  "tumhi": {
+    "f": 7700,
+    "file": "t.json"
+  },
+  "tujha": {
+    "f": 7700,
+    "file": "t.json"
+  },
+  "tujhi": {
+    "f": 7650,
+    "file": "t.json"
+  },
+  "tujhe": {
+    "f": 7600,
+    "file": "t.json"
+  },
+  "tumcha": {
+    "f": 7400,
+    "file": "t.json"
+  },
+  "tula": {
+    "f": 8400,
+    "file": "t.json"
+  },
+  "tyala": {
+    "f": 8300,
+    "file": "t.json"
+  },
+  "tila": {
+    "f": 8200,
+    "file": "t.json"
+  },
+  "tumha": {
+    "f": 7400,
+    "file": "t.json"
+  },
+  "tar": {
+    "f": 8900,
+    "file": "t.json"
+  },
+  "thev": {
+    "f": 7300,
+    "file": "t.json"
+  },
+  "thevla": {
+    "f": 6600,
+    "file": "t.json"
+  },
+  "thevli": {
+    "f": 6620,
+    "file": "t.json"
+  },
+  "thevle": {
+    "f": 6620,
+    "file": "t.json"
+  },
+  "thevlo": {
+    "f": 6650,
+    "file": "t.json"
+  },
+  "thevlya": {
+    "f": 6700,
+    "file": "t.json"
+  },
+  "thevrat": {
+    "f": 6500,
+    "file": "t.json"
+  },
+  "thevratana": {
+    "f": 6650,
+    "file": "t.json"
+  },
+  "thevnar": {
+    "f": 6550,
+    "file": "t.json"
+  },
+  "thevnaar": {
+    "f": 6600,
+    "file": "t.json"
+  },
+  "thevaycha": {
+    "f": 6580,
+    "file": "t.json"
+  },
+  "thevaychi": {
+    "f": 6600,
+    "file": "t.json"
+  },
+  "thevayche": {
+    "f": 6600,
+    "file": "t.json"
+  },
+  "thevil": {
+    "f": 6550,
+    "file": "t.json"
+  },
+  "thevu": {
+    "f": 6600,
+    "file": "t.json"
+  },
+  "thevuy": {
+    "f": 6620,
+    "file": "t.json"
+  },
+  "thevun": {
+    "f": 6580,
+    "file": "t.json"
+  },
+  "thevoon": {
+    "f": 6700,
+    "file": "t.json"
+  },
+  "thevave": {
+    "f": 6700,
+    "file": "t.json"
+  },
+  "thevtat": {
+    "f": 6650,
+    "file": "t.json"
+  },
+  "thevta": {
+    "f": 6620,
+    "file": "t.json"
+  },
+  "thevto": {
+    "f": 6600,
+    "file": "t.json"
+  },
+  "thevte": {
+    "f": 6600,
+    "file": "t.json"
+  },
+  "thamb": {
+    "f": 7200,
+    "file": "t.json"
+  },
+  "thambla": {
+    "f": 6500,
+    "file": "t.json"
+  },
+  "thambli": {
+    "f": 6520,
+    "file": "t.json"
+  },
+  "thamble": {
+    "f": 6520,
+    "file": "t.json"
+  },
+  "thamblo": {
+    "f": 6550,
+    "file": "t.json"
+  },
+  "thamblya": {
+    "f": 6600,
+    "file": "t.json"
+  },
+  "thambrat": {
+    "f": 6400,
+    "file": "t.json"
+  },
+  "thambratana": {
+    "f": 6550,
+    "file": "t.json"
+  },
+  "thambnar": {
+    "f": 6450,
+    "file": "t.json"
+  },
+  "thambnaar": {
+    "f": 6500,
+    "file": "t.json"
+  },
+  "thambaycha": {
+    "f": 6480,
+    "file": "t.json"
+  },
+  "thambaychi": {
+    "f": 6500,
+    "file": "t.json"
+  },
+  "thambayche": {
+    "f": 6500,
+    "file": "t.json"
+  },
+  "thambil": {
+    "f": 6450,
+    "file": "t.json"
+  },
+  "thambu": {
+    "f": 6500,
+    "file": "t.json"
+  },
+  "thambuy": {
+    "f": 6520,
+    "file": "t.json"
+  },
+  "thambun": {
+    "f": 6480,
+    "file": "t.json"
+  },
+  "thamboon": {
+    "f": 6600,
+    "file": "t.json"
+  },
+  "thambave": {
+    "f": 6600,
+    "file": "t.json"
+  },
+  "thambtat": {
+    "f": 6550,
+    "file": "t.json"
+  },
+  "thambta": {
+    "f": 6520,
+    "file": "t.json"
+  },
+  "thambto": {
+    "f": 6500,
+    "file": "t.json"
+  },
+  "thambte": {
+    "f": 6500,
+    "file": "t.json"
+  },
+  "udya": {
+    "f": 9300,
+    "file": "u.json"
+  },
+  "uttar": {
+    "f": 7300,
+    "file": "u.json"
+  },
+  "uttarla": {
+    "f": 6500,
+    "file": "u.json"
+  },
+  "uttarna": {
+    "f": 6600,
+    "file": "u.json"
+  },
+  "uttart": {
+    "f": 6400,
+    "file": "u.json"
+  },
+  "uttarat": {
+    "f": 6450,
+    "file": "u.json"
+  },
+  "uttaraat": {
+    "f": 6550,
+    "file": "u.json"
+  },
+  "uttarmadhe": {
+    "f": 6350,
+    "file": "u.json"
+  },
+  "uttarcha": {
+    "f": 6400,
+    "file": "u.json"
+  },
+  "uttarchi": {
+    "f": 6420,
+    "file": "u.json"
+  },
+  "uttarche": {
+    "f": 6420,
+    "file": "u.json"
+  },
+  "uttarchya": {
+    "f": 6450,
+    "file": "u.json"
+  },
+  "uttarsathi": {
+    "f": 6450,
+    "file": "u.json"
+  },
+  "uttarmule": {
+    "f": 6500,
+    "file": "u.json"
+  },
+  "uttarvar": {
+    "f": 6400,
+    "file": "u.json"
+  },
+  "uttarpasun": {
+    "f": 6550,
+    "file": "u.json"
+  },
+  "uttarkadun": {
+    "f": 6600,
+    "file": "u.json"
+  },
+  "uttarch": {
+    "f": 6500,
+    "file": "u.json"
+  },
+  "uttarshi": {
+    "f": 6600,
+    "file": "u.json"
+  },
+  "uttarbaddal": {
+    "f": 6600,
+    "file": "u.json"
+  },
+  "uttarsarkha": {
+    "f": 6650,
+    "file": "u.json"
+  },
+  "un": {
+    "f": 7200,
+    "file": "u.json"
+  },
+  "unla": {
+    "f": 6400,
+    "file": "u.json"
+  },
+  "unna": {
+    "f": 6500,
+    "file": "u.json"
+  },
+  "unt": {
+    "f": 6300,
+    "file": "u.json"
+  },
+  "unat": {
+    "f": 6350,
+    "file": "u.json"
+  },
+  "unaat": {
+    "f": 6450,
+    "file": "u.json"
+  },
+  "unmadhe": {
+    "f": 6250,
+    "file": "u.json"
+  },
+  "uncha": {
+    "f": 6300,
+    "file": "u.json"
+  },
+  "unchi": {
+    "f": 6320,
+    "file": "u.json"
+  },
+  "unche": {
+    "f": 6320,
+    "file": "u.json"
+  },
+  "unchya": {
+    "f": 6350,
+    "file": "u.json"
+  },
+  "unsathi": {
+    "f": 6350,
+    "file": "u.json"
+  },
+  "unmule": {
+    "f": 6400,
+    "file": "u.json"
+  },
+  "unvar": {
+    "f": 6300,
+    "file": "u.json"
+  },
+  "unpasun": {
+    "f": 6450,
+    "file": "u.json"
+  },
+  "unkadun": {
+    "f": 6500,
+    "file": "u.json"
+  },
+  "unch": {
+    "f": 6400,
+    "file": "u.json"
+  },
+  "unshi": {
+    "f": 6500,
+    "file": "u.json"
+  },
+  "unbaddal": {
+    "f": 6500,
+    "file": "u.json"
+  },
+  "unsarkha": {
+    "f": 6550,
+    "file": "u.json"
+  },
+  "uth": {
+    "f": 7100,
+    "file": "u.json"
+  },
+  "uthla": {
+    "f": 6400,
+    "file": "u.json"
+  },
+  "uthli": {
+    "f": 6420,
+    "file": "u.json"
+  },
+  "uthle": {
+    "f": 6420,
+    "file": "u.json"
+  },
+  "uthlo": {
+    "f": 6450,
+    "file": "u.json"
+  },
+  "uthlya": {
+    "f": 6500,
+    "file": "u.json"
+  },
+  "uthrat": {
+    "f": 6300,
+    "file": "u.json"
+  },
+  "uthratana": {
+    "f": 6450,
+    "file": "u.json"
+  },
+  "uthnar": {
+    "f": 6350,
+    "file": "u.json"
+  },
+  "uthnaar": {
+    "f": 6400,
+    "file": "u.json"
+  },
+  "uthaycha": {
+    "f": 6380,
+    "file": "u.json"
+  },
+  "uthaychi": {
+    "f": 6400,
+    "file": "u.json"
+  },
+  "uthayche": {
+    "f": 6400,
+    "file": "u.json"
+  },
+  "uthil": {
+    "f": 6350,
+    "file": "u.json"
+  },
+  "uthu": {
+    "f": 6400,
+    "file": "u.json"
+  },
+  "uthuy": {
+    "f": 6420,
+    "file": "u.json"
+  },
+  "uthun": {
+    "f": 6380,
+    "file": "u.json"
+  },
+  "uthoon": {
+    "f": 6500,
+    "file": "u.json"
+  },
+  "uthave": {
+    "f": 6500,
+    "file": "u.json"
+  },
+  "uthtat": {
+    "f": 6450,
+    "file": "u.json"
+  },
+  "uthta": {
+    "f": 6420,
+    "file": "u.json"
+  },
+  "uthto": {
+    "f": 6400,
+    "file": "u.json"
+  },
+  "uthte": {
+    "f": 6400,
+    "file": "u.json"
+  },
+  "vel": {
+    "f": 7900,
+    "file": "v.json"
+  },
+  "vella": {
+    "f": 7100,
+    "file": "v.json"
+  },
+  "velna": {
+    "f": 7200,
+    "file": "v.json"
+  },
+  "velt": {
+    "f": 7000,
+    "file": "v.json"
+  },
+  "velat": {
+    "f": 7050,
+    "file": "v.json"
+  },
+  "velaat": {
+    "f": 7150,
+    "file": "v.json"
+  },
+  "velmadhe": {
+    "f": 6950,
+    "file": "v.json"
+  },
+  "velcha": {
+    "f": 7000,
+    "file": "v.json"
+  },
+  "velchi": {
+    "f": 7020,
+    "file": "v.json"
+  },
+  "velche": {
+    "f": 7020,
+    "file": "v.json"
+  },
+  "velchya": {
+    "f": 7050,
+    "file": "v.json"
+  },
+  "velsathi": {
+    "f": 7050,
+    "file": "v.json"
+  },
+  "velmule": {
+    "f": 7100,
+    "file": "v.json"
+  },
+  "velvar": {
+    "f": 7000,
+    "file": "v.json"
+  },
+  "velpasun": {
+    "f": 7150,
+    "file": "v.json"
+  },
+  "velkadun": {
+    "f": 7200,
+    "file": "v.json"
+  },
+  "velch": {
+    "f": 7100,
+    "file": "v.json"
+  },
+  "velshi": {
+    "f": 7200,
+    "file": "v.json"
+  },
+  "velbaddal": {
+    "f": 7200,
+    "file": "v.json"
+  },
+  "velsarkha": {
+    "f": 7250,
+    "file": "v.json"
+  },
+  "vadi": {
+    "f": 7000,
+    "file": "v.json"
+  },
+  "vadila": {
+    "f": 6200,
+    "file": "v.json"
+  },
+  "vadina": {
+    "f": 6300,
+    "file": "v.json"
+  },
+  "vadit": {
+    "f": 6100,
+    "file": "v.json"
+  },
+  "vadiat": {
+    "f": 6150,
+    "file": "v.json"
+  },
+  "vadiaat": {
+    "f": 6250,
+    "file": "v.json"
+  },
+  "vadimadhe": {
+    "f": 6050,
+    "file": "v.json"
+  },
+  "vadicha": {
+    "f": 6100,
+    "file": "v.json"
+  },
+  "vadichi": {
+    "f": 6120,
+    "file": "v.json"
+  },
+  "vadiche": {
+    "f": 6120,
+    "file": "v.json"
+  },
+  "vadichya": {
+    "f": 6150,
+    "file": "v.json"
+  },
+  "vadisathi": {
+    "f": 6150,
+    "file": "v.json"
+  },
+  "vadimule": {
+    "f": 6200,
+    "file": "v.json"
+  },
+  "vadivar": {
+    "f": 6100,
+    "file": "v.json"
+  },
+  "vadipasun": {
+    "f": 6250,
+    "file": "v.json"
+  },
+  "vadikadun": {
+    "f": 6300,
+    "file": "v.json"
+  },
+  "vadich": {
+    "f": 6200,
+    "file": "v.json"
+  },
+  "vadishi": {
+    "f": 6300,
+    "file": "v.json"
+  },
+  "vadibaddal": {
+    "f": 6300,
+    "file": "v.json"
+  },
+  "vadisarkha": {
+    "f": 6350,
+    "file": "v.json"
+  },
+  "vach": {
+    "f": 7100,
+    "file": "v.json"
+  },
+  "vachla": {
+    "f": 6400,
+    "file": "v.json"
+  },
+  "vachli": {
+    "f": 6420,
+    "file": "v.json"
+  },
+  "vachle": {
+    "f": 6420,
+    "file": "v.json"
+  },
+  "vachlo": {
+    "f": 6450,
+    "file": "v.json"
+  },
+  "vachlya": {
+    "f": 6500,
+    "file": "v.json"
+  },
+  "vachrat": {
+    "f": 6300,
+    "file": "v.json"
+  },
+  "vachratana": {
+    "f": 6450,
+    "file": "v.json"
+  },
+  "vachnar": {
+    "f": 6350,
+    "file": "v.json"
+  },
+  "vachnaar": {
+    "f": 6400,
+    "file": "v.json"
+  },
+  "vachaycha": {
+    "f": 6380,
+    "file": "v.json"
+  },
+  "vachaychi": {
+    "f": 6400,
+    "file": "v.json"
+  },
+  "vachayche": {
+    "f": 6400,
+    "file": "v.json"
+  },
+  "vachil": {
+    "f": 6350,
+    "file": "v.json"
+  },
+  "vachu": {
+    "f": 6400,
+    "file": "v.json"
+  },
+  "vachuy": {
+    "f": 6420,
+    "file": "v.json"
+  },
+  "vachun": {
+    "f": 6380,
+    "file": "v.json"
+  },
+  "vachoon": {
+    "f": 6500,
+    "file": "v.json"
+  },
+  "vachave": {
+    "f": 6500,
+    "file": "v.json"
+  },
+  "vachtat": {
+    "f": 6450,
+    "file": "v.json"
+  },
+  "vachta": {
+    "f": 6420,
+    "file": "v.json"
+  },
+  "vachto": {
+    "f": 6400,
+    "file": "v.json"
+  },
+  "vachte": {
+    "f": 6400,
+    "file": "v.json"
+  },
+  "vichar": {
+    "f": 7400,
+    "file": "v.json"
+  },
+  "vicharla": {
+    "f": 6700,
+    "file": "v.json"
+  },
+  "vicharli": {
+    "f": 6720,
+    "file": "v.json"
+  },
+  "vicharle": {
+    "f": 6720,
+    "file": "v.json"
+  },
+  "vicharlo": {
+    "f": 6750,
+    "file": "v.json"
+  },
+  "vicharlya": {
+    "f": 6800,
+    "file": "v.json"
+  },
+  "vicharrat": {
+    "f": 6600,
+    "file": "v.json"
+  },
+  "vicharratana": {
+    "f": 6750,
+    "file": "v.json"
+  },
+  "vicharnar": {
+    "f": 6650,
+    "file": "v.json"
+  },
+  "vicharnaar": {
+    "f": 6700,
+    "file": "v.json"
+  },
+  "vicharaycha": {
+    "f": 6680,
+    "file": "v.json"
+  },
+  "vicharaychi": {
+    "f": 6700,
+    "file": "v.json"
+  },
+  "vicharayche": {
+    "f": 6700,
+    "file": "v.json"
+  },
+  "vicharil": {
+    "f": 6650,
+    "file": "v.json"
+  },
+  "vicharu": {
+    "f": 6700,
+    "file": "v.json"
+  },
+  "vicharuy": {
+    "f": 6720,
+    "file": "v.json"
+  },
+  "vicharun": {
+    "f": 6680,
+    "file": "v.json"
+  },
+  "vicharoon": {
+    "f": 6800,
+    "file": "v.json"
+  },
+  "vicharave": {
+    "f": 6800,
+    "file": "v.json"
+  },
+  "vichartat": {
+    "f": 6750,
+    "file": "v.json"
+  },
+  "vicharta": {
+    "f": 6720,
+    "file": "v.json"
+  },
+  "vicharto": {
+    "f": 6700,
+    "file": "v.json"
+  },
+  "vicharte": {
+    "f": 6700,
+    "file": "v.json"
+  },
+  "visar": {
+    "f": 7100,
+    "file": "v.json"
+  },
+  "visarla": {
+    "f": 6400,
+    "file": "v.json"
+  },
+  "visarli": {
+    "f": 6420,
+    "file": "v.json"
+  },
+  "visarle": {
+    "f": 6420,
+    "file": "v.json"
+  },
+  "visarlo": {
+    "f": 6450,
+    "file": "v.json"
+  },
+  "visarlya": {
+    "f": 6500,
+    "file": "v.json"
+  },
+  "visarrat": {
+    "f": 6300,
+    "file": "v.json"
+  },
+  "visarratana": {
+    "f": 6450,
+    "file": "v.json"
+  },
+  "visarnar": {
+    "f": 6350,
+    "file": "v.json"
+  },
+  "visarnaar": {
+    "f": 6400,
+    "file": "v.json"
+  },
+  "visaraycha": {
+    "f": 6380,
+    "file": "v.json"
+  },
+  "visaraychi": {
+    "f": 6400,
+    "file": "v.json"
+  },
+  "visarayche": {
+    "f": 6400,
+    "file": "v.json"
+  },
+  "visaril": {
+    "f": 6350,
+    "file": "v.json"
+  },
+  "visaru": {
+    "f": 6400,
+    "file": "v.json"
+  },
+  "visaruy": {
+    "f": 6420,
+    "file": "v.json"
+  },
+  "visarun": {
+    "f": 6380,
+    "file": "v.json"
+  },
+  "visaroon": {
+    "f": 6500,
+    "file": "v.json"
+  },
+  "visarave": {
+    "f": 6500,
+    "file": "v.json"
+  },
+  "visartat": {
+    "f": 6450,
+    "file": "v.json"
+  },
+  "visarta": {
+    "f": 6420,
+    "file": "v.json"
+  },
+  "visarto": {
+    "f": 6400,
+    "file": "v.json"
+  },
+  "visarte": {
+    "f": 6400,
+    "file": "v.json"
+  },
+  "vadh": {
+    "f": 7100,
+    "file": "v.json"
+  },
+  "vadhla": {
+    "f": 6400,
+    "file": "v.json"
+  },
+  "vadhli": {
+    "f": 6420,
+    "file": "v.json"
+  },
+  "vadhle": {
+    "f": 6420,
+    "file": "v.json"
+  },
+  "vadhlo": {
+    "f": 6450,
+    "file": "v.json"
+  },
+  "vadhlya": {
+    "f": 6500,
+    "file": "v.json"
+  },
+  "vadhrat": {
+    "f": 6300,
+    "file": "v.json"
+  },
+  "vadhratana": {
+    "f": 6450,
+    "file": "v.json"
+  },
+  "vadhnar": {
+    "f": 6350,
+    "file": "v.json"
+  },
+  "vadhnaar": {
+    "f": 6400,
+    "file": "v.json"
+  },
+  "vadhaycha": {
+    "f": 6380,
+    "file": "v.json"
+  },
+  "vadhaychi": {
+    "f": 6400,
+    "file": "v.json"
+  },
+  "vadhayche": {
+    "f": 6400,
+    "file": "v.json"
+  },
+  "vadhil": {
+    "f": 6350,
+    "file": "v.json"
+  },
+  "vadhu": {
+    "f": 6400,
+    "file": "v.json"
+  },
+  "vadhuy": {
+    "f": 6420,
+    "file": "v.json"
+  },
+  "vadhun": {
+    "f": 6380,
+    "file": "v.json"
+  },
+  "vadhoon": {
+    "f": 6500,
+    "file": "v.json"
+  },
+  "vadhave": {
+    "f": 6500,
+    "file": "v.json"
+  },
+  "vadhtat": {
+    "f": 6450,
+    "file": "v.json"
+  },
+  "vadhta": {
+    "f": 6420,
+    "file": "v.json"
+  },
+  "vadhto": {
+    "f": 6400,
+    "file": "v.json"
+  },
+  "vadhte": {
+    "f": 6400,
+    "file": "v.json"
+  },
+  "war": {
+    "f": 7500,
+    "file": "w.json"
+  },
+  "ware": {
+    "f": 7100,
+    "file": "w.json"
+  },
+  "warela": {
+    "f": 6300,
+    "file": "w.json"
+  },
+  "warena": {
+    "f": 6400,
+    "file": "w.json"
+  },
+  "waret": {
+    "f": 6200,
+    "file": "w.json"
+  },
+  "wareat": {
+    "f": 6250,
+    "file": "w.json"
+  },
+  "wareaat": {
+    "f": 6350,
+    "file": "w.json"
+  },
+  "waremadhe": {
+    "f": 6150,
+    "file": "w.json"
+  },
+  "warecha": {
+    "f": 6200,
+    "file": "w.json"
+  },
+  "warechi": {
+    "f": 6220,
+    "file": "w.json"
+  },
+  "wareche": {
+    "f": 6220,
+    "file": "w.json"
+  },
+  "warechya": {
+    "f": 6250,
+    "file": "w.json"
+  },
+  "waresathi": {
+    "f": 6250,
+    "file": "w.json"
+  },
+  "waremule": {
+    "f": 6300,
+    "file": "w.json"
+  },
+  "warevar": {
+    "f": 6200,
+    "file": "w.json"
+  },
+  "warepasun": {
+    "f": 6350,
+    "file": "w.json"
+  },
+  "warekadun": {
+    "f": 6400,
+    "file": "w.json"
+  },
+  "warech": {
+    "f": 6300,
+    "file": "w.json"
+  },
+  "wareshi": {
+    "f": 6400,
+    "file": "w.json"
+  },
+  "warebaddal": {
+    "f": 6400,
+    "file": "w.json"
+  },
+  "waresarkha": {
+    "f": 6450,
+    "file": "w.json"
+  },
+  "yash": {
+    "f": 7200,
+    "file": "y.json"
+  },
+  "ye": {
+    "f": 7800,
+    "file": "y.json"
+  },
+  "yela": {
+    "f": 7100,
+    "file": "y.json"
+  },
+  "yeli": {
+    "f": 7120,
+    "file": "y.json"
+  },
+  "yele": {
+    "f": 7120,
+    "file": "y.json"
+  },
+  "yelo": {
+    "f": 7150,
+    "file": "y.json"
+  },
+  "yelya": {
+    "f": 7200,
+    "file": "y.json"
+  },
+  "yerat": {
+    "f": 7000,
+    "file": "y.json"
+  },
+  "yeratana": {
+    "f": 7150,
+    "file": "y.json"
+  },
+  "yenar": {
+    "f": 7050,
+    "file": "y.json"
+  },
+  "yenaar": {
+    "f": 7100,
+    "file": "y.json"
+  },
+  "yeaycha": {
+    "f": 7080,
+    "file": "y.json"
+  },
+  "yeaychi": {
+    "f": 7100,
+    "file": "y.json"
+  },
+  "yeayche": {
+    "f": 7100,
+    "file": "y.json"
+  },
+  "yeil": {
+    "f": 7050,
+    "file": "y.json"
+  },
+  "yeu": {
+    "f": 7100,
+    "file": "y.json"
+  },
+  "yeuy": {
+    "f": 7120,
+    "file": "y.json"
+  },
+  "yeun": {
+    "f": 7080,
+    "file": "y.json"
+  },
+  "yeoon": {
+    "f": 7200,
+    "file": "y.json"
+  },
+  "yeave": {
+    "f": 7200,
+    "file": "y.json"
+  },
+  "yetat": {
+    "f": 7150,
+    "file": "y.json"
+  },
+  "yeta": {
+    "f": 7120,
+    "file": "y.json"
+  },
+  "yeto": {
+    "f": 7100,
+    "file": "y.json"
+  },
+  "yete": {
+    "f": 7100,
+    "file": "y.json"
+  },
+  "zad": {
+    "f": 7200,
+    "file": "z.json"
+  },
+  "zadla": {
+    "f": 6400,
+    "file": "z.json"
+  },
+  "zadna": {
+    "f": 6500,
+    "file": "z.json"
+  },
+  "zadt": {
+    "f": 6300,
+    "file": "z.json"
+  },
+  "zadat": {
+    "f": 6350,
+    "file": "z.json"
+  },
+  "zadaat": {
+    "f": 6450,
+    "file": "z.json"
+  },
+  "zadmadhe": {
+    "f": 6250,
+    "file": "z.json"
+  },
+  "zadcha": {
+    "f": 6300,
+    "file": "z.json"
+  },
+  "zadchi": {
+    "f": 6320,
+    "file": "z.json"
+  },
+  "zadche": {
+    "f": 6320,
+    "file": "z.json"
+  },
+  "zadchya": {
+    "f": 6350,
+    "file": "z.json"
+  },
+  "zadsathi": {
+    "f": 6350,
+    "file": "z.json"
+  },
+  "zadmule": {
+    "f": 6400,
+    "file": "z.json"
+  },
+  "zadvar": {
+    "f": 6300,
+    "file": "z.json"
+  },
+  "zadpasun": {
+    "f": 6450,
+    "file": "z.json"
+  },
+  "zadkadun": {
+    "f": 6500,
+    "file": "z.json"
+  },
+  "zadch": {
+    "f": 6400,
+    "file": "z.json"
+  },
+  "zadshi": {
+    "f": 6500,
+    "file": "z.json"
+  },
+  "zadbaddal": {
+    "f": 6500,
+    "file": "z.json"
+  },
+  "zadsarkha": {
+    "f": 6550,
+    "file": "z.json"
+  },
+  "zop": {
+    "f": 7200,
+    "file": "z.json"
+  },
+  "zopla": {
+    "f": 6500,
+    "file": "z.json"
+  },
+  "zopli": {
+    "f": 6520,
+    "file": "z.json"
+  },
+  "zople": {
+    "f": 6520,
+    "file": "z.json"
+  },
+  "zoplo": {
+    "f": 6550,
+    "file": "z.json"
+  },
+  "zoplya": {
+    "f": 6600,
+    "file": "z.json"
+  },
+  "zoprat": {
+    "f": 6400,
+    "file": "z.json"
+  },
+  "zopratana": {
+    "f": 6550,
+    "file": "z.json"
+  },
+  "zopnar": {
+    "f": 6450,
+    "file": "z.json"
+  },
+  "zopnaar": {
+    "f": 6500,
+    "file": "z.json"
+  },
+  "zopaycha": {
+    "f": 6480,
+    "file": "z.json"
+  },
+  "zopaychi": {
+    "f": 6500,
+    "file": "z.json"
+  },
+  "zopayche": {
+    "f": 6500,
+    "file": "z.json"
+  },
+  "zopil": {
+    "f": 6450,
+    "file": "z.json"
+  },
+  "zopu": {
+    "f": 6500,
+    "file": "z.json"
+  },
+  "zopuy": {
+    "f": 6520,
+    "file": "z.json"
+  },
+  "zopun": {
+    "f": 6480,
+    "file": "z.json"
+  },
+  "zopoon": {
+    "f": 6600,
+    "file": "z.json"
+  },
+  "zopave": {
+    "f": 6600,
+    "file": "z.json"
+  },
+  "zoptat": {
+    "f": 6550,
+    "file": "z.json"
+  },
+  "zopta": {
+    "f": 6520,
+    "file": "z.json"
+  },
+  "zopto": {
+    "f": 6500,
+    "file": "z.json"
+  },
+  "zopte": {
+    "f": 6500,
+    "file": "z.json"
+  }
+}

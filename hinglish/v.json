@@ -1,1 +1,3448 @@
-{"version": 1.1, "letter": "v", "count": 1903, "words": {"vaha": {"f": 3625, "d": "", "e": []}, "vahan": {"f": 3625, "d": "", "e": []}, "vai": {"f": 3625, "d": "", "e": []}, "vaisa": {"f": 3625, "d": "", "e": []}, "vaise": {"f": 3625, "d": "", "e": []}, "val": {"f": 3625, "d": "", "e": []}, "vala": {"f": 3625, "d": "", "e": []}, "vani": {"f": 3625, "d": "", "e": []}, "vichar": {"f": 3625, "d": "", "e": []}, "vikas": {"f": 3625, "d": "", "e": []}, "vo": {"f": 3625, "d": "", "e": []}, "vyatha": {"f": 3625, "d": "", "e": []}, "vriksh": {"f": 3625, "d": "", "e": []}, "van": {"f": 3625, "d": "", "e": []}, "vidya": {"f": 3625, "d": "", "e": []}, "vigyan": {"f": 3625, "d": "", "e": []}, "vidyalay": {"f": 3625, "d": "", "e": []}, "vishwavidyalay": {"f": 3625, "d": "", "e": []}, "vatan": {"f": 3625, "d": "", "e": []}, "vishwa": {"f": 3625, "d": "", "e": []}, "varsha": {"f": 3625, "d": "", "e": []}, "vasant": {"f": 3625, "d": "", "e": []}, "vayu": {"f": 3625, "d": "", "e": []}, "vaar": {"f": 3625, "d": "", "e": []}, "varsh": {"f": 3625, "d": "", "e": []}, "vandan": {"f": 3625, "d": "", "e": []}, "vandana": {"f": 3625, "d": "", "e": []}, "vrat": {"f": 3625, "d": "", "e": []}, "vakeel": {"f": 3625, "d": "", "e": []}, "vaidya": {"f": 3625, "d": "", "e": []}, "vyapari": {"f": 3625, "d": "", "e": []}, "vijay": {"f": 3625, "d": "", "e": []}, "vishwasa": {"f": 3625, "d": "", "e": []}, "vicharna": {"f": 3625, "d": "", "e": []}, "vicharne": {"f": 3625, "d": "", "e": []}, "vicharni": {"f": 3625, "d": "", "e": []}, "vicharta": {"f": 3625, "d": "", "e": []}, "vicharti": {"f": 3625, "d": "", "e": []}, "vicharte": {"f": 3625, "d": "", "e": []}, "vichara": {"f": 3625, "d": "", "e": []}, "vichare": {"f": 3625, "d": "", "e": []}, "vichari": {"f": 3625, "d": "", "e": []}, "vicharo": {"f": 3625, "d": "", "e": []}, "vichariye": {"f": 3625, "d": "", "e": []}, "vichariyega": {"f": 3625, "d": "", "e": []}, "vicharunga": {"f": 3625, "d": "", "e": []}, "vicharungi": {"f": 3625, "d": "", "e": []}, "vicharenge": {"f": 3625, "d": "", "e": []}, "vicharega": {"f": 3625, "d": "", "e": []}, "vicharegi": {"f": 3625, "d": "", "e": []}, "vicharana": {"f": 3625, "d": "", "e": []}, "vicharane": {"f": 3625, "d": "", "e": []}, "vicharaya": {"f": 3625, "d": "", "e": []}, "vicharaye": {"f": 3625, "d": "", "e": []}, "vicharayi": {"f": 3625, "d": "", "e": []}, "vicharao": {"f": 3625, "d": "", "e": []}, "vikasna": {"f": 3625, "d": "", "e": []}, "vikasne": {"f": 3625, "d": "", "e": []}, "vikasni": {"f": 3625, "d": "", "e": []}, "vikasta": {"f": 3625, "d": "", "e": []}, "vikasti": {"f": 3625, "d": "", "e": []}, "vikaste": {"f": 3625, "d": "", "e": []}, "vikasa": {"f": 3625, "d": "", "e": []}, "vikase": {"f": 3625, "d": "", "e": []}, "vikasi": {"f": 3625, "d": "", "e": []}, "vikaso": {"f": 3625, "d": "", "e": []}, "vikasiye": {"f": 3625, "d": "", "e": []}, "vikasiyega": {"f": 3625, "d": "", "e": []}, "vikasunga": {"f": 3625, "d": "", "e": []}, "vikasungi": {"f": 3625, "d": "", "e": []}, "vikasenge": {"f": 3625, "d": "", "e": []}, "vikasega": {"f": 3625, "d": "", "e": []}, "vikasegi": {"f": 3625, "d": "", "e": []}, "vikasana": {"f": 3625, "d": "", "e": []}, "vikasane": {"f": 3625, "d": "", "e": []}, "vikasaya": {"f": 3625, "d": "", "e": []}, "vikasaye": {"f": 3625, "d": "", "e": []}, "vikasayi": {"f": 3625, "d": "", "e": []}, "vikasao": {"f": 3625, "d": "", "e": []}, "vistar": {"f": 3625, "d": "", "e": []}, "vistarna": {"f": 3625, "d": "", "e": []}, "vistarne": {"f": 3625, "d": "", "e": []}, "vistarni": {"f": 3625, "d": "", "e": []}, "vistarta": {"f": 3625, "d": "", "e": []}, "vistarti": {"f": 3625, "d": "", "e": []}, "vistarte": {"f": 3625, "d": "", "e": []}, "vistara": {"f": 3625, "d": "", "e": []}, "vistare": {"f": 3625, "d": "", "e": []}, "vistari": {"f": 3625, "d": "", "e": []}, "vistaro": {"f": 3625, "d": "", "e": []}, "vistariye": {"f": 3625, "d": "", "e": []}, "vistariyega": {"f": 3625, "d": "", "e": []}, "vistarunga": {"f": 3625, "d": "", "e": []}, "vistarungi": {"f": 3625, "d": "", "e": []}, "vistarenge": {"f": 3625, "d": "", "e": []}, "vistarega": {"f": 3625, "d": "", "e": []}, "vistaregi": {"f": 3625, "d": "", "e": []}, "vistarana": {"f": 3625, "d": "", "e": []}, "vistarane": {"f": 3625, "d": "", "e": []}, "vistaraya": {"f": 3625, "d": "", "e": []}, "vistaraye": {"f": 3625, "d": "", "e": []}, "vistarayi": {"f": 3625, "d": "", "e": []}, "vistarao": {"f": 3625, "d": "", "e": []}, "varan": {"f": 3625, "d": "", "e": []}, "varanna": {"f": 3625, "d": "", "e": []}, "varanne": {"f": 3625, "d": "", "e": []}, "varanni": {"f": 3625, "d": "", "e": []}, "varanta": {"f": 3625, "d": "", "e": []}, "varanti": {"f": 3625, "d": "", "e": []}, "varante": {"f": 3625, "d": "", "e": []}, "varana": {"f": 3625, "d": "", "e": []}, "varane": {"f": 3625, "d": "", "e": []}, "varani": {"f": 3625, "d": "", "e": []}, "varano": {"f": 3625, "d": "", "e": []}, "varaniye": {"f": 3625, "d": "", "e": []}, "varaniyega": {"f": 3625, "d": "", "e": []}, "varanunga": {"f": 3625, "d": "", "e": []}, "varanungi": {"f": 3625, "d": "", "e": []}, "varanenge": {"f": 3625, "d": "", "e": []}, "varanega": {"f": 3625, "d": "", "e": []}, "varanegi": {"f": 3625, "d": "", "e": []}, "varanana": {"f": 3625, "d": "", "e": []}, "varanane": {"f": 3625, "d": "", "e": []}, "varanaya": {"f": 3625, "d": "", "e": []}, "varanaye": {"f": 3625, "d": "", "e": []}, "varanayi": {"f": 3625, "d": "", "e": []}, "varanao": {"f": 3625, "d": "", "e": []}, "vanraj": {"f": 3625, "d": "", "e": []}, "vyaghra": {"f": 3625, "d": "", "e": []}, "vihang": {"f": 3625, "d": "", "e": []}, "vihara": {"f": 3625, "d": "", "e": []}, "vasundhara": {"f": 3625, "d": "", "e": []}, "vasudha": {"f": 3625, "d": "", "e": []}, "vyom": {"f": 3625, "d": "", "e": []}, "vatah": {"f": 3625, "d": "", "e": []}, "vari": {"f": 3625, "d": "", "e": []}, "vrishti": {"f": 3625, "d": "", "e": []}, "varshakal": {"f": 3625, "d": "", "e": []}, "varid": {"f": 3625, "d": "", "e": []}, "vadana": {"f": 3625, "d": "", "e": []}, "vaada": {"f": 3625, "d": "", "e": []}, "vaani": {"f": 3625, "d": "", "e": []}, "vaaris": {"f": 3625, "d": "", "e": []}, "vaarta": {"f": 3625, "d": "", "e": []}, "vaartaalap": {"f": 3625, "d": "", "e": []}, "vaasan": {"f": 3625, "d": "", "e": []}, "vaasudev": {"f": 3625, "d": "", "e": []}, "vaaveda": {"f": 3625, "d": "", "e": []}, "vaastu": {"f": 3625, "d": "", "e": []}, "vaatsalya": {"f": 3625, "d": "", "e": []}, "vaayu": {"f": 3625, "d": "", "e": []}, "vaayumandal": {"f": 3625, "d": "", "e": []}, "vahini": {"f": 3625, "d": "", "e": []}, "vaidy": {"f": 3625, "d": "", "e": []}, "vaibhav": {"f": 3625, "d": "", "e": []}, "vaibhavshali": {"f": 3625, "d": "", "e": []}, "vaikunth": {"f": 3625, "d": "", "e": []}, "vaishali": {"f": 3625, "d": "", "e": []}, "vaishnav": {"f": 3625, "d": "", "e": []}, "vaishno": {"f": 3625, "d": "", "e": []}, "vakil": {"f": 3625, "d": "", "e": []}, "vakta": {"f": 3625, "d": "", "e": []}, "vakttavya": {"f": 3625, "d": "", "e": []}, "valay": {"f": 3625, "d": "", "e": []}, "valaya": {"f": 3625, "d": "", "e": []}, "valmiki": {"f": 3625, "d": "", "e": []}, "vande": {"f": 3625, "d": "", "e": []}, "vandaniya": {"f": 3625, "d": "", "e": []}, "vanya": {"f": 3625, "d": "", "e": []}, "vanaspati": {"f": 3625, "d": "", "e": []}, "vanraaj": {"f": 3625, "d": "", "e": []}, "vara": {"f": 3625, "d": "", "e": []}, "vardan": {"f": 3625, "d": "", "e": []}, "vardaad": {"f": 3625, "d": "", "e": []}, "varg": {"f": 3625, "d": "", "e": []}, "varga": {"f": 3625, "d": "", "e": []}, "vargaakar": {"f": 3625, "d": "", "e": []}, "vartmaan": {"f": 3625, "d": "", "e": []}, "varun": {"f": 3625, "d": "", "e": []}, "varuna": {"f": 3625, "d": "", "e": []}, "vasati": {"f": 3625, "d": "", "e": []}, "vatsa": {"f": 3625, "d": "", "e": []}, "vatsala": {"f": 3625, "d": "", "e": []}, "ved": {"f": 3625, "d": "", "e": []}, "veda": {"f": 3625, "d": "", "e": []}, "vedant": {"f": 3625, "d": "", "e": []}, "vedic": {"f": 3625, "d": "", "e": []}, "veena": {"f": 3625, "d": "", "e": []}, "veer": {"f": 3625, "d": "", "e": []}, "veerta": {"f": 3625, "d": "", "e": []}, "veerangana": {"f": 3625, "d": "", "e": []}, "veg": {"f": 3625, "d": "", "e": []}, "veham": {"f": 3625, "d": "", "e": []}, "vichaar": {"f": 3625, "d": "", "e": []}, "vichardhara": {"f": 3625, "d": "", "e": []}, "vicharak": {"f": 3625, "d": "", "e": []}, "vidai": {"f": 3625, "d": "", "e": []}, "vidaai": {"f": 3625, "d": "", "e": []}, "videha": {"f": 3625, "d": "", "e": []}, "videsh": {"f": 3625, "d": "", "e": []}, "videshi": {"f": 3625, "d": "", "e": []}, "vidhan": {"f": 3625, "d": "", "e": []}, "vidhansabha": {"f": 3625, "d": "", "e": []}, "vidhi": {"f": 3625, "d": "", "e": []}, "vidhwans": {"f": 3625, "d": "", "e": []}, "vidyarthi": {"f": 3625, "d": "", "e": []}, "vidyayalay": {"f": 3625, "d": "", "e": []}, "vidwan": {"f": 3625, "d": "", "e": []}, "vighna": {"f": 3625, "d": "", "e": []}, "vijayi": {"f": 3625, "d": "", "e": []}, "vijeta": {"f": 3625, "d": "", "e": []}, "vikalp": {"f": 3625, "d": "", "e": []}, "vikram": {"f": 3625, "d": "", "e": []}, "vikrit": {"f": 3625, "d": "", "e": []}, "vikriti": {"f": 3625, "d": "", "e": []}, "vilamb": {"f": 3625, "d": "", "e": []}, "vilap": {"f": 3625, "d": "", "e": []}, "vilas": {"f": 3625, "d": "", "e": []}, "vilasa": {"f": 3625, "d": "", "e": []}, "vilay": {"f": 3625, "d": "", "e": []}, "vimal": {"f": 3625, "d": "", "e": []}, "vimala": {"f": 3625, "d": "", "e": []}, "vimukti": {"f": 3625, "d": "", "e": []}, "viman": {"f": 3625, "d": "", "e": []}, "vinay": {"f": 3625, "d": "", "e": []}, "vinamra": {"f": 3625, "d": "", "e": []}, "vinamrata": {"f": 3625, "d": "", "e": []}, "vinash": {"f": 3625, "d": "", "e": []}, "vinashi": {"f": 3625, "d": "", "e": []}, "vinod": {"f": 3625, "d": "", "e": []}, "vipin": {"f": 3625, "d": "", "e": []}, "viplav": {"f": 3625, "d": "", "e": []}, "viplava": {"f": 3625, "d": "", "e": []}, "viprit": {"f": 3625, "d": "", "e": []}, "vipatti": {"f": 3625, "d": "", "e": []}, "virah": {"f": 3625, "d": "", "e": []}, "viraha": {"f": 3625, "d": "", "e": []}, "virasat": {"f": 3625, "d": "", "e": []}, "virat": {"f": 3625, "d": "", "e": []}, "virata": {"f": 3625, "d": "", "e": []}, "virodh": {"f": 3625, "d": "", "e": []}, "virodhi": {"f": 3625, "d": "", "e": []}, "virodhan": {"f": 3625, "d": "", "e": []}, "vishwas": {"f": 3625, "d": "", "e": []}, "vishwasi": {"f": 3625, "d": "", "e": []}, "vishleshana": {"f": 3625, "d": "", "e": []}, "vishnu": {"f": 3625, "d": "", "e": []}, "vishvaas": {"f": 3625, "d": "", "e": []}, "vistrit": {"f": 3625, "d": "", "e": []}, "vithal": {"f": 3625, "d": "", "e": []}, "vithoba": {"f": 3625, "d": "", "e": []}, "vivah": {"f": 3625, "d": "", "e": []}, "vivaha": {"f": 3625, "d": "", "e": []}, "vividh": {"f": 3625, "d": "", "e": []}, "vividhta": {"f": 3625, "d": "", "e": []}, "vyaapak": {"f": 3625, "d": "", "e": []}, "vyaapar": {"f": 3625, "d": "", "e": []}, "vyaapari": {"f": 3625, "d": "", "e": []}, "vyaakool": {"f": 3625, "d": "", "e": []}, "vyaakaran": {"f": 3625, "d": "", "e": []}, "vyaayaam": {"f": 3625, "d": "", "e": []}, "vyakt": {"f": 3625, "d": "", "e": []}, "vyakti": {"f": 3625, "d": "", "e": []}, "vyaktitva": {"f": 3625, "d": "", "e": []}, "vyavastha": {"f": 3625, "d": "", "e": []}, "vyavasthit": {"f": 3625, "d": "", "e": []}, "vadya": {"f": 3625, "d": "", "e": []}, "vadyaa": {"f": 3625, "d": "", "e": []}, "vadyae": {"f": 3625, "d": "", "e": []}, "vadyai": {"f": 3625, "d": "", "e": []}, "vadyao": {"f": 3625, "d": "", "e": []}, "vadyana": {"f": 3625, "d": "", "e": []}, "vadyane": {"f": 3625, "d": "", "e": []}, "vadyani": {"f": 3625, "d": "", "e": []}, "vadyata": {"f": 3625, "d": "", "e": []}, "vadyati": {"f": 3625, "d": "", "e": []}, "vadyate": {"f": 3625, "d": "", "e": []}, "vadyaya": {"f": 3625, "d": "", "e": []}, "vadyaye": {"f": 3625, "d": "", "e": []}, "vadyayi": {"f": 3625, "d": "", "e": []}, "vadyaao": {"f": 3625, "d": "", "e": []}, "vadyaaye": {"f": 3625, "d": "", "e": []}, "vadyaayi": {"f": 3625, "d": "", "e": []}, "vadyaaya": {"f": 3625, "d": "", "e": []}, "vadyaana": {"f": 3625, "d": "", "e": []}, "vadyaane": {"f": 3625, "d": "", "e": []}, "vadyaani": {"f": 3625, "d": "", "e": []}, "vadyaata": {"f": 3625, "d": "", "e": []}, "vadyaati": {"f": 3625, "d": "", "e": []}, "vadyaate": {"f": 3625, "d": "", "e": []}, "vadyaunga": {"f": 3625, "d": "", "e": []}, "vadyaungi": {"f": 3625, "d": "", "e": []}, "vadyaenge": {"f": 3625, "d": "", "e": []}, "vadyaega": {"f": 3625, "d": "", "e": []}, "vadyaegi": {"f": 3625, "d": "", "e": []}, "vadyapan": {"f": 3625, "d": "", "e": []}, "vadyaat": {"f": 3625, "d": "", "e": []}, "vadyaan": {"f": 3625, "d": "", "e": []}, "vadyaein": {"f": 3625, "d": "", "e": []}, "vadyaon": {"f": 3625, "d": "", "e": []}, "vadik": {"f": 3625, "d": "", "e": []}, "vadika": {"f": 3625, "d": "", "e": []}, "vadike": {"f": 3625, "d": "", "e": []}, "vadiki": {"f": 3625, "d": "", "e": []}, "vadiko": {"f": 3625, "d": "", "e": []}, "vadikna": {"f": 3625, "d": "", "e": []}, "vadikne": {"f": 3625, "d": "", "e": []}, "vadikni": {"f": 3625, "d": "", "e": []}, "vadikta": {"f": 3625, "d": "", "e": []}, "vadikti": {"f": 3625, "d": "", "e": []}, "vadikte": {"f": 3625, "d": "", "e": []}, "vadikya": {"f": 3625, "d": "", "e": []}, "vadikye": {"f": 3625, "d": "", "e": []}, "vadikyi": {"f": 3625, "d": "", "e": []}, "vadikao": {"f": 3625, "d": "", "e": []}, "vadikaye": {"f": 3625, "d": "", "e": []}, "vadikayi": {"f": 3625, "d": "", "e": []}, "vadikaya": {"f": 3625, "d": "", "e": []}, "vadikana": {"f": 3625, "d": "", "e": []}, "vadikane": {"f": 3625, "d": "", "e": []}, "vadikani": {"f": 3625, "d": "", "e": []}, "vadikata": {"f": 3625, "d": "", "e": []}, "vadikati": {"f": 3625, "d": "", "e": []}, "vadikate": {"f": 3625, "d": "", "e": []}, "vadikunga": {"f": 3625, "d": "", "e": []}, "vadikungi": {"f": 3625, "d": "", "e": []}, "vadikenge": {"f": 3625, "d": "", "e": []}, "vadikega": {"f": 3625, "d": "", "e": []}, "vadikegi": {"f": 3625, "d": "", "e": []}, "vadikpan": {"f": 3625, "d": "", "e": []}, "vadikat": {"f": 3625, "d": "", "e": []}, "vadikan": {"f": 3625, "d": "", "e": []}, "vadikein": {"f": 3625, "d": "", "e": []}, "vadikon": {"f": 3625, "d": "", "e": []}, "vada": {"f": 3625, "d": "", "e": []}, "vadaa": {"f": 3625, "d": "", "e": []}, "vadae": {"f": 3625, "d": "", "e": []}, "vadai": {"f": 3625, "d": "", "e": []}, "vadao": {"f": 3625, "d": "", "e": []}, "vadane": {"f": 3625, "d": "", "e": []}, "vadani": {"f": 3625, "d": "", "e": []}, "vadata": {"f": 3625, "d": "", "e": []}, "vadati": {"f": 3625, "d": "", "e": []}, "vadate": {"f": 3625, "d": "", "e": []}, "vadaya": {"f": 3625, "d": "", "e": []}, "vadaye": {"f": 3625, "d": "", "e": []}, "vadayi": {"f": 3625, "d": "", "e": []}, "vadaao": {"f": 3625, "d": "", "e": []}, "vadaaye": {"f": 3625, "d": "", "e": []}, "vadaayi": {"f": 3625, "d": "", "e": []}, "vadaaya": {"f": 3625, "d": "", "e": []}, "vadaana": {"f": 3625, "d": "", "e": []}, "vadaane": {"f": 3625, "d": "", "e": []}, "vadaani": {"f": 3625, "d": "", "e": []}, "vadaata": {"f": 3625, "d": "", "e": []}, "vadaati": {"f": 3625, "d": "", "e": []}, "vadaate": {"f": 3625, "d": "", "e": []}, "vadaunga": {"f": 3625, "d": "", "e": []}, "vadaungi": {"f": 3625, "d": "", "e": []}, "vadaenge": {"f": 3625, "d": "", "e": []}, "vadaega": {"f": 3625, "d": "", "e": []}, "vadaegi": {"f": 3625, "d": "", "e": []}, "vadapan": {"f": 3625, "d": "", "e": []}, "vadaat": {"f": 3625, "d": "", "e": []}, "vadaan": {"f": 3625, "d": "", "e": []}, "vadaein": {"f": 3625, "d": "", "e": []}, "vadaon": {"f": 3625, "d": "", "e": []}, "vadhvia": {"f": 3625, "d": "", "e": []}, "vadhvie": {"f": 3625, "d": "", "e": []}, "vadhvii": {"f": 3625, "d": "", "e": []}, "vadhvio": {"f": 3625, "d": "", "e": []}, "vadhvina": {"f": 3625, "d": "", "e": []}, "vadhvine": {"f": 3625, "d": "", "e": []}, "vadhvini": {"f": 3625, "d": "", "e": []}, "vadhvita": {"f": 3625, "d": "", "e": []}, "vadhviti": {"f": 3625, "d": "", "e": []}, "vadhvite": {"f": 3625, "d": "", "e": []}, "vadhviya": {"f": 3625, "d": "", "e": []}, "vadhviye": {"f": 3625, "d": "", "e": []}, "vadhviyi": {"f": 3625, "d": "", "e": []}, "vadhviao": {"f": 3625, "d": "", "e": []}, "vadhviaye": {"f": 3625, "d": "", "e": []}, "vadhviayi": {"f": 3625, "d": "", "e": []}, "vadhviaya": {"f": 3625, "d": "", "e": []}, "vadhviana": {"f": 3625, "d": "", "e": []}, "vadhviane": {"f": 3625, "d": "", "e": []}, "vadhviani": {"f": 3625, "d": "", "e": []}, "vadhviata": {"f": 3625, "d": "", "e": []}, "vadhviati": {"f": 3625, "d": "", "e": []}, "vadhviate": {"f": 3625, "d": "", "e": []}, "vadhviunga": {"f": 3625, "d": "", "e": []}, "vadhviungi": {"f": 3625, "d": "", "e": []}, "vadhvienge": {"f": 3625, "d": "", "e": []}, "vadhviega": {"f": 3625, "d": "", "e": []}, "vadhviegi": {"f": 3625, "d": "", "e": []}, "vadhvipan": {"f": 3625, "d": "", "e": []}, "vadhviat": {"f": 3625, "d": "", "e": []}, "vadhvian": {"f": 3625, "d": "", "e": []}, "vadhviein": {"f": 3625, "d": "", "e": []}, "vadhvion": {"f": 3625, "d": "", "e": []}, "vaishnavi": {"f": 3625, "d": "", "e": []}, "vaishnavia": {"f": 3625, "d": "", "e": []}, "vaishnavie": {"f": 3625, "d": "", "e": []}, "vaishnavii": {"f": 3625, "d": "", "e": []}, "vaishnavio": {"f": 3625, "d": "", "e": []}, "vaishnavina": {"f": 3625, "d": "", "e": []}, "vaishnavine": {"f": 3625, "d": "", "e": []}, "vaishnavini": {"f": 3625, "d": "", "e": []}, "vaishnavita": {"f": 3625, "d": "", "e": []}, "vaishnaviti": {"f": 3625, "d": "", "e": []}, "vaishnavite": {"f": 3625, "d": "", "e": []}, "vaishnaviya": {"f": 3625, "d": "", "e": []}, "vaishnaviye": {"f": 3625, "d": "", "e": []}, "vaishnaviyi": {"f": 3625, "d": "", "e": []}, "vaishnaviao": {"f": 3625, "d": "", "e": []}, "vaishnaviaye": {"f": 3625, "d": "", "e": []}, "vaishnaviayi": {"f": 3625, "d": "", "e": []}, "vaishnaviaya": {"f": 3625, "d": "", "e": []}, "vaishnaviana": {"f": 3625, "d": "", "e": []}, "vaishnaviane": {"f": 3625, "d": "", "e": []}, "vaishnaviani": {"f": 3625, "d": "", "e": []}, "vaishnaviata": {"f": 3625, "d": "", "e": []}, "vaishnaviati": {"f": 3625, "d": "", "e": []}, "vaishnaviate": {"f": 3625, "d": "", "e": []}, "vaishnaviunga": {"f": 3625, "d": "", "e": []}, "vaishnaviungi": {"f": 3625, "d": "", "e": []}, "vaishnavienge": {"f": 3625, "d": "", "e": []}, "vaishnaviega": {"f": 3625, "d": "", "e": []}, "vaishnaviegi": {"f": 3625, "d": "", "e": []}, "vaishnavipan": {"f": 3625, "d": "", "e": []}, "vaishnaviat": {"f": 3625, "d": "", "e": []}, "vaishnavian": {"f": 3625, "d": "", "e": []}, "vaishnaviein": {"f": 3625, "d": "", "e": []}, "vaishnavion": {"f": 3625, "d": "", "e": []}, "vaidyaa": {"f": 3625, "d": "", "e": []}, "vaidyae": {"f": 3625, "d": "", "e": []}, "vaidyai": {"f": 3625, "d": "", "e": []}, "vaidyao": {"f": 3625, "d": "", "e": []}, "vaidyana": {"f": 3625, "d": "", "e": []}, "vaidyane": {"f": 3625, "d": "", "e": []}, "vaidyani": {"f": 3625, "d": "", "e": []}, "vaidyata": {"f": 3625, "d": "", "e": []}, "vaidyati": {"f": 3625, "d": "", "e": []}, "vaidyate": {"f": 3625, "d": "", "e": []}, "vaidyaya": {"f": 3625, "d": "", "e": []}, "vaidyaye": {"f": 3625, "d": "", "e": []}, "vaidyayi": {"f": 3625, "d": "", "e": []}, "vaidyaao": {"f": 3625, "d": "", "e": []}, "vaidyaaye": {"f": 3625, "d": "", "e": []}, "vaidyaayi": {"f": 3625, "d": "", "e": []}, "vaidyaaya": {"f": 3625, "d": "", "e": []}, "vaidyaana": {"f": 3625, "d": "", "e": []}, "vaidyaane": {"f": 3625, "d": "", "e": []}, "vaidyaani": {"f": 3625, "d": "", "e": []}, "vaidyaata": {"f": 3625, "d": "", "e": []}, "vaidyaati": {"f": 3625, "d": "", "e": []}, "vaidyaate": {"f": 3625, "d": "", "e": []}, "vaidyaunga": {"f": 3625, "d": "", "e": []}, "vaidyaungi": {"f": 3625, "d": "", "e": []}, "vaidyaenge": {"f": 3625, "d": "", "e": []}, "vaidyaega": {"f": 3625, "d": "", "e": []}, "vaidyaegi": {"f": 3625, "d": "", "e": []}, "vaidyapan": {"f": 3625, "d": "", "e": []}, "vaidyaat": {"f": 3625, "d": "", "e": []}, "vaidyaan": {"f": 3625, "d": "", "e": []}, "vaidyaein": {"f": 3625, "d": "", "e": []}, "vaidyaon": {"f": 3625, "d": "", "e": []}, "vadin": {"f": 3625, "d": "", "e": []}, "vadina": {"f": 3625, "d": "", "e": []}, "vadine": {"f": 3625, "d": "", "e": []}, "vadini": {"f": 3625, "d": "", "e": []}, "vadino": {"f": 3625, "d": "", "e": []}, "vadinna": {"f": 3625, "d": "", "e": []}, "vadinne": {"f": 3625, "d": "", "e": []}, "vadinni": {"f": 3625, "d": "", "e": []}, "vadinta": {"f": 3625, "d": "", "e": []}, "vadinti": {"f": 3625, "d": "", "e": []}, "vadinte": {"f": 3625, "d": "", "e": []}, "vadinya": {"f": 3625, "d": "", "e": []}, "vadinye": {"f": 3625, "d": "", "e": []}, "vadinyi": {"f": 3625, "d": "", "e": []}, "vadinao": {"f": 3625, "d": "", "e": []}, "vadinaye": {"f": 3625, "d": "", "e": []}, "vadinayi": {"f": 3625, "d": "", "e": []}, "vadinaya": {"f": 3625, "d": "", "e": []}, "vadinana": {"f": 3625, "d": "", "e": []}, "vadinane": {"f": 3625, "d": "", "e": []}, "vadinani": {"f": 3625, "d": "", "e": []}, "vadinata": {"f": 3625, "d": "", "e": []}, "vadinati": {"f": 3625, "d": "", "e": []}, "vadinate": {"f": 3625, "d": "", "e": []}, "vadinunga": {"f": 3625, "d": "", "e": []}, "vadinungi": {"f": 3625, "d": "", "e": []}, "vadinenge": {"f": 3625, "d": "", "e": []}, "vadinega": {"f": 3625, "d": "", "e": []}, "vadinegi": {"f": 3625, "d": "", "e": []}, "vadinpan": {"f": 3625, "d": "", "e": []}, "vadinat": {"f": 3625, "d": "", "e": []}, "vadinan": {"f": 3625, "d": "", "e": []}, "vadinein": {"f": 3625, "d": "", "e": []}, "vadinon": {"f": 3625, "d": "", "e": []}, "vachana": {"f": 3625, "d": "", "e": []}, "vachanaa": {"f": 3625, "d": "", "e": []}, "vachanae": {"f": 3625, "d": "", "e": []}, "vachanai": {"f": 3625, "d": "", "e": []}, "vachanao": {"f": 3625, "d": "", "e": []}, "vachanana": {"f": 3625, "d": "", "e": []}, "vachanane": {"f": 3625, "d": "", "e": []}, "vachanani": {"f": 3625, "d": "", "e": []}, "vachanata": {"f": 3625, "d": "", "e": []}, "vachanati": {"f": 3625, "d": "", "e": []}, "vachanate": {"f": 3625, "d": "", "e": []}, "vachanaya": {"f": 3625, "d": "", "e": []}, "vachanaye": {"f": 3625, "d": "", "e": []}, "vachanayi": {"f": 3625, "d": "", "e": []}, "vachanaao": {"f": 3625, "d": "", "e": []}, "vachanaaye": {"f": 3625, "d": "", "e": []}, "vachanaayi": {"f": 3625, "d": "", "e": []}, "vachanaaya": {"f": 3625, "d": "", "e": []}, "vachanaana": {"f": 3625, "d": "", "e": []}, "vachanaane": {"f": 3625, "d": "", "e": []}, "vachanaani": {"f": 3625, "d": "", "e": []}, "vachanaata": {"f": 3625, "d": "", "e": []}, "vachanaati": {"f": 3625, "d": "", "e": []}, "vachanaate": {"f": 3625, "d": "", "e": []}, "vachanaunga": {"f": 3625, "d": "", "e": []}, "vachanaungi": {"f": 3625, "d": "", "e": []}, "vachanaenge": {"f": 3625, "d": "", "e": []}, "vachanaega": {"f": 3625, "d": "", "e": []}, "vachanaegi": {"f": 3625, "d": "", "e": []}, "vachanapan": {"f": 3625, "d": "", "e": []}, "vachanaat": {"f": 3625, "d": "", "e": []}, "vachanaan": {"f": 3625, "d": "", "e": []}, "vachanaein": {"f": 3625, "d": "", "e": []}, "vachanaon": {"f": 3625, "d": "", "e": []}, "vaibha": {"f": 3625, "d": "", "e": []}, "vaibhaa": {"f": 3625, "d": "", "e": []}, "vaibhae": {"f": 3625, "d": "", "e": []}, "vaibhai": {"f": 3625, "d": "", "e": []}, "vaibhao": {"f": 3625, "d": "", "e": []}, "vaibhana": {"f": 3625, "d": "", "e": []}, "vaibhane": {"f": 3625, "d": "", "e": []}, "vaibhani": {"f": 3625, "d": "", "e": []}, "vaibhata": {"f": 3625, "d": "", "e": []}, "vaibhati": {"f": 3625, "d": "", "e": []}, "vaibhate": {"f": 3625, "d": "", "e": []}, "vaibhaya": {"f": 3625, "d": "", "e": []}, "vaibhaye": {"f": 3625, "d": "", "e": []}, "vaibhayi": {"f": 3625, "d": "", "e": []}, "vaibhaao": {"f": 3625, "d": "", "e": []}, "vaibhaaye": {"f": 3625, "d": "", "e": []}, "vaibhaayi": {"f": 3625, "d": "", "e": []}, "vaibhaaya": {"f": 3625, "d": "", "e": []}, "vaibhaana": {"f": 3625, "d": "", "e": []}, "vaibhaane": {"f": 3625, "d": "", "e": []}, "vaibhaani": {"f": 3625, "d": "", "e": []}, "vaibhaata": {"f": 3625, "d": "", "e": []}, "vaibhaati": {"f": 3625, "d": "", "e": []}, "vaibhaate": {"f": 3625, "d": "", "e": []}, "vaibhaunga": {"f": 3625, "d": "", "e": []}, "vaibhaungi": {"f": 3625, "d": "", "e": []}, "vaibhaenge": {"f": 3625, "d": "", "e": []}, "vaibhaega": {"f": 3625, "d": "", "e": []}, "vaibhaegi": {"f": 3625, "d": "", "e": []}, "vaibhapan": {"f": 3625, "d": "", "e": []}, "vaibhaat": {"f": 3625, "d": "", "e": []}, "vaibhaan": {"f": 3625, "d": "", "e": []}, "vaibhaein": {"f": 3625, "d": "", "e": []}, "vaibhaon": {"f": 3625, "d": "", "e": []}, "vaibhava": {"f": 3625, "d": "", "e": []}, "vaibhave": {"f": 3625, "d": "", "e": []}, "vaibhavi": {"f": 3625, "d": "", "e": []}, "vaibhavo": {"f": 3625, "d": "", "e": []}, "vaibhavna": {"f": 3625, "d": "", "e": []}, "vaibhavne": {"f": 3625, "d": "", "e": []}, "vaibhavni": {"f": 3625, "d": "", "e": []}, "vaibhavta": {"f": 3625, "d": "", "e": []}, "vaibhavti": {"f": 3625, "d": "", "e": []}, "vaibhavte": {"f": 3625, "d": "", "e": []}, "vaibhavya": {"f": 3625, "d": "", "e": []}, "vaibhavye": {"f": 3625, "d": "", "e": []}, "vaibhavyi": {"f": 3625, "d": "", "e": []}, "vaibhavao": {"f": 3625, "d": "", "e": []}, "vaibhavaye": {"f": 3625, "d": "", "e": []}, "vaibhavayi": {"f": 3625, "d": "", "e": []}, "vaibhavaya": {"f": 3625, "d": "", "e": []}, "vaibhavana": {"f": 3625, "d": "", "e": []}, "vaibhavane": {"f": 3625, "d": "", "e": []}, "vaibhavani": {"f": 3625, "d": "", "e": []}, "vaibhavata": {"f": 3625, "d": "", "e": []}, "vaibhavati": {"f": 3625, "d": "", "e": []}, "vaibhavate": {"f": 3625, "d": "", "e": []}, "vaibhavunga": {"f": 3625, "d": "", "e": []}, "vaibhavungi": {"f": 3625, "d": "", "e": []}, "vaibhavenge": {"f": 3625, "d": "", "e": []}, "vaibhavega": {"f": 3625, "d": "", "e": []}, "vaibhavegi": {"f": 3625, "d": "", "e": []}, "vaibhavpan": {"f": 3625, "d": "", "e": []}, "vaibhavat": {"f": 3625, "d": "", "e": []}, "vaibhavan": {"f": 3625, "d": "", "e": []}, "vaibhavein": {"f": 3625, "d": "", "e": []}, "vaibhavon": {"f": 3625, "d": "", "e": []}, "vadi": {"f": 3625, "d": "", "e": []}, "vadia": {"f": 3625, "d": "", "e": []}, "vadie": {"f": 3625, "d": "", "e": []}, "vadii": {"f": 3625, "d": "", "e": []}, "vadio": {"f": 3625, "d": "", "e": []}, "vadita": {"f": 3625, "d": "", "e": []}, "vaditi": {"f": 3625, "d": "", "e": []}, "vadite": {"f": 3625, "d": "", "e": []}, "vadiya": {"f": 3625, "d": "", "e": []}, "vadiye": {"f": 3625, "d": "", "e": []}, "vadiyi": {"f": 3625, "d": "", "e": []}, "vadiao": {"f": 3625, "d": "", "e": []}, "vadiaye": {"f": 3625, "d": "", "e": []}, "vadiayi": {"f": 3625, "d": "", "e": []}, "vadiaya": {"f": 3625, "d": "", "e": []}, "vadiana": {"f": 3625, "d": "", "e": []}, "vadiane": {"f": 3625, "d": "", "e": []}, "vadiani": {"f": 3625, "d": "", "e": []}, "vadiata": {"f": 3625, "d": "", "e": []}, "vadiati": {"f": 3625, "d": "", "e": []}, "vadiate": {"f": 3625, "d": "", "e": []}, "vadiunga": {"f": 3625, "d": "", "e": []}, "vadiungi": {"f": 3625, "d": "", "e": []}, "vadienge": {"f": 3625, "d": "", "e": []}, "vadiega": {"f": 3625, "d": "", "e": []}, "vadiegi": {"f": 3625, "d": "", "e": []}, "vadipan": {"f": 3625, "d": "", "e": []}, "vadiat": {"f": 3625, "d": "", "e": []}, "vadian": {"f": 3625, "d": "", "e": []}, "vadiein": {"f": 3625, "d": "", "e": []}, "vadion": {"f": 3625, "d": "", "e": []}, "vachani": {"f": 3625, "d": "", "e": []}, "vachania": {"f": 3625, "d": "", "e": []}, "vachanie": {"f": 3625, "d": "", "e": []}, "vachanii": {"f": 3625, "d": "", "e": []}, "vachanio": {"f": 3625, "d": "", "e": []}, "vachanina": {"f": 3625, "d": "", "e": []}, "vachanine": {"f": 3625, "d": "", "e": []}, "vachanini": {"f": 3625, "d": "", "e": []}, "vachanita": {"f": 3625, "d": "", "e": []}, "vachaniti": {"f": 3625, "d": "", "e": []}, "vachanite": {"f": 3625, "d": "", "e": []}, "vachaniya": {"f": 3625, "d": "", "e": []}, "vachaniye": {"f": 3625, "d": "", "e": []}, "vachaniyi": {"f": 3625, "d": "", "e": []}, "vachaniao": {"f": 3625, "d": "", "e": []}, "vachaniaye": {"f": 3625, "d": "", "e": []}, "vachaniayi": {"f": 3625, "d": "", "e": []}, "vachaniaya": {"f": 3625, "d": "", "e": []}, "vachaniana": {"f": 3625, "d": "", "e": []}, "vachaniane": {"f": 3625, "d": "", "e": []}, "vachaniani": {"f": 3625, "d": "", "e": []}, "vachaniata": {"f": 3625, "d": "", "e": []}, "vachaniati": {"f": 3625, "d": "", "e": []}, "vachaniate": {"f": 3625, "d": "", "e": []}, "vachaniunga": {"f": 3625, "d": "", "e": []}, "vachaniungi": {"f": 3625, "d": "", "e": []}, "vachanienge": {"f": 3625, "d": "", "e": []}, "vachaniega": {"f": 3625, "d": "", "e": []}, "vachaniegi": {"f": 3625, "d": "", "e": []}, "vachanipan": {"f": 3625, "d": "", "e": []}, "vachaniat": {"f": 3625, "d": "", "e": []}, "vachanian": {"f": 3625, "d": "", "e": []}, "vachaniein": {"f": 3625, "d": "", "e": []}, "vachanion": {"f": 3625, "d": "", "e": []}, "vachan": {"f": 3625, "d": "", "e": []}, "vachane": {"f": 3625, "d": "", "e": []}, "vachano": {"f": 3625, "d": "", "e": []}, "vachanna": {"f": 3625, "d": "", "e": []}, "vachanne": {"f": 3625, "d": "", "e": []}, "vachanni": {"f": 3625, "d": "", "e": []}, "vachanta": {"f": 3625, "d": "", "e": []}, "vachanti": {"f": 3625, "d": "", "e": []}, "vachante": {"f": 3625, "d": "", "e": []}, "vachanya": {"f": 3625, "d": "", "e": []}, "vachanye": {"f": 3625, "d": "", "e": []}, "vachanyi": {"f": 3625, "d": "", "e": []}, "vachanunga": {"f": 3625, "d": "", "e": []}, "vachanungi": {"f": 3625, "d": "", "e": []}, "vachanenge": {"f": 3625, "d": "", "e": []}, "vachanega": {"f": 3625, "d": "", "e": []}, "vachanegi": {"f": 3625, "d": "", "e": []}, "vachanpan": {"f": 3625, "d": "", "e": []}, "vachanat": {"f": 3625, "d": "", "e": []}, "vachanan": {"f": 3625, "d": "", "e": []}, "vachanein": {"f": 3625, "d": "", "e": []}, "vachanon": {"f": 3625, "d": "", "e": []}, "vadinia": {"f": 3625, "d": "", "e": []}, "vadinie": {"f": 3625, "d": "", "e": []}, "vadinii": {"f": 3625, "d": "", "e": []}, "vadinio": {"f": 3625, "d": "", "e": []}, "vadinina": {"f": 3625, "d": "", "e": []}, "vadinine": {"f": 3625, "d": "", "e": []}, "vadinini": {"f": 3625, "d": "", "e": []}, "vadinita": {"f": 3625, "d": "", "e": []}, "vadiniti": {"f": 3625, "d": "", "e": []}, "vadinite": {"f": 3625, "d": "", "e": []}, "vadiniya": {"f": 3625, "d": "", "e": []}, "vadiniye": {"f": 3625, "d": "", "e": []}, "vadiniyi": {"f": 3625, "d": "", "e": []}, "vadiniao": {"f": 3625, "d": "", "e": []}, "vadiniaye": {"f": 3625, "d": "", "e": []}, "vadiniayi": {"f": 3625, "d": "", "e": []}, "vadiniaya": {"f": 3625, "d": "", "e": []}, "vadiniana": {"f": 3625, "d": "", "e": []}, "vadiniane": {"f": 3625, "d": "", "e": []}, "vadiniani": {"f": 3625, "d": "", "e": []}, "vadiniata": {"f": 3625, "d": "", "e": []}, "vadiniati": {"f": 3625, "d": "", "e": []}, "vadiniate": {"f": 3625, "d": "", "e": []}, "vadiniunga": {"f": 3625, "d": "", "e": []}, "vadiniungi": {"f": 3625, "d": "", "e": []}, "vadinienge": {"f": 3625, "d": "", "e": []}, "vadiniega": {"f": 3625, "d": "", "e": []}, "vadiniegi": {"f": 3625, "d": "", "e": []}, "vadinipan": {"f": 3625, "d": "", "e": []}, "vadiniat": {"f": 3625, "d": "", "e": []}, "vadinian": {"f": 3625, "d": "", "e": []}, "vadiniein": {"f": 3625, "d": "", "e": []}, "vadinion": {"f": 3625, "d": "", "e": []}, "vaishnava": {"f": 3625, "d": "", "e": []}, "vaishnavaa": {"f": 3625, "d": "", "e": []}, "vaishnavae": {"f": 3625, "d": "", "e": []}, "vaishnavai": {"f": 3625, "d": "", "e": []}, "vaishnavao": {"f": 3625, "d": "", "e": []}, "vaishnavana": {"f": 3625, "d": "", "e": []}, "vaishnavane": {"f": 3625, "d": "", "e": []}, "vaishnavani": {"f": 3625, "d": "", "e": []}, "vaishnavata": {"f": 3625, "d": "", "e": []}, "vaishnavati": {"f": 3625, "d": "", "e": []}, "vaishnavate": {"f": 3625, "d": "", "e": []}, "vaishnavaya": {"f": 3625, "d": "", "e": []}, "vaishnavaye": {"f": 3625, "d": "", "e": []}, "vaishnavayi": {"f": 3625, "d": "", "e": []}, "vaishnavaao": {"f": 3625, "d": "", "e": []}, "vaishnavaayi": {"f": 3625, "d": "", "e": []}, "vaishnavaani": {"f": 3625, "d": "", "e": []}, "vaishnavaunga": {"f": 3625, "d": "", "e": []}, "vaishnavaungi": {"f": 3625, "d": "", "e": []}, "vaishnavaenge": {"f": 3625, "d": "", "e": []}, "vaishnavaega": {"f": 3625, "d": "", "e": []}, "vaishnavaegi": {"f": 3625, "d": "", "e": []}, "vaishnavapan": {"f": 3625, "d": "", "e": []}, "vaishnavaat": {"f": 3625, "d": "", "e": []}, "vaishnavaan": {"f": 3625, "d": "", "e": []}, "vaishnavaein": {"f": 3625, "d": "", "e": []}, "vaishnavaon": {"f": 3625, "d": "", "e": []}, "vaibhavaa": {"f": 3625, "d": "", "e": []}, "vaibhavae": {"f": 3625, "d": "", "e": []}, "vaibhavai": {"f": 3625, "d": "", "e": []}, "vaibhavaao": {"f": 3625, "d": "", "e": []}, "vaibhavaayi": {"f": 3625, "d": "", "e": []}, "vaibhavaani": {"f": 3625, "d": "", "e": []}, "vaibhavaunga": {"f": 3625, "d": "", "e": []}, "vaibhavaungi": {"f": 3625, "d": "", "e": []}, "vaibhavaenge": {"f": 3625, "d": "", "e": []}, "vaibhavaega": {"f": 3625, "d": "", "e": []}, "vaibhavaegi": {"f": 3625, "d": "", "e": []}, "vaibhavapan": {"f": 3625, "d": "", "e": []}, "vaibhavaat": {"f": 3625, "d": "", "e": []}, "vaibhavaan": {"f": 3625, "d": "", "e": []}, "vaibhavaein": {"f": 3625, "d": "", "e": []}, "vaibhavaon": {"f": 3625, "d": "", "e": []}, "vadhukaa": {"f": 3625, "d": "", "e": []}, "vadhukae": {"f": 3625, "d": "", "e": []}, "vadhukai": {"f": 3625, "d": "", "e": []}, "vadhukao": {"f": 3625, "d": "", "e": []}, "vadhukana": {"f": 3625, "d": "", "e": []}, "vadhukane": {"f": 3625, "d": "", "e": []}, "vadhukani": {"f": 3625, "d": "", "e": []}, "vadhukata": {"f": 3625, "d": "", "e": []}, "vadhukati": {"f": 3625, "d": "", "e": []}, "vadhukate": {"f": 3625, "d": "", "e": []}, "vadhukaya": {"f": 3625, "d": "", "e": []}, "vadhukaye": {"f": 3625, "d": "", "e": []}, "vadhukayi": {"f": 3625, "d": "", "e": []}, "vadhukaao": {"f": 3625, "d": "", "e": []}, "vadhukaaye": {"f": 3625, "d": "", "e": []}, "vadhukaayi": {"f": 3625, "d": "", "e": []}, "vadhukaaya": {"f": 3625, "d": "", "e": []}, "vadhukaana": {"f": 3625, "d": "", "e": []}, "vadhukaane": {"f": 3625, "d": "", "e": []}, "vadhukaani": {"f": 3625, "d": "", "e": []}, "vadhukaata": {"f": 3625, "d": "", "e": []}, "vadhukaati": {"f": 3625, "d": "", "e": []}, "vadhukaate": {"f": 3625, "d": "", "e": []}, "vadhukaunga": {"f": 3625, "d": "", "e": []}, "vadhukaungi": {"f": 3625, "d": "", "e": []}, "vadhukaenge": {"f": 3625, "d": "", "e": []}, "vadhukaega": {"f": 3625, "d": "", "e": []}, "vadhukaegi": {"f": 3625, "d": "", "e": []}, "vadhukapan": {"f": 3625, "d": "", "e": []}, "vadhukaat": {"f": 3625, "d": "", "e": []}, "vadhukaan": {"f": 3625, "d": "", "e": []}, "vadhukaein": {"f": 3625, "d": "", "e": []}, "vadhukaon": {"f": 3625, "d": "", "e": []}, "vaishalia": {"f": 3625, "d": "", "e": []}, "vaishalie": {"f": 3625, "d": "", "e": []}, "vaishalii": {"f": 3625, "d": "", "e": []}, "vaishalio": {"f": 3625, "d": "", "e": []}, "vaishalina": {"f": 3625, "d": "", "e": []}, "vaishaline": {"f": 3625, "d": "", "e": []}, "vaishalini": {"f": 3625, "d": "", "e": []}, "vaishalita": {"f": 3625, "d": "", "e": []}, "vaishaliti": {"f": 3625, "d": "", "e": []}, "vaishalite": {"f": 3625, "d": "", "e": []}, "vaishaliya": {"f": 3625, "d": "", "e": []}, "vaishaliye": {"f": 3625, "d": "", "e": []}, "vaishaliyi": {"f": 3625, "d": "", "e": []}, "vaishaliao": {"f": 3625, "d": "", "e": []}, "vaishaliaye": {"f": 3625, "d": "", "e": []}, "vaishaliayi": {"f": 3625, "d": "", "e": []}, "vaishaliaya": {"f": 3625, "d": "", "e": []}, "vaishaliana": {"f": 3625, "d": "", "e": []}, "vaishaliane": {"f": 3625, "d": "", "e": []}, "vaishaliani": {"f": 3625, "d": "", "e": []}, "vaishaliata": {"f": 3625, "d": "", "e": []}, "vaishaliati": {"f": 3625, "d": "", "e": []}, "vaishaliate": {"f": 3625, "d": "", "e": []}, "vaishaliunga": {"f": 3625, "d": "", "e": []}, "vaishaliungi": {"f": 3625, "d": "", "e": []}, "vaishalienge": {"f": 3625, "d": "", "e": []}, "vaishaliega": {"f": 3625, "d": "", "e": []}, "vaishaliegi": {"f": 3625, "d": "", "e": []}, "vaishalipan": {"f": 3625, "d": "", "e": []}, "vaishaliat": {"f": 3625, "d": "", "e": []}, "vaishalian": {"f": 3625, "d": "", "e": []}, "vaishaliein": {"f": 3625, "d": "", "e": []}, "vaishalion": {"f": 3625, "d": "", "e": []}, "vachika": {"f": 3625, "d": "", "e": []}, "vachikaa": {"f": 3625, "d": "", "e": []}, "vachikae": {"f": 3625, "d": "", "e": []}, "vachikai": {"f": 3625, "d": "", "e": []}, "vachikao": {"f": 3625, "d": "", "e": []}, "vachikana": {"f": 3625, "d": "", "e": []}, "vachikane": {"f": 3625, "d": "", "e": []}, "vachikani": {"f": 3625, "d": "", "e": []}, "vachikata": {"f": 3625, "d": "", "e": []}, "vachikati": {"f": 3625, "d": "", "e": []}, "vachikate": {"f": 3625, "d": "", "e": []}, "vachikaya": {"f": 3625, "d": "", "e": []}, "vachikaye": {"f": 3625, "d": "", "e": []}, "vachikayi": {"f": 3625, "d": "", "e": []}, "vachikaao": {"f": 3625, "d": "", "e": []}, "vachikaaye": {"f": 3625, "d": "", "e": []}, "vachikaayi": {"f": 3625, "d": "", "e": []}, "vachikaaya": {"f": 3625, "d": "", "e": []}, "vachikaana": {"f": 3625, "d": "", "e": []}, "vachikaane": {"f": 3625, "d": "", "e": []}, "vachikaani": {"f": 3625, "d": "", "e": []}, "vachikaata": {"f": 3625, "d": "", "e": []}, "vachikaati": {"f": 3625, "d": "", "e": []}, "vachikaate": {"f": 3625, "d": "", "e": []}, "vachikaunga": {"f": 3625, "d": "", "e": []}, "vachikaungi": {"f": 3625, "d": "", "e": []}, "vachikaenge": {"f": 3625, "d": "", "e": []}, "vachikaega": {"f": 3625, "d": "", "e": []}, "vachikaegi": {"f": 3625, "d": "", "e": []}, "vachikapan": {"f": 3625, "d": "", "e": []}, "vachikaat": {"f": 3625, "d": "", "e": []}, "vachikaan": {"f": 3625, "d": "", "e": []}, "vachikaein": {"f": 3625, "d": "", "e": []}, "vachikaon": {"f": 3625, "d": "", "e": []}, "vaisha": {"f": 3625, "d": "", "e": []}, "vaishaa": {"f": 3625, "d": "", "e": []}, "vaishae": {"f": 3625, "d": "", "e": []}, "vaishai": {"f": 3625, "d": "", "e": []}, "vaishao": {"f": 3625, "d": "", "e": []}, "vaishana": {"f": 3625, "d": "", "e": []}, "vaishane": {"f": 3625, "d": "", "e": []}, "vaishani": {"f": 3625, "d": "", "e": []}, "vaishata": {"f": 3625, "d": "", "e": []}, "vaishati": {"f": 3625, "d": "", "e": []}, "vaishate": {"f": 3625, "d": "", "e": []}, "vaishaya": {"f": 3625, "d": "", "e": []}, "vaishaye": {"f": 3625, "d": "", "e": []}, "vaishayi": {"f": 3625, "d": "", "e": []}, "vaishaao": {"f": 3625, "d": "", "e": []}, "vaishaaye": {"f": 3625, "d": "", "e": []}, "vaishaayi": {"f": 3625, "d": "", "e": []}, "vaishaaya": {"f": 3625, "d": "", "e": []}, "vaishaana": {"f": 3625, "d": "", "e": []}, "vaishaane": {"f": 3625, "d": "", "e": []}, "vaishaani": {"f": 3625, "d": "", "e": []}, "vaishaata": {"f": 3625, "d": "", "e": []}, "vaishaati": {"f": 3625, "d": "", "e": []}, "vaishaate": {"f": 3625, "d": "", "e": []}, "vaishaunga": {"f": 3625, "d": "", "e": []}, "vaishaungi": {"f": 3625, "d": "", "e": []}, "vaishaenge": {"f": 3625, "d": "", "e": []}, "vaishaega": {"f": 3625, "d": "", "e": []}, "vaishaegi": {"f": 3625, "d": "", "e": []}, "vaishapan": {"f": 3625, "d": "", "e": []}, "vaishaat": {"f": 3625, "d": "", "e": []}, "vaishaan": {"f": 3625, "d": "", "e": []}, "vaishaein": {"f": 3625, "d": "", "e": []}, "vaishaon": {"f": 3625, "d": "", "e": []}, "vachy": {"f": 3625, "d": "", "e": []}, "vachya": {"f": 3625, "d": "", "e": []}, "vachye": {"f": 3625, "d": "", "e": []}, "vachyi": {"f": 3625, "d": "", "e": []}, "vachyo": {"f": 3625, "d": "", "e": []}, "vachyna": {"f": 3625, "d": "", "e": []}, "vachyne": {"f": 3625, "d": "", "e": []}, "vachyni": {"f": 3625, "d": "", "e": []}, "vachyta": {"f": 3625, "d": "", "e": []}, "vachyti": {"f": 3625, "d": "", "e": []}, "vachyte": {"f": 3625, "d": "", "e": []}, "vachyya": {"f": 3625, "d": "", "e": []}, "vachyye": {"f": 3625, "d": "", "e": []}, "vachyyi": {"f": 3625, "d": "", "e": []}, "vachyao": {"f": 3625, "d": "", "e": []}, "vachyaye": {"f": 3625, "d": "", "e": []}, "vachyayi": {"f": 3625, "d": "", "e": []}, "vachyaya": {"f": 3625, "d": "", "e": []}, "vachyana": {"f": 3625, "d": "", "e": []}, "vachyane": {"f": 3625, "d": "", "e": []}, "vachyani": {"f": 3625, "d": "", "e": []}, "vachyata": {"f": 3625, "d": "", "e": []}, "vachyati": {"f": 3625, "d": "", "e": []}, "vachyate": {"f": 3625, "d": "", "e": []}, "vachyunga": {"f": 3625, "d": "", "e": []}, "vachyungi": {"f": 3625, "d": "", "e": []}, "vachyenge": {"f": 3625, "d": "", "e": []}, "vachyega": {"f": 3625, "d": "", "e": []}, "vachyegi": {"f": 3625, "d": "", "e": []}, "vachypan": {"f": 3625, "d": "", "e": []}, "vachyat": {"f": 3625, "d": "", "e": []}, "vachyan": {"f": 3625, "d": "", "e": []}, "vachyein": {"f": 3625, "d": "", "e": []}, "vachyon": {"f": 3625, "d": "", "e": []}, "vadan": {"f": 3625, "d": "", "e": []}, "vadano": {"f": 3625, "d": "", "e": []}, "vadanna": {"f": 3625, "d": "", "e": []}, "vadanne": {"f": 3625, "d": "", "e": []}, "vadanni": {"f": 3625, "d": "", "e": []}, "vadanta": {"f": 3625, "d": "", "e": []}, "vadanti": {"f": 3625, "d": "", "e": []}, "vadante": {"f": 3625, "d": "", "e": []}, "vadanya": {"f": 3625, "d": "", "e": []}, "vadanye": {"f": 3625, "d": "", "e": []}, "vadanyi": {"f": 3625, "d": "", "e": []}, "vadanao": {"f": 3625, "d": "", "e": []}, "vadanaye": {"f": 3625, "d": "", "e": []}, "vadanayi": {"f": 3625, "d": "", "e": []}, "vadanaya": {"f": 3625, "d": "", "e": []}, "vadanana": {"f": 3625, "d": "", "e": []}, "vadanane": {"f": 3625, "d": "", "e": []}, "vadanani": {"f": 3625, "d": "", "e": []}, "vadanata": {"f": 3625, "d": "", "e": []}, "vadanati": {"f": 3625, "d": "", "e": []}, "vadanate": {"f": 3625, "d": "", "e": []}, "vadanunga": {"f": 3625, "d": "", "e": []}, "vadanungi": {"f": 3625, "d": "", "e": []}, "vadanenge": {"f": 3625, "d": "", "e": []}, "vadanega": {"f": 3625, "d": "", "e": []}, "vadanegi": {"f": 3625, "d": "", "e": []}, "vadanpan": {"f": 3625, "d": "", "e": []}, "vadanat": {"f": 3625, "d": "", "e": []}, "vadanan": {"f": 3625, "d": "", "e": []}, "vadanein": {"f": 3625, "d": "", "e": []}, "vadanon": {"f": 3625, "d": "", "e": []}, "vaibhavshalia": {"f": 3625, "d": "", "e": []}, "vaibhavshalie": {"f": 3625, "d": "", "e": []}, "vaibhavshalii": {"f": 3625, "d": "", "e": []}, "vaibhavshalio": {"f": 3625, "d": "", "e": []}, "vaibhavshalina": {"f": 3625, "d": "", "e": []}, "vaibhavshaline": {"f": 3625, "d": "", "e": []}, "vaibhavshalini": {"f": 3625, "d": "", "e": []}, "vaibhavshalita": {"f": 3625, "d": "", "e": []}, "vaibhavshaliti": {"f": 3625, "d": "", "e": []}, "vaibhavshalite": {"f": 3625, "d": "", "e": []}, "vaibhavshaliya": {"f": 3625, "d": "", "e": []}, "vaibhavshaliye": {"f": 3625, "d": "", "e": []}, "vaibhavshaliyi": {"f": 3625, "d": "", "e": []}, "vaibhavshaliao": {"f": 3625, "d": "", "e": []}, "vaibhavshaliaye": {"f": 3625, "d": "", "e": []}, "vaibhavshaliayi": {"f": 3625, "d": "", "e": []}, "vaibhavshaliaya": {"f": 3625, "d": "", "e": []}, "vaibhavshaliana": {"f": 3625, "d": "", "e": []}, "vaibhavshaliane": {"f": 3625, "d": "", "e": []}, "vaibhavshaliani": {"f": 3625, "d": "", "e": []}, "vaibhavshaliata": {"f": 3625, "d": "", "e": []}, "vaibhavshaliati": {"f": 3625, "d": "", "e": []}, "vaibhavshaliate": {"f": 3625, "d": "", "e": []}, "vaibhavshaliunga": {"f": 3625, "d": "", "e": []}, "vaibhavshaliungi": {"f": 3625, "d": "", "e": []}, "vaibhavshalienge": {"f": 3625, "d": "", "e": []}, "vaibhavshaliega": {"f": 3625, "d": "", "e": []}, "vaibhavshaliegi": {"f": 3625, "d": "", "e": []}, "vaibhavshalipan": {"f": 3625, "d": "", "e": []}, "vaibhavshaliat": {"f": 3625, "d": "", "e": []}, "vaibhavshalian": {"f": 3625, "d": "", "e": []}, "vaibhavshaliein": {"f": 3625, "d": "", "e": []}, "vaibhavshalion": {"f": 3625, "d": "", "e": []}, "vachyaa": {"f": 3625, "d": "", "e": []}, "vachyae": {"f": 3625, "d": "", "e": []}, "vachyai": {"f": 3625, "d": "", "e": []}, "vachyaao": {"f": 3625, "d": "", "e": []}, "vachyaaye": {"f": 3625, "d": "", "e": []}, "vachyaayi": {"f": 3625, "d": "", "e": []}, "vachyaaya": {"f": 3625, "d": "", "e": []}, "vachyaana": {"f": 3625, "d": "", "e": []}, "vachyaane": {"f": 3625, "d": "", "e": []}, "vachyaani": {"f": 3625, "d": "", "e": []}, "vachyaata": {"f": 3625, "d": "", "e": []}, "vachyaati": {"f": 3625, "d": "", "e": []}, "vachyaate": {"f": 3625, "d": "", "e": []}, "vachyaunga": {"f": 3625, "d": "", "e": []}, "vachyaungi": {"f": 3625, "d": "", "e": []}, "vachyaenge": {"f": 3625, "d": "", "e": []}, "vachyaega": {"f": 3625, "d": "", "e": []}, "vachyaegi": {"f": 3625, "d": "", "e": []}, "vachyapan": {"f": 3625, "d": "", "e": []}, "vachyaat": {"f": 3625, "d": "", "e": []}, "vachyaan": {"f": 3625, "d": "", "e": []}, "vachyaein": {"f": 3625, "d": "", "e": []}, "vachyaon": {"f": 3625, "d": "", "e": []}, "vaidyaka": {"f": 3625, "d": "", "e": []}, "vaidyakaa": {"f": 3625, "d": "", "e": []}, "vaidyakae": {"f": 3625, "d": "", "e": []}, "vaidyakai": {"f": 3625, "d": "", "e": []}, "vaidyakao": {"f": 3625, "d": "", "e": []}, "vaidyakana": {"f": 3625, "d": "", "e": []}, "vaidyakane": {"f": 3625, "d": "", "e": []}, "vaidyakani": {"f": 3625, "d": "", "e": []}, "vaidyakata": {"f": 3625, "d": "", "e": []}, "vaidyakati": {"f": 3625, "d": "", "e": []}, "vaidyakate": {"f": 3625, "d": "", "e": []}, "vaidyakaya": {"f": 3625, "d": "", "e": []}, "vaidyakaye": {"f": 3625, "d": "", "e": []}, "vaidyakayi": {"f": 3625, "d": "", "e": []}, "vaidyakaao": {"f": 3625, "d": "", "e": []}, "vaidyakaaye": {"f": 3625, "d": "", "e": []}, "vaidyakaayi": {"f": 3625, "d": "", "e": []}, "vaidyakaaya": {"f": 3625, "d": "", "e": []}, "vaidyakaana": {"f": 3625, "d": "", "e": []}, "vaidyakaane": {"f": 3625, "d": "", "e": []}, "vaidyakaani": {"f": 3625, "d": "", "e": []}, "vaidyakaata": {"f": 3625, "d": "", "e": []}, "vaidyakaati": {"f": 3625, "d": "", "e": []}, "vaidyakaate": {"f": 3625, "d": "", "e": []}, "vaidyakaunga": {"f": 3625, "d": "", "e": []}, "vaidyakaungi": {"f": 3625, "d": "", "e": []}, "vaidyakaenge": {"f": 3625, "d": "", "e": []}, "vaidyakaega": {"f": 3625, "d": "", "e": []}, "vaidyakaegi": {"f": 3625, "d": "", "e": []}, "vaidyakapan": {"f": 3625, "d": "", "e": []}, "vaidyakaat": {"f": 3625, "d": "", "e": []}, "vaidyakaan": {"f": 3625, "d": "", "e": []}, "vaidyakaein": {"f": 3625, "d": "", "e": []}, "vaidyakaon": {"f": 3625, "d": "", "e": []}, "vachik": {"f": 3625, "d": "", "e": []}, "vachike": {"f": 3625, "d": "", "e": []}, "vachiki": {"f": 3625, "d": "", "e": []}, "vachiko": {"f": 3625, "d": "", "e": []}, "vachikna": {"f": 3625, "d": "", "e": []}, "vachikne": {"f": 3625, "d": "", "e": []}, "vachikni": {"f": 3625, "d": "", "e": []}, "vachikta": {"f": 3625, "d": "", "e": []}, "vachikti": {"f": 3625, "d": "", "e": []}, "vachikte": {"f": 3625, "d": "", "e": []}, "vachikya": {"f": 3625, "d": "", "e": []}, "vachikye": {"f": 3625, "d": "", "e": []}, "vachikyi": {"f": 3625, "d": "", "e": []}, "vachikunga": {"f": 3625, "d": "", "e": []}, "vachikungi": {"f": 3625, "d": "", "e": []}, "vachikenge": {"f": 3625, "d": "", "e": []}, "vachikega": {"f": 3625, "d": "", "e": []}, "vachikegi": {"f": 3625, "d": "", "e": []}, "vachikpan": {"f": 3625, "d": "", "e": []}, "vachikat": {"f": 3625, "d": "", "e": []}, "vachikan": {"f": 3625, "d": "", "e": []}, "vachikein": {"f": 3625, "d": "", "e": []}, "vachikon": {"f": 3625, "d": "", "e": []}, "vadanaa": {"f": 3625, "d": "", "e": []}, "vadanae": {"f": 3625, "d": "", "e": []}, "vadanai": {"f": 3625, "d": "", "e": []}, "vadanaao": {"f": 3625, "d": "", "e": []}, "vadanaaye": {"f": 3625, "d": "", "e": []}, "vadanaayi": {"f": 3625, "d": "", "e": []}, "vadanaaya": {"f": 3625, "d": "", "e": []}, "vadanaana": {"f": 3625, "d": "", "e": []}, "vadanaane": {"f": 3625, "d": "", "e": []}, "vadanaani": {"f": 3625, "d": "", "e": []}, "vadanaata": {"f": 3625, "d": "", "e": []}, "vadanaati": {"f": 3625, "d": "", "e": []}, "vadanaate": {"f": 3625, "d": "", "e": []}, "vadanaunga": {"f": 3625, "d": "", "e": []}, "vadanaungi": {"f": 3625, "d": "", "e": []}, "vadanaenge": {"f": 3625, "d": "", "e": []}, "vadanaega": {"f": 3625, "d": "", "e": []}, "vadanaegi": {"f": 3625, "d": "", "e": []}, "vadanapan": {"f": 3625, "d": "", "e": []}, "vadanaat": {"f": 3625, "d": "", "e": []}, "vadanaan": {"f": 3625, "d": "", "e": []}, "vadanaein": {"f": 3625, "d": "", "e": []}, "vadanaon": {"f": 3625, "d": "", "e": []}, "vacchana": {"f": 3625, "d": "", "e": []}, "vacchanaa": {"f": 3625, "d": "", "e": []}, "vacchanae": {"f": 3625, "d": "", "e": []}, "vacchanai": {"f": 3625, "d": "", "e": []}, "vacchanao": {"f": 3625, "d": "", "e": []}, "vacchanana": {"f": 3625, "d": "", "e": []}, "vacchanane": {"f": 3625, "d": "", "e": []}, "vacchanani": {"f": 3625, "d": "", "e": []}, "vacchanata": {"f": 3625, "d": "", "e": []}, "vacchanati": {"f": 3625, "d": "", "e": []}, "vacchanate": {"f": 3625, "d": "", "e": []}, "vacchanaya": {"f": 3625, "d": "", "e": []}, "vacchanaye": {"f": 3625, "d": "", "e": []}, "vacchanayi": {"f": 3625, "d": "", "e": []}, "vacchanaao": {"f": 3625, "d": "", "e": []}, "vacchanaaye": {"f": 3625, "d": "", "e": []}, "vacchanaayi": {"f": 3625, "d": "", "e": []}, "vacchanaaya": {"f": 3625, "d": "", "e": []}, "vacchanaana": {"f": 3625, "d": "", "e": []}, "vacchanaane": {"f": 3625, "d": "", "e": []}, "vacchanaani": {"f": 3625, "d": "", "e": []}, "vacchanaata": {"f": 3625, "d": "", "e": []}, "vacchanaati": {"f": 3625, "d": "", "e": []}, "vacchanaate": {"f": 3625, "d": "", "e": []}, "vacchanaunga": {"f": 3625, "d": "", "e": []}, "vacchanaungi": {"f": 3625, "d": "", "e": []}, "vacchanaenge": {"f": 3625, "d": "", "e": []}, "vacchanaega": {"f": 3625, "d": "", "e": []}, "vacchanaegi": {"f": 3625, "d": "", "e": []}, "vacchanapan": {"f": 3625, "d": "", "e": []}, "vacchanaat": {"f": 3625, "d": "", "e": []}, "vacchanaan": {"f": 3625, "d": "", "e": []}, "vacchanaein": {"f": 3625, "d": "", "e": []}, "vacchanaon": {"f": 3625, "d": "", "e": []}, "vaishal": {"f": 3625, "d": "", "e": []}, "vaishala": {"f": 3625, "d": "", "e": []}, "vaishale": {"f": 3625, "d": "", "e": []}, "vaishalo": {"f": 3625, "d": "", "e": []}, "vaishalna": {"f": 3625, "d": "", "e": []}, "vaishalne": {"f": 3625, "d": "", "e": []}, "vaishalni": {"f": 3625, "d": "", "e": []}, "vaishalta": {"f": 3625, "d": "", "e": []}, "vaishalti": {"f": 3625, "d": "", "e": []}, "vaishalte": {"f": 3625, "d": "", "e": []}, "vaishalya": {"f": 3625, "d": "", "e": []}, "vaishalye": {"f": 3625, "d": "", "e": []}, "vaishalyi": {"f": 3625, "d": "", "e": []}, "vaishalao": {"f": 3625, "d": "", "e": []}, "vaishalaye": {"f": 3625, "d": "", "e": []}, "vaishalayi": {"f": 3625, "d": "", "e": []}, "vaishalaya": {"f": 3625, "d": "", "e": []}, "vaishalana": {"f": 3625, "d": "", "e": []}, "vaishalane": {"f": 3625, "d": "", "e": []}, "vaishalani": {"f": 3625, "d": "", "e": []}, "vaishalata": {"f": 3625, "d": "", "e": []}, "vaishalati": {"f": 3625, "d": "", "e": []}, "vaishalate": {"f": 3625, "d": "", "e": []}, "vaishalunga": {"f": 3625, "d": "", "e": []}, "vaishalungi": {"f": 3625, "d": "", "e": []}, "vaishalenge": {"f": 3625, "d": "", "e": []}, "vaishalega": {"f": 3625, "d": "", "e": []}, "vaishalegi": {"f": 3625, "d": "", "e": []}, "vaishalpan": {"f": 3625, "d": "", "e": []}, "vaishalat": {"f": 3625, "d": "", "e": []}, "vaishalan": {"f": 3625, "d": "", "e": []}, "vaishalein": {"f": 3625, "d": "", "e": []}, "vaishalon": {"f": 3625, "d": "", "e": []}, "vaishan": {"f": 3625, "d": "", "e": []}, "vaishano": {"f": 3625, "d": "", "e": []}, "vaishanna": {"f": 3625, "d": "", "e": []}, "vaishanne": {"f": 3625, "d": "", "e": []}, "vaishanni": {"f": 3625, "d": "", "e": []}, "vaishanta": {"f": 3625, "d": "", "e": []}, "vaishanti": {"f": 3625, "d": "", "e": []}, "vaishante": {"f": 3625, "d": "", "e": []}, "vaishanya": {"f": 3625, "d": "", "e": []}, "vaishanye": {"f": 3625, "d": "", "e": []}, "vaishanyi": {"f": 3625, "d": "", "e": []}, "vaishanao": {"f": 3625, "d": "", "e": []}, "vaishanaye": {"f": 3625, "d": "", "e": []}, "vaishanayi": {"f": 3625, "d": "", "e": []}, "vaishanaya": {"f": 3625, "d": "", "e": []}, "vaishanana": {"f": 3625, "d": "", "e": []}, "vaishanane": {"f": 3625, "d": "", "e": []}, "vaishanani": {"f": 3625, "d": "", "e": []}, "vaishanata": {"f": 3625, "d": "", "e": []}, "vaishanati": {"f": 3625, "d": "", "e": []}, "vaishanate": {"f": 3625, "d": "", "e": []}, "vaishanunga": {"f": 3625, "d": "", "e": []}, "vaishanungi": {"f": 3625, "d": "", "e": []}, "vaishanenge": {"f": 3625, "d": "", "e": []}, "vaishanega": {"f": 3625, "d": "", "e": []}, "vaishanegi": {"f": 3625, "d": "", "e": []}, "vaishanpan": {"f": 3625, "d": "", "e": []}, "vaishanat": {"f": 3625, "d": "", "e": []}, "vaishanan": {"f": 3625, "d": "", "e": []}, "vaishanein": {"f": 3625, "d": "", "e": []}, "vaishanon": {"f": 3625, "d": "", "e": []}, "vadhava": {"f": 3625, "d": "", "e": []}, "vadhavaa": {"f": 3625, "d": "", "e": []}, "vadhavae": {"f": 3625, "d": "", "e": []}, "vadhavai": {"f": 3625, "d": "", "e": []}, "vadhavao": {"f": 3625, "d": "", "e": []}, "vadhavana": {"f": 3625, "d": "", "e": []}, "vadhavane": {"f": 3625, "d": "", "e": []}, "vadhavani": {"f": 3625, "d": "", "e": []}, "vadhavata": {"f": 3625, "d": "", "e": []}, "vadhavati": {"f": 3625, "d": "", "e": []}, "vadhavate": {"f": 3625, "d": "", "e": []}, "vadhavaya": {"f": 3625, "d": "", "e": []}, "vadhavaye": {"f": 3625, "d": "", "e": []}, "vadhavayi": {"f": 3625, "d": "", "e": []}, "vadhavaao": {"f": 3625, "d": "", "e": []}, "vadhavaayi": {"f": 3625, "d": "", "e": []}, "vadhavaani": {"f": 3625, "d": "", "e": []}, "vadhavaunga": {"f": 3625, "d": "", "e": []}, "vadhavaungi": {"f": 3625, "d": "", "e": []}, "vadhavaenge": {"f": 3625, "d": "", "e": []}, "vadhavaega": {"f": 3625, "d": "", "e": []}, "vadhavaegi": {"f": 3625, "d": "", "e": []}, "vadhavapan": {"f": 3625, "d": "", "e": []}, "vadhavaat": {"f": 3625, "d": "", "e": []}, "vadhavaan": {"f": 3625, "d": "", "e": []}, "vadhavaein": {"f": 3625, "d": "", "e": []}, "vadhavaon": {"f": 3625, "d": "", "e": []}, "vaish": {"f": 3625, "d": "", "e": []}, "vaishe": {"f": 3625, "d": "", "e": []}, "vaishi": {"f": 3625, "d": "", "e": []}, "vaisho": {"f": 3625, "d": "", "e": []}, "vaishna": {"f": 3625, "d": "", "e": []}, "vaishne": {"f": 3625, "d": "", "e": []}, "vaishni": {"f": 3625, "d": "", "e": []}, "vaishta": {"f": 3625, "d": "", "e": []}, "vaishti": {"f": 3625, "d": "", "e": []}, "vaishte": {"f": 3625, "d": "", "e": []}, "vaishya": {"f": 3625, "d": "", "e": []}, "vaishye": {"f": 3625, "d": "", "e": []}, "vaishyi": {"f": 3625, "d": "", "e": []}, "vaishunga": {"f": 3625, "d": "", "e": []}, "vaishungi": {"f": 3625, "d": "", "e": []}, "vaishenge": {"f": 3625, "d": "", "e": []}, "vaishega": {"f": 3625, "d": "", "e": []}, "vaishegi": {"f": 3625, "d": "", "e": []}, "vaishpan": {"f": 3625, "d": "", "e": []}, "vaishat": {"f": 3625, "d": "", "e": []}, "vaishein": {"f": 3625, "d": "", "e": []}, "vaishon": {"f": 3625, "d": "", "e": []}, "vacchane": {"f": 3625, "d": "", "e": []}, "vacchani": {"f": 3625, "d": "", "e": []}, "vacchano": {"f": 3625, "d": "", "e": []}, "vacchanna": {"f": 3625, "d": "", "e": []}, "vacchanne": {"f": 3625, "d": "", "e": []}, "vacchanni": {"f": 3625, "d": "", "e": []}, "vacchanta": {"f": 3625, "d": "", "e": []}, "vacchanti": {"f": 3625, "d": "", "e": []}, "vacchante": {"f": 3625, "d": "", "e": []}, "vacchanya": {"f": 3625, "d": "", "e": []}, "vacchanye": {"f": 3625, "d": "", "e": []}, "vacchanyi": {"f": 3625, "d": "", "e": []}, "vacchanunga": {"f": 3625, "d": "", "e": []}, "vacchanungi": {"f": 3625, "d": "", "e": []}, "vacchanenge": {"f": 3625, "d": "", "e": []}, "vacchanega": {"f": 3625, "d": "", "e": []}, "vacchanegi": {"f": 3625, "d": "", "e": []}, "vacchanpan": {"f": 3625, "d": "", "e": []}, "vacchanat": {"f": 3625, "d": "", "e": []}, "vacchanan": {"f": 3625, "d": "", "e": []}, "vacchanein": {"f": 3625, "d": "", "e": []}, "vacchanon": {"f": 3625, "d": "", "e": []}, "vadhav": {"f": 3625, "d": "", "e": []}, "vadhave": {"f": 3625, "d": "", "e": []}, "vadhavi": {"f": 3625, "d": "", "e": []}, "vadhavo": {"f": 3625, "d": "", "e": []}, "vadhavna": {"f": 3625, "d": "", "e": []}, "vadhavne": {"f": 3625, "d": "", "e": []}, "vadhavni": {"f": 3625, "d": "", "e": []}, "vadhavta": {"f": 3625, "d": "", "e": []}, "vadhavti": {"f": 3625, "d": "", "e": []}, "vadhavte": {"f": 3625, "d": "", "e": []}, "vadhavya": {"f": 3625, "d": "", "e": []}, "vadhavye": {"f": 3625, "d": "", "e": []}, "vadhavyi": {"f": 3625, "d": "", "e": []}, "vadhavunga": {"f": 3625, "d": "", "e": []}, "vadhavungi": {"f": 3625, "d": "", "e": []}, "vadhavenge": {"f": 3625, "d": "", "e": []}, "vadhavega": {"f": 3625, "d": "", "e": []}, "vadhavegi": {"f": 3625, "d": "", "e": []}, "vadhavpan": {"f": 3625, "d": "", "e": []}, "vadhavat": {"f": 3625, "d": "", "e": []}, "vadhavan": {"f": 3625, "d": "", "e": []}, "vadhavein": {"f": 3625, "d": "", "e": []}, "vadhavon": {"f": 3625, "d": "", "e": []}, "vadyak": {"f": 3625, "d": "", "e": []}, "vadyaka": {"f": 3625, "d": "", "e": []}, "vadyake": {"f": 3625, "d": "", "e": []}, "vadyaki": {"f": 3625, "d": "", "e": []}, "vadyako": {"f": 3625, "d": "", "e": []}, "vadyakna": {"f": 3625, "d": "", "e": []}, "vadyakne": {"f": 3625, "d": "", "e": []}, "vadyakni": {"f": 3625, "d": "", "e": []}, "vadyakta": {"f": 3625, "d": "", "e": []}, "vadyakti": {"f": 3625, "d": "", "e": []}, "vadyakte": {"f": 3625, "d": "", "e": []}, "vadyakya": {"f": 3625, "d": "", "e": []}, "vadyakye": {"f": 3625, "d": "", "e": []}, "vadyakyi": {"f": 3625, "d": "", "e": []}, "vadyakao": {"f": 3625, "d": "", "e": []}, "vadyakaye": {"f": 3625, "d": "", "e": []}, "vadyakayi": {"f": 3625, "d": "", "e": []}, "vadyakaya": {"f": 3625, "d": "", "e": []}, "vadyakana": {"f": 3625, "d": "", "e": []}, "vadyakane": {"f": 3625, "d": "", "e": []}, "vadyakani": {"f": 3625, "d": "", "e": []}, "vadyakata": {"f": 3625, "d": "", "e": []}, "vadyakati": {"f": 3625, "d": "", "e": []}, "vadyakate": {"f": 3625, "d": "", "e": []}, "vadyakunga": {"f": 3625, "d": "", "e": []}, "vadyakungi": {"f": 3625, "d": "", "e": []}, "vadyakenge": {"f": 3625, "d": "", "e": []}, "vadyakega": {"f": 3625, "d": "", "e": []}, "vadyakegi": {"f": 3625, "d": "", "e": []}, "vadyakpan": {"f": 3625, "d": "", "e": []}, "vadyakat": {"f": 3625, "d": "", "e": []}, "vadyakan": {"f": 3625, "d": "", "e": []}, "vadyakein": {"f": 3625, "d": "", "e": []}, "vadyakon": {"f": 3625, "d": "", "e": []}, "vadania": {"f": 3625, "d": "", "e": []}, "vadanie": {"f": 3625, "d": "", "e": []}, "vadanii": {"f": 3625, "d": "", "e": []}, "vadanio": {"f": 3625, "d": "", "e": []}, "vadanina": {"f": 3625, "d": "", "e": []}, "vadanine": {"f": 3625, "d": "", "e": []}, "vadanini": {"f": 3625, "d": "", "e": []}, "vadanita": {"f": 3625, "d": "", "e": []}, "vadaniti": {"f": 3625, "d": "", "e": []}, "vadanite": {"f": 3625, "d": "", "e": []}, "vadaniya": {"f": 3625, "d": "", "e": []}, "vadaniye": {"f": 3625, "d": "", "e": []}, "vadaniyi": {"f": 3625, "d": "", "e": []}, "vadaniao": {"f": 3625, "d": "", "e": []}, "vadaniaye": {"f": 3625, "d": "", "e": []}, "vadaniayi": {"f": 3625, "d": "", "e": []}, "vadaniaya": {"f": 3625, "d": "", "e": []}, "vadaniana": {"f": 3625, "d": "", "e": []}, "vadaniane": {"f": 3625, "d": "", "e": []}, "vadaniani": {"f": 3625, "d": "", "e": []}, "vadaniata": {"f": 3625, "d": "", "e": []}, "vadaniati": {"f": 3625, "d": "", "e": []}, "vadaniate": {"f": 3625, "d": "", "e": []}, "vadaniunga": {"f": 3625, "d": "", "e": []}, "vadaniungi": {"f": 3625, "d": "", "e": []}, "vadanienge": {"f": 3625, "d": "", "e": []}, "vadaniega": {"f": 3625, "d": "", "e": []}, "vadaniegi": {"f": 3625, "d": "", "e": []}, "vadanipan": {"f": 3625, "d": "", "e": []}, "vadaniat": {"f": 3625, "d": "", "e": []}, "vadanian": {"f": 3625, "d": "", "e": []}, "vadaniein": {"f": 3625, "d": "", "e": []}, "vadanion": {"f": 3625, "d": "", "e": []}, "vadyakaa": {"f": 3625, "d": "", "e": []}, "vadyakae": {"f": 3625, "d": "", "e": []}, "vadyakai": {"f": 3625, "d": "", "e": []}, "vadyakaao": {"f": 3625, "d": "", "e": []}, "vadyakaaye": {"f": 3625, "d": "", "e": []}, "vadyakaayi": {"f": 3625, "d": "", "e": []}, "vadyakaaya": {"f": 3625, "d": "", "e": []}, "vadyakaana": {"f": 3625, "d": "", "e": []}, "vadyakaane": {"f": 3625, "d": "", "e": []}, "vadyakaani": {"f": 3625, "d": "", "e": []}, "vadyakaata": {"f": 3625, "d": "", "e": []}, "vadyakaati": {"f": 3625, "d": "", "e": []}, "vadyakaate": {"f": 3625, "d": "", "e": []}, "vadyakaunga": {"f": 3625, "d": "", "e": []}, "vadyakaungi": {"f": 3625, "d": "", "e": []}, "vadyakaenge": {"f": 3625, "d": "", "e": []}, "vadyakaega": {"f": 3625, "d": "", "e": []}, "vadyakaegi": {"f": 3625, "d": "", "e": []}, "vadyakapan": {"f": 3625, "d": "", "e": []}, "vadyakaat": {"f": 3625, "d": "", "e": []}, "vadyakaan": {"f": 3625, "d": "", "e": []}, "vadyakaein": {"f": 3625, "d": "", "e": []}, "vadyakaon": {"f": 3625, "d": "", "e": []}, "vadikaa": {"f": 3625, "d": "", "e": []}, "vadikae": {"f": 3625, "d": "", "e": []}, "vadikai": {"f": 3625, "d": "", "e": []}, "vadikaao": {"f": 3625, "d": "", "e": []}, "vadikaaye": {"f": 3625, "d": "", "e": []}, "vadikaayi": {"f": 3625, "d": "", "e": []}, "vadikaaya": {"f": 3625, "d": "", "e": []}, "vadikaana": {"f": 3625, "d": "", "e": []}, "vadikaane": {"f": 3625, "d": "", "e": []}, "vadikaani": {"f": 3625, "d": "", "e": []}, "vadikaata": {"f": 3625, "d": "", "e": []}, "vadikaati": {"f": 3625, "d": "", "e": []}, "vadikaate": {"f": 3625, "d": "", "e": []}, "vadikaunga": {"f": 3625, "d": "", "e": []}, "vadikaungi": {"f": 3625, "d": "", "e": []}, "vadikaenge": {"f": 3625, "d": "", "e": []}, "vadikaega": {"f": 3625, "d": "", "e": []}, "vadikaegi": {"f": 3625, "d": "", "e": []}, "vadikapan": {"f": 3625, "d": "", "e": []}, "vadikaat": {"f": 3625, "d": "", "e": []}, "vadikaan": {"f": 3625, "d": "", "e": []}, "vadikaein": {"f": 3625, "d": "", "e": []}, "vadikaon": {"f": 3625, "d": "", "e": []}, "vaidyak": {"f": 3625, "d": "", "e": []}, "vaidyake": {"f": 3625, "d": "", "e": []}, "vaidyaki": {"f": 3625, "d": "", "e": []}, "vaidyako": {"f": 3625, "d": "", "e": []}, "vaidyakna": {"f": 3625, "d": "", "e": []}, "vaidyakne": {"f": 3625, "d": "", "e": []}, "vaidyakni": {"f": 3625, "d": "", "e": []}, "vaidyakta": {"f": 3625, "d": "", "e": []}, "vaidyakti": {"f": 3625, "d": "", "e": []}, "vaidyakte": {"f": 3625, "d": "", "e": []}, "vaidyakya": {"f": 3625, "d": "", "e": []}, "vaidyakye": {"f": 3625, "d": "", "e": []}, "vaidyakyi": {"f": 3625, "d": "", "e": []}, "vaidyakunga": {"f": 3625, "d": "", "e": []}, "vaidyakungi": {"f": 3625, "d": "", "e": []}, "vaidyakenge": {"f": 3625, "d": "", "e": []}, "vaidyakega": {"f": 3625, "d": "", "e": []}, "vaidyakegi": {"f": 3625, "d": "", "e": []}, "vaidyakpan": {"f": 3625, "d": "", "e": []}, "vaidyakat": {"f": 3625, "d": "", "e": []}, "vaidyakan": {"f": 3625, "d": "", "e": []}, "vaidyakein": {"f": 3625, "d": "", "e": []}, "vaidyakon": {"f": 3625, "d": "", "e": []}, "vaishnave": {"f": 3625, "d": "", "e": []}, "vaishnavo": {"f": 3625, "d": "", "e": []}, "vaishnavna": {"f": 3625, "d": "", "e": []}, "vaishnavne": {"f": 3625, "d": "", "e": []}, "vaishnavni": {"f": 3625, "d": "", "e": []}, "vaishnavta": {"f": 3625, "d": "", "e": []}, "vaishnavti": {"f": 3625, "d": "", "e": []}, "vaishnavte": {"f": 3625, "d": "", "e": []}, "vaishnavya": {"f": 3625, "d": "", "e": []}, "vaishnavye": {"f": 3625, "d": "", "e": []}, "vaishnavyi": {"f": 3625, "d": "", "e": []}, "vaishnavunga": {"f": 3625, "d": "", "e": []}, "vaishnavungi": {"f": 3625, "d": "", "e": []}, "vaishnavenge": {"f": 3625, "d": "", "e": []}, "vaishnavega": {"f": 3625, "d": "", "e": []}, "vaishnavegi": {"f": 3625, "d": "", "e": []}, "vaishnavpan": {"f": 3625, "d": "", "e": []}, "vaishnavat": {"f": 3625, "d": "", "e": []}, "vaishnavan": {"f": 3625, "d": "", "e": []}, "vaishnavein": {"f": 3625, "d": "", "e": []}, "vaishnavon": {"f": 3625, "d": "", "e": []}, "vaidye": {"f": 3625, "d": "", "e": []}, "vaidyi": {"f": 3625, "d": "", "e": []}, "vaidyo": {"f": 3625, "d": "", "e": []}, "vaidyna": {"f": 3625, "d": "", "e": []}, "vaidyne": {"f": 3625, "d": "", "e": []}, "vaidyni": {"f": 3625, "d": "", "e": []}, "vaidyta": {"f": 3625, "d": "", "e": []}, "vaidyti": {"f": 3625, "d": "", "e": []}, "vaidyte": {"f": 3625, "d": "", "e": []}, "vaidyya": {"f": 3625, "d": "", "e": []}, "vaidyye": {"f": 3625, "d": "", "e": []}, "vaidyyi": {"f": 3625, "d": "", "e": []}, "vaidyunga": {"f": 3625, "d": "", "e": []}, "vaidyungi": {"f": 3625, "d": "", "e": []}, "vaidyenge": {"f": 3625, "d": "", "e": []}, "vaidyega": {"f": 3625, "d": "", "e": []}, "vaidyegi": {"f": 3625, "d": "", "e": []}, "vaidypan": {"f": 3625, "d": "", "e": []}, "vaidyat": {"f": 3625, "d": "", "e": []}, "vaidyan": {"f": 3625, "d": "", "e": []}, "vaidyein": {"f": 3625, "d": "", "e": []}, "vaidyon": {"f": 3625, "d": "", "e": []}, "vadhu": {"f": 3625, "d": "", "e": []}, "vadhua": {"f": 3625, "d": "", "e": []}, "vadhue": {"f": 3625, "d": "", "e": []}, "vadhui": {"f": 3625, "d": "", "e": []}, "vadhuo": {"f": 3625, "d": "", "e": []}, "vadhuna": {"f": 3625, "d": "", "e": []}, "vadhune": {"f": 3625, "d": "", "e": []}, "vadhuni": {"f": 3625, "d": "", "e": []}, "vadhuta": {"f": 3625, "d": "", "e": []}, "vadhuti": {"f": 3625, "d": "", "e": []}, "vadhute": {"f": 3625, "d": "", "e": []}, "vadhuya": {"f": 3625, "d": "", "e": []}, "vadhuye": {"f": 3625, "d": "", "e": []}, "vadhuyi": {"f": 3625, "d": "", "e": []}, "vadhuao": {"f": 3625, "d": "", "e": []}, "vadhuaye": {"f": 3625, "d": "", "e": []}, "vadhuayi": {"f": 3625, "d": "", "e": []}, "vadhuaya": {"f": 3625, "d": "", "e": []}, "vadhuana": {"f": 3625, "d": "", "e": []}, "vadhuane": {"f": 3625, "d": "", "e": []}, "vadhuani": {"f": 3625, "d": "", "e": []}, "vadhuata": {"f": 3625, "d": "", "e": []}, "vadhuati": {"f": 3625, "d": "", "e": []}, "vadhuate": {"f": 3625, "d": "", "e": []}, "vadhuunga": {"f": 3625, "d": "", "e": []}, "vadhuungi": {"f": 3625, "d": "", "e": []}, "vadhuenge": {"f": 3625, "d": "", "e": []}, "vadhuega": {"f": 3625, "d": "", "e": []}, "vadhuegi": {"f": 3625, "d": "", "e": []}, "vadhupan": {"f": 3625, "d": "", "e": []}, "vadhuat": {"f": 3625, "d": "", "e": []}, "vadhuan": {"f": 3625, "d": "", "e": []}, "vadhuein": {"f": 3625, "d": "", "e": []}, "vadhuon": {"f": 3625, "d": "", "e": []}, "vaisaa": {"f": 3625, "d": "", "e": []}, "vaisaaa": {"f": 3625, "d": "", "e": []}, "vaisae": {"f": 3625, "d": "", "e": []}, "vaisai": {"f": 3625, "d": "", "e": []}, "vaisao": {"f": 3625, "d": "", "e": []}, "vaisana": {"f": 3625, "d": "", "e": []}, "vaisane": {"f": 3625, "d": "", "e": []}, "vaisani": {"f": 3625, "d": "", "e": []}, "vaisata": {"f": 3625, "d": "", "e": []}, "vaisati": {"f": 3625, "d": "", "e": []}, "vaisate": {"f": 3625, "d": "", "e": []}, "vaisaya": {"f": 3625, "d": "", "e": []}, "vaisaye": {"f": 3625, "d": "", "e": []}, "vaisayi": {"f": 3625, "d": "", "e": []}, "vaisaao": {"f": 3625, "d": "", "e": []}, "vaisaaye": {"f": 3625, "d": "", "e": []}, "vaisaayi": {"f": 3625, "d": "", "e": []}, "vaisaaya": {"f": 3625, "d": "", "e": []}, "vaisaana": {"f": 3625, "d": "", "e": []}, "vaisaane": {"f": 3625, "d": "", "e": []}, "vaisaani": {"f": 3625, "d": "", "e": []}, "vaisaata": {"f": 3625, "d": "", "e": []}, "vaisaati": {"f": 3625, "d": "", "e": []}, "vaisaate": {"f": 3625, "d": "", "e": []}, "vaisaunga": {"f": 3625, "d": "", "e": []}, "vaisaungi": {"f": 3625, "d": "", "e": []}, "vaisaenge": {"f": 3625, "d": "", "e": []}, "vaisaega": {"f": 3625, "d": "", "e": []}, "vaisaegi": {"f": 3625, "d": "", "e": []}, "vaisapan": {"f": 3625, "d": "", "e": []}, "vaisaat": {"f": 3625, "d": "", "e": []}, "vaisaan": {"f": 3625, "d": "", "e": []}, "vaisaein": {"f": 3625, "d": "", "e": []}, "vaisaon": {"f": 3625, "d": "", "e": []}, "vania": {"f": 3625, "d": "", "e": []}, "vaniaa": {"f": 3625, "d": "", "e": []}, "vanie": {"f": 3625, "d": "", "e": []}, "vanii": {"f": 3625, "d": "", "e": []}, "vanio": {"f": 3625, "d": "", "e": []}, "vanina": {"f": 3625, "d": "", "e": []}, "vanine": {"f": 3625, "d": "", "e": []}, "vanini": {"f": 3625, "d": "", "e": []}, "vanita": {"f": 3625, "d": "", "e": []}, "vaniti": {"f": 3625, "d": "", "e": []}, "vanite": {"f": 3625, "d": "", "e": []}, "vaniya": {"f": 3625, "d": "", "e": []}, "vaniye": {"f": 3625, "d": "", "e": []}, "vaniyi": {"f": 3625, "d": "", "e": []}, "vaniao": {"f": 3625, "d": "", "e": []}, "vaniaye": {"f": 3625, "d": "", "e": []}, "vaniayi": {"f": 3625, "d": "", "e": []}, "vaniaya": {"f": 3625, "d": "", "e": []}, "vaniana": {"f": 3625, "d": "", "e": []}, "vaniane": {"f": 3625, "d": "", "e": []}, "vaniani": {"f": 3625, "d": "", "e": []}, "vaniata": {"f": 3625, "d": "", "e": []}, "vaniati": {"f": 3625, "d": "", "e": []}, "vaniate": {"f": 3625, "d": "", "e": []}, "vaniunga": {"f": 3625, "d": "", "e": []}, "vaniungi": {"f": 3625, "d": "", "e": []}, "vanienge": {"f": 3625, "d": "", "e": []}, "vaniega": {"f": 3625, "d": "", "e": []}, "vaniegi": {"f": 3625, "d": "", "e": []}, "vanipan": {"f": 3625, "d": "", "e": []}, "vaniat": {"f": 3625, "d": "", "e": []}, "vanian": {"f": 3625, "d": "", "e": []}, "vaniein": {"f": 3625, "d": "", "e": []}, "vanion": {"f": 3625, "d": "", "e": []}, "vahana": {"f": 3625, "d": "", "e": []}, "vahanaa": {"f": 3625, "d": "", "e": []}, "vahane": {"f": 3625, "d": "", "e": []}, "vahani": {"f": 3625, "d": "", "e": []}, "vahano": {"f": 3625, "d": "", "e": []}, "vahanna": {"f": 3625, "d": "", "e": []}, "vahanne": {"f": 3625, "d": "", "e": []}, "vahanni": {"f": 3625, "d": "", "e": []}, "vahanta": {"f": 3625, "d": "", "e": []}, "vahanti": {"f": 3625, "d": "", "e": []}, "vahante": {"f": 3625, "d": "", "e": []}, "vahanya": {"f": 3625, "d": "", "e": []}, "vahanye": {"f": 3625, "d": "", "e": []}, "vahanyi": {"f": 3625, "d": "", "e": []}, "vahanao": {"f": 3625, "d": "", "e": []}, "vahanaye": {"f": 3625, "d": "", "e": []}, "vahanayi": {"f": 3625, "d": "", "e": []}, "vahanaya": {"f": 3625, "d": "", "e": []}, "vahanana": {"f": 3625, "d": "", "e": []}, "vahanane": {"f": 3625, "d": "", "e": []}, "vahanani": {"f": 3625, "d": "", "e": []}, "vahanata": {"f": 3625, "d": "", "e": []}, "vahanati": {"f": 3625, "d": "", "e": []}, "vahanate": {"f": 3625, "d": "", "e": []}, "vahanunga": {"f": 3625, "d": "", "e": []}, "vahanungi": {"f": 3625, "d": "", "e": []}, "vahanenge": {"f": 3625, "d": "", "e": []}, "vahanega": {"f": 3625, "d": "", "e": []}, "vahanegi": {"f": 3625, "d": "", "e": []}, "vahanpan": {"f": 3625, "d": "", "e": []}, "vahanat": {"f": 3625, "d": "", "e": []}, "vahanan": {"f": 3625, "d": "", "e": []}, "vahanein": {"f": 3625, "d": "", "e": []}, "vahanon": {"f": 3625, "d": "", "e": []}, "vahaa": {"f": 3625, "d": "", "e": []}, "vahaaa": {"f": 3625, "d": "", "e": []}, "vahae": {"f": 3625, "d": "", "e": []}, "vahai": {"f": 3625, "d": "", "e": []}, "vahao": {"f": 3625, "d": "", "e": []}, "vahata": {"f": 3625, "d": "", "e": []}, "vahati": {"f": 3625, "d": "", "e": []}, "vahate": {"f": 3625, "d": "", "e": []}, "vahaya": {"f": 3625, "d": "", "e": []}, "vahaye": {"f": 3625, "d": "", "e": []}, "vahayi": {"f": 3625, "d": "", "e": []}, "vahaao": {"f": 3625, "d": "", "e": []}, "vahaaye": {"f": 3625, "d": "", "e": []}, "vahaayi": {"f": 3625, "d": "", "e": []}, "vahaaya": {"f": 3625, "d": "", "e": []}, "vahaana": {"f": 3625, "d": "", "e": []}, "vahaane": {"f": 3625, "d": "", "e": []}, "vahaani": {"f": 3625, "d": "", "e": []}, "vahaata": {"f": 3625, "d": "", "e": []}, "vahaati": {"f": 3625, "d": "", "e": []}, "vahaate": {"f": 3625, "d": "", "e": []}, "vahaunga": {"f": 3625, "d": "", "e": []}, "vahaungi": {"f": 3625, "d": "", "e": []}, "vahaenge": {"f": 3625, "d": "", "e": []}, "vahaega": {"f": 3625, "d": "", "e": []}, "vahaegi": {"f": 3625, "d": "", "e": []}, "vahapan": {"f": 3625, "d": "", "e": []}, "vahaat": {"f": 3625, "d": "", "e": []}, "vahaan": {"f": 3625, "d": "", "e": []}, "vahaein": {"f": 3625, "d": "", "e": []}, "vahaon": {"f": 3625, "d": "", "e": []}, "vatana": {"f": 3625, "d": "", "e": []}, "vatanaa": {"f": 3625, "d": "", "e": []}, "vatane": {"f": 3625, "d": "", "e": []}, "vatani": {"f": 3625, "d": "", "e": []}, "vatano": {"f": 3625, "d": "", "e": []}, "vatanna": {"f": 3625, "d": "", "e": []}, "vatanne": {"f": 3625, "d": "", "e": []}, "vatanni": {"f": 3625, "d": "", "e": []}, "vatanta": {"f": 3625, "d": "", "e": []}, "vatanti": {"f": 3625, "d": "", "e": []}, "vatante": {"f": 3625, "d": "", "e": []}, "vatanya": {"f": 3625, "d": "", "e": []}, "vatanye": {"f": 3625, "d": "", "e": []}, "vatanyi": {"f": 3625, "d": "", "e": []}, "vatanao": {"f": 3625, "d": "", "e": []}, "vatanaye": {"f": 3625, "d": "", "e": []}, "vatanayi": {"f": 3625, "d": "", "e": []}, "vatanaya": {"f": 3625, "d": "", "e": []}, "vatanana": {"f": 3625, "d": "", "e": []}, "vatanane": {"f": 3625, "d": "", "e": []}, "vatanani": {"f": 3625, "d": "", "e": []}, "vatanata": {"f": 3625, "d": "", "e": []}, "vatanati": {"f": 3625, "d": "", "e": []}, "vatanate": {"f": 3625, "d": "", "e": []}, "vatanunga": {"f": 3625, "d": "", "e": []}, "vatanungi": {"f": 3625, "d": "", "e": []}, "vatanenge": {"f": 3625, "d": "", "e": []}, "vatanega": {"f": 3625, "d": "", "e": []}, "vatanegi": {"f": 3625, "d": "", "e": []}, "vatanpan": {"f": 3625, "d": "", "e": []}, "vatanat": {"f": 3625, "d": "", "e": []}, "vatanan": {"f": 3625, "d": "", "e": []}, "vatanein": {"f": 3625, "d": "", "e": []}, "vatanon": {"f": 3625, "d": "", "e": []}, "valaa": {"f": 3625, "d": "", "e": []}, "vale": {"f": 3625, "d": "", "e": []}, "vali": {"f": 3625, "d": "", "e": []}, "valo": {"f": 3625, "d": "", "e": []}, "valna": {"f": 3625, "d": "", "e": []}, "valne": {"f": 3625, "d": "", "e": []}, "valni": {"f": 3625, "d": "", "e": []}, "valta": {"f": 3625, "d": "", "e": []}, "valti": {"f": 3625, "d": "", "e": []}, "valte": {"f": 3625, "d": "", "e": []}, "valya": {"f": 3625, "d": "", "e": []}, "valye": {"f": 3625, "d": "", "e": []}, "valyi": {"f": 3625, "d": "", "e": []}, "valao": {"f": 3625, "d": "", "e": []}, "valaye": {"f": 3625, "d": "", "e": []}, "valayi": {"f": 3625, "d": "", "e": []}, "valana": {"f": 3625, "d": "", "e": []}, "valane": {"f": 3625, "d": "", "e": []}, "valani": {"f": 3625, "d": "", "e": []}, "valata": {"f": 3625, "d": "", "e": []}, "valati": {"f": 3625, "d": "", "e": []}, "valate": {"f": 3625, "d": "", "e": []}, "valunga": {"f": 3625, "d": "", "e": []}, "valungi": {"f": 3625, "d": "", "e": []}, "valenge": {"f": 3625, "d": "", "e": []}, "valega": {"f": 3625, "d": "", "e": []}, "valegi": {"f": 3625, "d": "", "e": []}, "valvaana": {"f": 3625, "d": "", "e": []}, "valvaane": {"f": 3625, "d": "", "e": []}, "valvaaya": {"f": 3625, "d": "", "e": []}, "valvaaye": {"f": 3625, "d": "", "e": []}, "valvaata": {"f": 3625, "d": "", "e": []}, "valvaati": {"f": 3625, "d": "", "e": []}, "valvaate": {"f": 3625, "d": "", "e": []}, "valpan": {"f": 3625, "d": "", "e": []}, "valat": {"f": 3625, "d": "", "e": []}, "valan": {"f": 3625, "d": "", "e": []}, "valein": {"f": 3625, "d": "", "e": []}, "valon": {"f": 3625, "d": "", "e": []}, "voa": {"f": 3625, "d": "", "e": []}, "voaa": {"f": 3625, "d": "", "e": []}, "voe": {"f": 3625, "d": "", "e": []}, "voi": {"f": 3625, "d": "", "e": []}, "voo": {"f": 3625, "d": "", "e": []}, "vona": {"f": 3625, "d": "", "e": []}, "vone": {"f": 3625, "d": "", "e": []}, "voni": {"f": 3625, "d": "", "e": []}, "vota": {"f": 3625, "d": "", "e": []}, "voti": {"f": 3625, "d": "", "e": []}, "vote": {"f": 3625, "d": "", "e": []}, "voya": {"f": 3625, "d": "", "e": []}, "voye": {"f": 3625, "d": "", "e": []}, "voyi": {"f": 3625, "d": "", "e": []}, "voao": {"f": 3625, "d": "", "e": []}, "voaye": {"f": 3625, "d": "", "e": []}, "voayi": {"f": 3625, "d": "", "e": []}, "voaya": {"f": 3625, "d": "", "e": []}, "voana": {"f": 3625, "d": "", "e": []}, "voane": {"f": 3625, "d": "", "e": []}, "voani": {"f": 3625, "d": "", "e": []}, "voata": {"f": 3625, "d": "", "e": []}, "voati": {"f": 3625, "d": "", "e": []}, "voate": {"f": 3625, "d": "", "e": []}, "vounga": {"f": 3625, "d": "", "e": []}, "voungi": {"f": 3625, "d": "", "e": []}, "voenge": {"f": 3625, "d": "", "e": []}, "voega": {"f": 3625, "d": "", "e": []}, "voegi": {"f": 3625, "d": "", "e": []}, "vovaana": {"f": 3625, "d": "", "e": []}, "vovaane": {"f": 3625, "d": "", "e": []}, "vovaaya": {"f": 3625, "d": "", "e": []}, "vovaaye": {"f": 3625, "d": "", "e": []}, "vovaata": {"f": 3625, "d": "", "e": []}, "vovaati": {"f": 3625, "d": "", "e": []}, "vovaate": {"f": 3625, "d": "", "e": []}, "vopan": {"f": 3625, "d": "", "e": []}, "vogiri": {"f": 3625, "d": "", "e": []}, "voat": {"f": 3625, "d": "", "e": []}, "voan": {"f": 3625, "d": "", "e": []}, "voein": {"f": 3625, "d": "", "e": []}, "voon": {"f": 3625, "d": "", "e": []}, "vaisea": {"f": 3625, "d": "", "e": []}, "vaiseaa": {"f": 3625, "d": "", "e": []}, "vaisee": {"f": 3625, "d": "", "e": []}, "vaisei": {"f": 3625, "d": "", "e": []}, "vaiseo": {"f": 3625, "d": "", "e": []}, "vaisena": {"f": 3625, "d": "", "e": []}, "vaisene": {"f": 3625, "d": "", "e": []}, "vaiseni": {"f": 3625, "d": "", "e": []}, "vaiseta": {"f": 3625, "d": "", "e": []}, "vaiseti": {"f": 3625, "d": "", "e": []}, "vaisete": {"f": 3625, "d": "", "e": []}, "vaiseya": {"f": 3625, "d": "", "e": []}, "vaiseye": {"f": 3625, "d": "", "e": []}, "vaiseyi": {"f": 3625, "d": "", "e": []}, "vaiseao": {"f": 3625, "d": "", "e": []}, "vaiseaye": {"f": 3625, "d": "", "e": []}, "vaiseayi": {"f": 3625, "d": "", "e": []}, "vaiseaya": {"f": 3625, "d": "", "e": []}, "vaiseana": {"f": 3625, "d": "", "e": []}, "vaiseane": {"f": 3625, "d": "", "e": []}, "vaiseani": {"f": 3625, "d": "", "e": []}, "vaiseata": {"f": 3625, "d": "", "e": []}, "vaiseati": {"f": 3625, "d": "", "e": []}, "vaiseate": {"f": 3625, "d": "", "e": []}, "vaiseunga": {"f": 3625, "d": "", "e": []}, "vaiseungi": {"f": 3625, "d": "", "e": []}, "vaiseenge": {"f": 3625, "d": "", "e": []}, "vaiseega": {"f": 3625, "d": "", "e": []}, "vaiseegi": {"f": 3625, "d": "", "e": []}, "vaisepan": {"f": 3625, "d": "", "e": []}, "vaiseat": {"f": 3625, "d": "", "e": []}, "vaisean": {"f": 3625, "d": "", "e": []}, "vaiseein": {"f": 3625, "d": "", "e": []}, "vaiseon": {"f": 3625, "d": "", "e": []}, "vikasaa": {"f": 3625, "d": "", "e": []}, "vikasya": {"f": 3625, "d": "", "e": []}, "vikasye": {"f": 3625, "d": "", "e": []}, "vikasyi": {"f": 3625, "d": "", "e": []}, "vikasani": {"f": 3625, "d": "", "e": []}, "vikasata": {"f": 3625, "d": "", "e": []}, "vikasati": {"f": 3625, "d": "", "e": []}, "vikasate": {"f": 3625, "d": "", "e": []}, "vikaspan": {"f": 3625, "d": "", "e": []}, "vikasat": {"f": 3625, "d": "", "e": []}, "vikasan": {"f": 3625, "d": "", "e": []}, "vikasein": {"f": 3625, "d": "", "e": []}, "vikason": {"f": 3625, "d": "", "e": []}, "vidyaa": {"f": 3625, "d": "", "e": []}, "vidyaaa": {"f": 3625, "d": "", "e": []}, "vidyae": {"f": 3625, "d": "", "e": []}, "vidyai": {"f": 3625, "d": "", "e": []}, "vidyao": {"f": 3625, "d": "", "e": []}, "vidyana": {"f": 3625, "d": "", "e": []}, "vidyane": {"f": 3625, "d": "", "e": []}, "vidyani": {"f": 3625, "d": "", "e": []}, "vidyata": {"f": 3625, "d": "", "e": []}, "vidyati": {"f": 3625, "d": "", "e": []}, "vidyate": {"f": 3625, "d": "", "e": []}, "vidyaya": {"f": 3625, "d": "", "e": []}, "vidyaye": {"f": 3625, "d": "", "e": []}, "vidyayi": {"f": 3625, "d": "", "e": []}, "vidyaao": {"f": 3625, "d": "", "e": []}, "vidyaaye": {"f": 3625, "d": "", "e": []}, "vidyaayi": {"f": 3625, "d": "", "e": []}, "vidyaaya": {"f": 3625, "d": "", "e": []}, "vidyaana": {"f": 3625, "d": "", "e": []}, "vidyaane": {"f": 3625, "d": "", "e": []}, "vidyaani": {"f": 3625, "d": "", "e": []}, "vidyaata": {"f": 3625, "d": "", "e": []}, "vidyaati": {"f": 3625, "d": "", "e": []}, "vidyaate": {"f": 3625, "d": "", "e": []}, "vidyaunga": {"f": 3625, "d": "", "e": []}, "vidyaungi": {"f": 3625, "d": "", "e": []}, "vidyaenge": {"f": 3625, "d": "", "e": []}, "vidyaega": {"f": 3625, "d": "", "e": []}, "vidyaegi": {"f": 3625, "d": "", "e": []}, "vidyapan": {"f": 3625, "d": "", "e": []}, "vidyaat": {"f": 3625, "d": "", "e": []}, "vidyaan": {"f": 3625, "d": "", "e": []}, "vidyaein": {"f": 3625, "d": "", "e": []}, "vidyaon": {"f": 3625, "d": "", "e": []}, "valaaa": {"f": 3625, "d": "", "e": []}, "valae": {"f": 3625, "d": "", "e": []}, "valai": {"f": 3625, "d": "", "e": []}, "valaao": {"f": 3625, "d": "", "e": []}, "valaaye": {"f": 3625, "d": "", "e": []}, "valaayi": {"f": 3625, "d": "", "e": []}, "valaaya": {"f": 3625, "d": "", "e": []}, "valaana": {"f": 3625, "d": "", "e": []}, "valaane": {"f": 3625, "d": "", "e": []}, "valaani": {"f": 3625, "d": "", "e": []}, "valaata": {"f": 3625, "d": "", "e": []}, "valaati": {"f": 3625, "d": "", "e": []}, "valaate": {"f": 3625, "d": "", "e": []}, "valaunga": {"f": 3625, "d": "", "e": []}, "valaungi": {"f": 3625, "d": "", "e": []}, "valaenge": {"f": 3625, "d": "", "e": []}, "valaega": {"f": 3625, "d": "", "e": []}, "valaegi": {"f": 3625, "d": "", "e": []}, "valapan": {"f": 3625, "d": "", "e": []}, "valaat": {"f": 3625, "d": "", "e": []}, "valaan": {"f": 3625, "d": "", "e": []}, "valaein": {"f": 3625, "d": "", "e": []}, "valaon": {"f": 3625, "d": "", "e": []}, "vicharaa": {"f": 3625, "d": "", "e": []}, "vicharya": {"f": 3625, "d": "", "e": []}, "vicharye": {"f": 3625, "d": "", "e": []}, "vicharyi": {"f": 3625, "d": "", "e": []}, "vicharani": {"f": 3625, "d": "", "e": []}, "vicharata": {"f": 3625, "d": "", "e": []}, "vicharati": {"f": 3625, "d": "", "e": []}, "vicharate": {"f": 3625, "d": "", "e": []}, "vicharpan": {"f": 3625, "d": "", "e": []}, "vicharat": {"f": 3625, "d": "", "e": []}, "vicharan": {"f": 3625, "d": "", "e": []}, "vicharein": {"f": 3625, "d": "", "e": []}, "vicharon": {"f": 3625, "d": "", "e": []}, "vijaya": {"f": 3625, "d": "", "e": []}, "vijayaa": {"f": 3625, "d": "", "e": []}, "vijaye": {"f": 3625, "d": "", "e": []}, "vijayo": {"f": 3625, "d": "", "e": []}, "vijayna": {"f": 3625, "d": "", "e": []}, "vijayne": {"f": 3625, "d": "", "e": []}, "vijayni": {"f": 3625, "d": "", "e": []}, "vijayta": {"f": 3625, "d": "", "e": []}, "vijayti": {"f": 3625, "d": "", "e": []}, "vijayte": {"f": 3625, "d": "", "e": []}, "vijayya": {"f": 3625, "d": "", "e": []}, "vijayye": {"f": 3625, "d": "", "e": []}, "vijayyi": {"f": 3625, "d": "", "e": []}, "vijayao": {"f": 3625, "d": "", "e": []}, "vijayaye": {"f": 3625, "d": "", "e": []}, "vijayayi": {"f": 3625, "d": "", "e": []}, "vijayaya": {"f": 3625, "d": "", "e": []}, "vijayana": {"f": 3625, "d": "", "e": []}, "vijayane": {"f": 3625, "d": "", "e": []}, "vijayani": {"f": 3625, "d": "", "e": []}, "vijayata": {"f": 3625, "d": "", "e": []}, "vijayati": {"f": 3625, "d": "", "e": []}, "vijayate": {"f": 3625, "d": "", "e": []}, "vijayunga": {"f": 3625, "d": "", "e": []}, "vijayungi": {"f": 3625, "d": "", "e": []}, "vijayenge": {"f": 3625, "d": "", "e": []}, "vijayega": {"f": 3625, "d": "", "e": []}, "vijayegi": {"f": 3625, "d": "", "e": []}, "vijaypan": {"f": 3625, "d": "", "e": []}, "vijayat": {"f": 3625, "d": "", "e": []}, "vijayan": {"f": 3625, "d": "", "e": []}, "vijayein": {"f": 3625, "d": "", "e": []}, "vijayon": {"f": 3625, "d": "", "e": []}}}
+{
+  "version": 1.1,
+  "letter": "v",
+  "count": 1147,
+  "words": {
+    "vaada": {
+      "f": 3625
+    },
+    "vaani": {
+      "f": 3625
+    },
+    "vaar": {
+      "f": 3625
+    },
+    "vaaris": {
+      "f": 3625
+    },
+    "vaarta": {
+      "f": 3625
+    },
+    "vaartaalap": {
+      "f": 3625
+    },
+    "vaasan": {
+      "f": 3625
+    },
+    "vaastu": {
+      "f": 3625
+    },
+    "vaasudev": {
+      "f": 3625
+    },
+    "vaatsalya": {
+      "f": 3625
+    },
+    "vaaveda": {
+      "f": 3625
+    },
+    "vaayu": {
+      "f": 3625
+    },
+    "vaayumandal": {
+      "f": 3625
+    },
+    "vacchana": {
+      "f": 3625
+    },
+    "vacchanaan": {
+      "f": 3625
+    },
+    "vacchanaat": {
+      "f": 3625
+    },
+    "vacchanae": {
+      "f": 3625
+    },
+    "vacchanaega": {
+      "f": 3625
+    },
+    "vacchanaegi": {
+      "f": 3625
+    },
+    "vacchanaein": {
+      "f": 3625
+    },
+    "vacchanaenge": {
+      "f": 3625
+    },
+    "vacchanai": {
+      "f": 3625
+    },
+    "vacchanan": {
+      "f": 3625
+    },
+    "vacchanao": {
+      "f": 3625
+    },
+    "vacchanaon": {
+      "f": 3625
+    },
+    "vacchanapan": {
+      "f": 3625
+    },
+    "vacchanat": {
+      "f": 3625
+    },
+    "vacchanega": {
+      "f": 3625
+    },
+    "vacchanegi": {
+      "f": 3625
+    },
+    "vacchanein": {
+      "f": 3625
+    },
+    "vacchanenge": {
+      "f": 3625
+    },
+    "vacchani": {
+      "f": 3625
+    },
+    "vacchanna": {
+      "f": 3625
+    },
+    "vacchanni": {
+      "f": 3625
+    },
+    "vacchano": {
+      "f": 3625
+    },
+    "vacchanon": {
+      "f": 3625
+    },
+    "vacchanpan": {
+      "f": 3625
+    },
+    "vacchanta": {
+      "f": 3625
+    },
+    "vacchante": {
+      "f": 3625
+    },
+    "vacchanti": {
+      "f": 3625
+    },
+    "vacchanya": {
+      "f": 3625
+    },
+    "vacchanye": {
+      "f": 3625
+    },
+    "vacchanyi": {
+      "f": 3625
+    },
+    "vachan": {
+      "f": 3625
+    },
+    "vachana": {
+      "f": 3625
+    },
+    "vachanaan": {
+      "f": 3625
+    },
+    "vachanaat": {
+      "f": 3625
+    },
+    "vachanae": {
+      "f": 3625
+    },
+    "vachanaega": {
+      "f": 3625
+    },
+    "vachanaegi": {
+      "f": 3625
+    },
+    "vachanaein": {
+      "f": 3625
+    },
+    "vachanaenge": {
+      "f": 3625
+    },
+    "vachanai": {
+      "f": 3625
+    },
+    "vachanan": {
+      "f": 3625
+    },
+    "vachanao": {
+      "f": 3625
+    },
+    "vachanaon": {
+      "f": 3625
+    },
+    "vachanapan": {
+      "f": 3625
+    },
+    "vachanat": {
+      "f": 3625
+    },
+    "vachanega": {
+      "f": 3625
+    },
+    "vachanegi": {
+      "f": 3625
+    },
+    "vachanein": {
+      "f": 3625
+    },
+    "vachanenge": {
+      "f": 3625
+    },
+    "vachani": {
+      "f": 3625
+    },
+    "vachania": {
+      "f": 3625
+    },
+    "vachanian": {
+      "f": 3625
+    },
+    "vachaniao": {
+      "f": 3625
+    },
+    "vachaniat": {
+      "f": 3625
+    },
+    "vachanie": {
+      "f": 3625
+    },
+    "vachaniega": {
+      "f": 3625
+    },
+    "vachaniegi": {
+      "f": 3625
+    },
+    "vachaniein": {
+      "f": 3625
+    },
+    "vachanienge": {
+      "f": 3625
+    },
+    "vachanina": {
+      "f": 3625
+    },
+    "vachanini": {
+      "f": 3625
+    },
+    "vachanio": {
+      "f": 3625
+    },
+    "vachanion": {
+      "f": 3625
+    },
+    "vachanipan": {
+      "f": 3625
+    },
+    "vachanita": {
+      "f": 3625
+    },
+    "vachanite": {
+      "f": 3625
+    },
+    "vachaniti": {
+      "f": 3625
+    },
+    "vachaniya": {
+      "f": 3625
+    },
+    "vachaniye": {
+      "f": 3625
+    },
+    "vachaniyi": {
+      "f": 3625
+    },
+    "vachanna": {
+      "f": 3625
+    },
+    "vachanni": {
+      "f": 3625
+    },
+    "vachano": {
+      "f": 3625
+    },
+    "vachanon": {
+      "f": 3625
+    },
+    "vachanpan": {
+      "f": 3625
+    },
+    "vachanta": {
+      "f": 3625
+    },
+    "vachante": {
+      "f": 3625
+    },
+    "vachanti": {
+      "f": 3625
+    },
+    "vachanya": {
+      "f": 3625
+    },
+    "vachanye": {
+      "f": 3625
+    },
+    "vachanyi": {
+      "f": 3625
+    },
+    "vachik": {
+      "f": 3625
+    },
+    "vachikaa": {
+      "f": 3625
+    },
+    "vachikaan": {
+      "f": 3625
+    },
+    "vachikaat": {
+      "f": 3625
+    },
+    "vachikae": {
+      "f": 3625
+    },
+    "vachikaega": {
+      "f": 3625
+    },
+    "vachikaegi": {
+      "f": 3625
+    },
+    "vachikaein": {
+      "f": 3625
+    },
+    "vachikaenge": {
+      "f": 3625
+    },
+    "vachikai": {
+      "f": 3625
+    },
+    "vachikan": {
+      "f": 3625
+    },
+    "vachikao": {
+      "f": 3625
+    },
+    "vachikaon": {
+      "f": 3625
+    },
+    "vachikapan": {
+      "f": 3625
+    },
+    "vachikat": {
+      "f": 3625
+    },
+    "vachikega": {
+      "f": 3625
+    },
+    "vachikegi": {
+      "f": 3625
+    },
+    "vachikein": {
+      "f": 3625
+    },
+    "vachikenge": {
+      "f": 3625
+    },
+    "vachikna": {
+      "f": 3625
+    },
+    "vachikni": {
+      "f": 3625
+    },
+    "vachikon": {
+      "f": 3625
+    },
+    "vachikpan": {
+      "f": 3625
+    },
+    "vachikta": {
+      "f": 3625
+    },
+    "vachikte": {
+      "f": 3625
+    },
+    "vachikti": {
+      "f": 3625
+    },
+    "vachikya": {
+      "f": 3625
+    },
+    "vachikye": {
+      "f": 3625
+    },
+    "vachikyi": {
+      "f": 3625
+    },
+    "vachy": {
+      "f": 3625
+    },
+    "vachya": {
+      "f": 3625
+    },
+    "vachyaan": {
+      "f": 3625
+    },
+    "vachyaat": {
+      "f": 3625
+    },
+    "vachyae": {
+      "f": 3625
+    },
+    "vachyaega": {
+      "f": 3625
+    },
+    "vachyaegi": {
+      "f": 3625
+    },
+    "vachyaein": {
+      "f": 3625
+    },
+    "vachyaenge": {
+      "f": 3625
+    },
+    "vachyai": {
+      "f": 3625
+    },
+    "vachyan": {
+      "f": 3625
+    },
+    "vachyao": {
+      "f": 3625
+    },
+    "vachyaon": {
+      "f": 3625
+    },
+    "vachyapan": {
+      "f": 3625
+    },
+    "vachyat": {
+      "f": 3625
+    },
+    "vachye": {
+      "f": 3625
+    },
+    "vachyega": {
+      "f": 3625
+    },
+    "vachyegi": {
+      "f": 3625
+    },
+    "vachyein": {
+      "f": 3625
+    },
+    "vachyenge": {
+      "f": 3625
+    },
+    "vachyi": {
+      "f": 3625
+    },
+    "vachyna": {
+      "f": 3625
+    },
+    "vachyni": {
+      "f": 3625
+    },
+    "vachyo": {
+      "f": 3625
+    },
+    "vachyon": {
+      "f": 3625
+    },
+    "vachypan": {
+      "f": 3625
+    },
+    "vachyta": {
+      "f": 3625
+    },
+    "vachyte": {
+      "f": 3625
+    },
+    "vachyti": {
+      "f": 3625
+    },
+    "vachyya": {
+      "f": 3625
+    },
+    "vachyye": {
+      "f": 3625
+    },
+    "vachyyi": {
+      "f": 3625
+    },
+    "vada": {
+      "f": 3625
+    },
+    "vadaan": {
+      "f": 3625
+    },
+    "vadaat": {
+      "f": 3625
+    },
+    "vadae": {
+      "f": 3625
+    },
+    "vadaega": {
+      "f": 3625
+    },
+    "vadaegi": {
+      "f": 3625
+    },
+    "vadaein": {
+      "f": 3625
+    },
+    "vadaenge": {
+      "f": 3625
+    },
+    "vadai": {
+      "f": 3625
+    },
+    "vadan": {
+      "f": 3625
+    },
+    "vadanaa": {
+      "f": 3625
+    },
+    "vadanaan": {
+      "f": 3625
+    },
+    "vadanaat": {
+      "f": 3625
+    },
+    "vadanae": {
+      "f": 3625
+    },
+    "vadanaega": {
+      "f": 3625
+    },
+    "vadanaegi": {
+      "f": 3625
+    },
+    "vadanaein": {
+      "f": 3625
+    },
+    "vadanaenge": {
+      "f": 3625
+    },
+    "vadanai": {
+      "f": 3625
+    },
+    "vadanan": {
+      "f": 3625
+    },
+    "vadanao": {
+      "f": 3625
+    },
+    "vadanaon": {
+      "f": 3625
+    },
+    "vadanapan": {
+      "f": 3625
+    },
+    "vadanat": {
+      "f": 3625
+    },
+    "vadanega": {
+      "f": 3625
+    },
+    "vadanegi": {
+      "f": 3625
+    },
+    "vadanein": {
+      "f": 3625
+    },
+    "vadanenge": {
+      "f": 3625
+    },
+    "vadania": {
+      "f": 3625
+    },
+    "vadanian": {
+      "f": 3625
+    },
+    "vadaniao": {
+      "f": 3625
+    },
+    "vadaniat": {
+      "f": 3625
+    },
+    "vadanie": {
+      "f": 3625
+    },
+    "vadaniega": {
+      "f": 3625
+    },
+    "vadaniegi": {
+      "f": 3625
+    },
+    "vadaniein": {
+      "f": 3625
+    },
+    "vadanienge": {
+      "f": 3625
+    },
+    "vadanii": {
+      "f": 3625
+    },
+    "vadanina": {
+      "f": 3625
+    },
+    "vadanini": {
+      "f": 3625
+    },
+    "vadanio": {
+      "f": 3625
+    },
+    "vadanion": {
+      "f": 3625
+    },
+    "vadanipan": {
+      "f": 3625
+    },
+    "vadanita": {
+      "f": 3625
+    },
+    "vadanite": {
+      "f": 3625
+    },
+    "vadaniti": {
+      "f": 3625
+    },
+    "vadaniya": {
+      "f": 3625
+    },
+    "vadaniye": {
+      "f": 3625
+    },
+    "vadaniyi": {
+      "f": 3625
+    },
+    "vadanna": {
+      "f": 3625
+    },
+    "vadanni": {
+      "f": 3625
+    },
+    "vadano": {
+      "f": 3625
+    },
+    "vadanon": {
+      "f": 3625
+    },
+    "vadanpan": {
+      "f": 3625
+    },
+    "vadanta": {
+      "f": 3625
+    },
+    "vadante": {
+      "f": 3625
+    },
+    "vadanti": {
+      "f": 3625
+    },
+    "vadanya": {
+      "f": 3625
+    },
+    "vadanye": {
+      "f": 3625
+    },
+    "vadanyi": {
+      "f": 3625
+    },
+    "vadao": {
+      "f": 3625
+    },
+    "vadaon": {
+      "f": 3625
+    },
+    "vadapan": {
+      "f": 3625
+    },
+    "vadhav": {
+      "f": 3625
+    },
+    "vadhava": {
+      "f": 3625
+    },
+    "vadhavaan": {
+      "f": 3625
+    },
+    "vadhavaat": {
+      "f": 3625
+    },
+    "vadhavae": {
+      "f": 3625
+    },
+    "vadhavaega": {
+      "f": 3625
+    },
+    "vadhavaegi": {
+      "f": 3625
+    },
+    "vadhavaein": {
+      "f": 3625
+    },
+    "vadhavaenge": {
+      "f": 3625
+    },
+    "vadhavai": {
+      "f": 3625
+    },
+    "vadhavan": {
+      "f": 3625
+    },
+    "vadhavao": {
+      "f": 3625
+    },
+    "vadhavaon": {
+      "f": 3625
+    },
+    "vadhavapan": {
+      "f": 3625
+    },
+    "vadhavat": {
+      "f": 3625
+    },
+    "vadhave": {
+      "f": 3625
+    },
+    "vadhavega": {
+      "f": 3625
+    },
+    "vadhavegi": {
+      "f": 3625
+    },
+    "vadhavein": {
+      "f": 3625
+    },
+    "vadhavenge": {
+      "f": 3625
+    },
+    "vadhavi": {
+      "f": 3625
+    },
+    "vadhavna": {
+      "f": 3625
+    },
+    "vadhavni": {
+      "f": 3625
+    },
+    "vadhavo": {
+      "f": 3625
+    },
+    "vadhavon": {
+      "f": 3625
+    },
+    "vadhavpan": {
+      "f": 3625
+    },
+    "vadhavta": {
+      "f": 3625
+    },
+    "vadhavte": {
+      "f": 3625
+    },
+    "vadhavti": {
+      "f": 3625
+    },
+    "vadhavya": {
+      "f": 3625
+    },
+    "vadhavye": {
+      "f": 3625
+    },
+    "vadhavyi": {
+      "f": 3625
+    },
+    "vadhu": {
+      "f": 3625
+    },
+    "vadhua": {
+      "f": 3625
+    },
+    "vadhuan": {
+      "f": 3625
+    },
+    "vadhuao": {
+      "f": 3625
+    },
+    "vadhuat": {
+      "f": 3625
+    },
+    "vadhue": {
+      "f": 3625
+    },
+    "vadhuega": {
+      "f": 3625
+    },
+    "vadhuegi": {
+      "f": 3625
+    },
+    "vadhuein": {
+      "f": 3625
+    },
+    "vadhuenge": {
+      "f": 3625
+    },
+    "vadhui": {
+      "f": 3625
+    },
+    "vadhukaa": {
+      "f": 3625
+    },
+    "vadhukaan": {
+      "f": 3625
+    },
+    "vadhukaat": {
+      "f": 3625
+    },
+    "vadhukae": {
+      "f": 3625
+    },
+    "vadhukaega": {
+      "f": 3625
+    },
+    "vadhukaegi": {
+      "f": 3625
+    },
+    "vadhukaein": {
+      "f": 3625
+    },
+    "vadhukaenge": {
+      "f": 3625
+    },
+    "vadhukai": {
+      "f": 3625
+    },
+    "vadhukao": {
+      "f": 3625
+    },
+    "vadhukaon": {
+      "f": 3625
+    },
+    "vadhukapan": {
+      "f": 3625
+    },
+    "vadhuna": {
+      "f": 3625
+    },
+    "vadhuni": {
+      "f": 3625
+    },
+    "vadhuo": {
+      "f": 3625
+    },
+    "vadhuon": {
+      "f": 3625
+    },
+    "vadhupan": {
+      "f": 3625
+    },
+    "vadhuta": {
+      "f": 3625
+    },
+    "vadhute": {
+      "f": 3625
+    },
+    "vadhuti": {
+      "f": 3625
+    },
+    "vadhuya": {
+      "f": 3625
+    },
+    "vadhuye": {
+      "f": 3625
+    },
+    "vadhuyi": {
+      "f": 3625
+    },
+    "vadhvia": {
+      "f": 3625
+    },
+    "vadhvian": {
+      "f": 3625
+    },
+    "vadhviao": {
+      "f": 3625
+    },
+    "vadhviat": {
+      "f": 3625
+    },
+    "vadhvie": {
+      "f": 3625
+    },
+    "vadhviega": {
+      "f": 3625
+    },
+    "vadhviegi": {
+      "f": 3625
+    },
+    "vadhviein": {
+      "f": 3625
+    },
+    "vadhvienge": {
+      "f": 3625
+    },
+    "vadhvii": {
+      "f": 3625
+    },
+    "vadhvina": {
+      "f": 3625
+    },
+    "vadhvini": {
+      "f": 3625
+    },
+    "vadhvio": {
+      "f": 3625
+    },
+    "vadhvion": {
+      "f": 3625
+    },
+    "vadhvipan": {
+      "f": 3625
+    },
+    "vadhvita": {
+      "f": 3625
+    },
+    "vadhvite": {
+      "f": 3625
+    },
+    "vadhviti": {
+      "f": 3625
+    },
+    "vadhviya": {
+      "f": 3625
+    },
+    "vadhviye": {
+      "f": 3625
+    },
+    "vadhviyi": {
+      "f": 3625
+    },
+    "vadi": {
+      "f": 3625
+    },
+    "vadia": {
+      "f": 3625
+    },
+    "vadian": {
+      "f": 3625
+    },
+    "vadiao": {
+      "f": 3625
+    },
+    "vadiat": {
+      "f": 3625
+    },
+    "vadie": {
+      "f": 3625
+    },
+    "vadiega": {
+      "f": 3625
+    },
+    "vadiegi": {
+      "f": 3625
+    },
+    "vadiein": {
+      "f": 3625
+    },
+    "vadienge": {
+      "f": 3625
+    },
+    "vadik": {
+      "f": 3625
+    },
+    "vadikaa": {
+      "f": 3625
+    },
+    "vadikaan": {
+      "f": 3625
+    },
+    "vadikaat": {
+      "f": 3625
+    },
+    "vadikae": {
+      "f": 3625
+    },
+    "vadikaega": {
+      "f": 3625
+    },
+    "vadikaegi": {
+      "f": 3625
+    },
+    "vadikaein": {
+      "f": 3625
+    },
+    "vadikaenge": {
+      "f": 3625
+    },
+    "vadikai": {
+      "f": 3625
+    },
+    "vadikan": {
+      "f": 3625
+    },
+    "vadikao": {
+      "f": 3625
+    },
+    "vadikaon": {
+      "f": 3625
+    },
+    "vadikapan": {
+      "f": 3625
+    },
+    "vadikat": {
+      "f": 3625
+    },
+    "vadikega": {
+      "f": 3625
+    },
+    "vadikegi": {
+      "f": 3625
+    },
+    "vadikein": {
+      "f": 3625
+    },
+    "vadikenge": {
+      "f": 3625
+    },
+    "vadikna": {
+      "f": 3625
+    },
+    "vadikni": {
+      "f": 3625
+    },
+    "vadikon": {
+      "f": 3625
+    },
+    "vadikpan": {
+      "f": 3625
+    },
+    "vadikta": {
+      "f": 3625
+    },
+    "vadikte": {
+      "f": 3625
+    },
+    "vadikti": {
+      "f": 3625
+    },
+    "vadikya": {
+      "f": 3625
+    },
+    "vadikye": {
+      "f": 3625
+    },
+    "vadikyi": {
+      "f": 3625
+    },
+    "vadin": {
+      "f": 3625
+    },
+    "vadina": {
+      "f": 3625
+    },
+    "vadinan": {
+      "f": 3625
+    },
+    "vadinao": {
+      "f": 3625
+    },
+    "vadinat": {
+      "f": 3625
+    },
+    "vadinega": {
+      "f": 3625
+    },
+    "vadinegi": {
+      "f": 3625
+    },
+    "vadinein": {
+      "f": 3625
+    },
+    "vadinenge": {
+      "f": 3625
+    },
+    "vadini": {
+      "f": 3625
+    },
+    "vadinia": {
+      "f": 3625
+    },
+    "vadinian": {
+      "f": 3625
+    },
+    "vadiniao": {
+      "f": 3625
+    },
+    "vadiniat": {
+      "f": 3625
+    },
+    "vadinie": {
+      "f": 3625
+    },
+    "vadiniega": {
+      "f": 3625
+    },
+    "vadiniegi": {
+      "f": 3625
+    },
+    "vadiniein": {
+      "f": 3625
+    },
+    "vadinienge": {
+      "f": 3625
+    },
+    "vadinina": {
+      "f": 3625
+    },
+    "vadinini": {
+      "f": 3625
+    },
+    "vadinio": {
+      "f": 3625
+    },
+    "vadinion": {
+      "f": 3625
+    },
+    "vadinipan": {
+      "f": 3625
+    },
+    "vadinita": {
+      "f": 3625
+    },
+    "vadinite": {
+      "f": 3625
+    },
+    "vadiniti": {
+      "f": 3625
+    },
+    "vadiniya": {
+      "f": 3625
+    },
+    "vadiniye": {
+      "f": 3625
+    },
+    "vadiniyi": {
+      "f": 3625
+    },
+    "vadinna": {
+      "f": 3625
+    },
+    "vadinni": {
+      "f": 3625
+    },
+    "vadino": {
+      "f": 3625
+    },
+    "vadinon": {
+      "f": 3625
+    },
+    "vadinpan": {
+      "f": 3625
+    },
+    "vadinta": {
+      "f": 3625
+    },
+    "vadinte": {
+      "f": 3625
+    },
+    "vadinti": {
+      "f": 3625
+    },
+    "vadinya": {
+      "f": 3625
+    },
+    "vadinye": {
+      "f": 3625
+    },
+    "vadinyi": {
+      "f": 3625
+    },
+    "vadio": {
+      "f": 3625
+    },
+    "vadion": {
+      "f": 3625
+    },
+    "vadipan": {
+      "f": 3625
+    },
+    "vadita": {
+      "f": 3625
+    },
+    "vadite": {
+      "f": 3625
+    },
+    "vaditi": {
+      "f": 3625
+    },
+    "vadiya": {
+      "f": 3625
+    },
+    "vadiye": {
+      "f": 3625
+    },
+    "vadiyi": {
+      "f": 3625
+    },
+    "vadya": {
+      "f": 3625
+    },
+    "vadyaan": {
+      "f": 3625
+    },
+    "vadyaat": {
+      "f": 3625
+    },
+    "vadyae": {
+      "f": 3625
+    },
+    "vadyaega": {
+      "f": 3625
+    },
+    "vadyaegi": {
+      "f": 3625
+    },
+    "vadyaein": {
+      "f": 3625
+    },
+    "vadyaenge": {
+      "f": 3625
+    },
+    "vadyai": {
+      "f": 3625
+    },
+    "vadyak": {
+      "f": 3625
+    },
+    "vadyakaa": {
+      "f": 3625
+    },
+    "vadyakaan": {
+      "f": 3625
+    },
+    "vadyakaat": {
+      "f": 3625
+    },
+    "vadyakae": {
+      "f": 3625
+    },
+    "vadyakaega": {
+      "f": 3625
+    },
+    "vadyakaegi": {
+      "f": 3625
+    },
+    "vadyakaein": {
+      "f": 3625
+    },
+    "vadyakaenge": {
+      "f": 3625
+    },
+    "vadyakai": {
+      "f": 3625
+    },
+    "vadyakan": {
+      "f": 3625
+    },
+    "vadyakao": {
+      "f": 3625
+    },
+    "vadyakaon": {
+      "f": 3625
+    },
+    "vadyakapan": {
+      "f": 3625
+    },
+    "vadyakat": {
+      "f": 3625
+    },
+    "vadyakega": {
+      "f": 3625
+    },
+    "vadyakegi": {
+      "f": 3625
+    },
+    "vadyakein": {
+      "f": 3625
+    },
+    "vadyakenge": {
+      "f": 3625
+    },
+    "vadyakna": {
+      "f": 3625
+    },
+    "vadyakni": {
+      "f": 3625
+    },
+    "vadyakon": {
+      "f": 3625
+    },
+    "vadyakpan": {
+      "f": 3625
+    },
+    "vadyakta": {
+      "f": 3625
+    },
+    "vadyakte": {
+      "f": 3625
+    },
+    "vadyakti": {
+      "f": 3625
+    },
+    "vadyakya": {
+      "f": 3625
+    },
+    "vadyakye": {
+      "f": 3625
+    },
+    "vadyakyi": {
+      "f": 3625
+    },
+    "vadyao": {
+      "f": 3625
+    },
+    "vadyaon": {
+      "f": 3625
+    },
+    "vadyapan": {
+      "f": 3625
+    },
+    "vaha": {
+      "f": 3625
+    },
+    "vahaan": {
+      "f": 3625
+    },
+    "vahaat": {
+      "f": 3625
+    },
+    "vahae": {
+      "f": 3625
+    },
+    "vahaega": {
+      "f": 3625
+    },
+    "vahaegi": {
+      "f": 3625
+    },
+    "vahaein": {
+      "f": 3625
+    },
+    "vahaenge": {
+      "f": 3625
+    },
+    "vahai": {
+      "f": 3625
+    },
+    "vahan": {
+      "f": 3625
+    },
+    "vahanaa": {
+      "f": 3625
+    },
+    "vahanan": {
+      "f": 3625
+    },
+    "vahanao": {
+      "f": 3625
+    },
+    "vahanat": {
+      "f": 3625
+    },
+    "vahanega": {
+      "f": 3625
+    },
+    "vahanegi": {
+      "f": 3625
+    },
+    "vahanein": {
+      "f": 3625
+    },
+    "vahanenge": {
+      "f": 3625
+    },
+    "vahanna": {
+      "f": 3625
+    },
+    "vahanni": {
+      "f": 3625
+    },
+    "vahano": {
+      "f": 3625
+    },
+    "vahanon": {
+      "f": 3625
+    },
+    "vahanpan": {
+      "f": 3625
+    },
+    "vahanta": {
+      "f": 3625
+    },
+    "vahante": {
+      "f": 3625
+    },
+    "vahanti": {
+      "f": 3625
+    },
+    "vahanya": {
+      "f": 3625
+    },
+    "vahanye": {
+      "f": 3625
+    },
+    "vahanyi": {
+      "f": 3625
+    },
+    "vahao": {
+      "f": 3625
+    },
+    "vahaon": {
+      "f": 3625
+    },
+    "vahapan": {
+      "f": 3625
+    },
+    "vahini": {
+      "f": 3625
+    },
+    "vai": {
+      "f": 3625
+    },
+    "vaibha": {
+      "f": 3625
+    },
+    "vaibhaan": {
+      "f": 3625
+    },
+    "vaibhaat": {
+      "f": 3625
+    },
+    "vaibhae": {
+      "f": 3625
+    },
+    "vaibhaega": {
+      "f": 3625
+    },
+    "vaibhaegi": {
+      "f": 3625
+    },
+    "vaibhaein": {
+      "f": 3625
+    },
+    "vaibhaenge": {
+      "f": 3625
+    },
+    "vaibhai": {
+      "f": 3625
+    },
+    "vaibhao": {
+      "f": 3625
+    },
+    "vaibhaon": {
+      "f": 3625
+    },
+    "vaibhapan": {
+      "f": 3625
+    },
+    "vaibhav": {
+      "f": 3625
+    },
+    "vaibhava": {
+      "f": 3625
+    },
+    "vaibhavaan": {
+      "f": 3625
+    },
+    "vaibhavaat": {
+      "f": 3625
+    },
+    "vaibhavae": {
+      "f": 3625
+    },
+    "vaibhavaega": {
+      "f": 3625
+    },
+    "vaibhavaegi": {
+      "f": 3625
+    },
+    "vaibhavaein": {
+      "f": 3625
+    },
+    "vaibhavaenge": {
+      "f": 3625
+    },
+    "vaibhavai": {
+      "f": 3625
+    },
+    "vaibhavan": {
+      "f": 3625
+    },
+    "vaibhavao": {
+      "f": 3625
+    },
+    "vaibhavaon": {
+      "f": 3625
+    },
+    "vaibhavapan": {
+      "f": 3625
+    },
+    "vaibhavat": {
+      "f": 3625
+    },
+    "vaibhave": {
+      "f": 3625
+    },
+    "vaibhavega": {
+      "f": 3625
+    },
+    "vaibhavegi": {
+      "f": 3625
+    },
+    "vaibhavein": {
+      "f": 3625
+    },
+    "vaibhavenge": {
+      "f": 3625
+    },
+    "vaibhavi": {
+      "f": 3625
+    },
+    "vaibhavna": {
+      "f": 3625
+    },
+    "vaibhavni": {
+      "f": 3625
+    },
+    "vaibhavo": {
+      "f": 3625
+    },
+    "vaibhavon": {
+      "f": 3625
+    },
+    "vaibhavpan": {
+      "f": 3625
+    },
+    "vaibhavshali": {
+      "f": 3625
+    },
+    "vaibhavshalia": {
+      "f": 3625
+    },
+    "vaibhavshalian": {
+      "f": 3625
+    },
+    "vaibhavshaliao": {
+      "f": 3625
+    },
+    "vaibhavshaliat": {
+      "f": 3625
+    },
+    "vaibhavshalie": {
+      "f": 3625
+    },
+    "vaibhavshaliega": {
+      "f": 3625
+    },
+    "vaibhavshaliegi": {
+      "f": 3625
+    },
+    "vaibhavshaliein": {
+      "f": 3625
+    },
+    "vaibhavshalienge": {
+      "f": 3625
+    },
+    "vaibhavshalina": {
+      "f": 3625
+    },
+    "vaibhavshalini": {
+      "f": 3625
+    },
+    "vaibhavshalio": {
+      "f": 3625
+    },
+    "vaibhavshalion": {
+      "f": 3625
+    },
+    "vaibhavshalipan": {
+      "f": 3625
+    },
+    "vaibhavshalita": {
+      "f": 3625
+    },
+    "vaibhavshalite": {
+      "f": 3625
+    },
+    "vaibhavshaliti": {
+      "f": 3625
+    },
+    "vaibhavshaliya": {
+      "f": 3625
+    },
+    "vaibhavshaliyi": {
+      "f": 3625
+    },
+    "vaibhavta": {
+      "f": 3625
+    },
+    "vaibhavte": {
+      "f": 3625
+    },
+    "vaibhavti": {
+      "f": 3625
+    },
+    "vaibhavya": {
+      "f": 3625
+    },
+    "vaibhavye": {
+      "f": 3625
+    },
+    "vaibhavyi": {
+      "f": 3625
+    },
+    "vaidy": {
+      "f": 3625
+    },
+    "vaidya": {
+      "f": 3625
+    },
+    "vaidyaan": {
+      "f": 3625
+    },
+    "vaidyaat": {
+      "f": 3625
+    },
+    "vaidyae": {
+      "f": 3625
+    },
+    "vaidyaega": {
+      "f": 3625
+    },
+    "vaidyaegi": {
+      "f": 3625
+    },
+    "vaidyaein": {
+      "f": 3625
+    },
+    "vaidyaenge": {
+      "f": 3625
+    },
+    "vaidyai": {
+      "f": 3625
+    },
+    "vaidyak": {
+      "f": 3625
+    },
+    "vaidyakaa": {
+      "f": 3625
+    },
+    "vaidyakaan": {
+      "f": 3625
+    },
+    "vaidyakaat": {
+      "f": 3625
+    },
+    "vaidyakae": {
+      "f": 3625
+    },
+    "vaidyakaega": {
+      "f": 3625
+    },
+    "vaidyakaegi": {
+      "f": 3625
+    },
+    "vaidyakaein": {
+      "f": 3625
+    },
+    "vaidyakaenge": {
+      "f": 3625
+    },
+    "vaidyakai": {
+      "f": 3625
+    },
+    "vaidyakan": {
+      "f": 3625
+    },
+    "vaidyakao": {
+      "f": 3625
+    },
+    "vaidyakaon": {
+      "f": 3625
+    },
+    "vaidyakapan": {
+      "f": 3625
+    },
+    "vaidyakat": {
+      "f": 3625
+    },
+    "vaidyakega": {
+      "f": 3625
+    },
+    "vaidyakegi": {
+      "f": 3625
+    },
+    "vaidyakein": {
+      "f": 3625
+    },
+    "vaidyakenge": {
+      "f": 3625
+    },
+    "vaidyakna": {
+      "f": 3625
+    },
+    "vaidyakni": {
+      "f": 3625
+    },
+    "vaidyakon": {
+      "f": 3625
+    },
+    "vaidyakpan": {
+      "f": 3625
+    },
+    "vaidyakta": {
+      "f": 3625
+    },
+    "vaidyakte": {
+      "f": 3625
+    },
+    "vaidyakti": {
+      "f": 3625
+    },
+    "vaidyakya": {
+      "f": 3625
+    },
+    "vaidyakye": {
+      "f": 3625
+    },
+    "vaidyakyi": {
+      "f": 3625
+    },
+    "vaidyan": {
+      "f": 3625
+    },
+    "vaidyao": {
+      "f": 3625
+    },
+    "vaidyaon": {
+      "f": 3625
+    },
+    "vaidyapan": {
+      "f": 3625
+    },
+    "vaidyat": {
+      "f": 3625
+    },
+    "vaidye": {
+      "f": 3625
+    },
+    "vaidyega": {
+      "f": 3625
+    },
+    "vaidyegi": {
+      "f": 3625
+    },
+    "vaidyein": {
+      "f": 3625
+    },
+    "vaidyenge": {
+      "f": 3625
+    },
+    "vaidyi": {
+      "f": 3625
+    },
+    "vaidyna": {
+      "f": 3625
+    },
+    "vaidyni": {
+      "f": 3625
+    },
+    "vaidyo": {
+      "f": 3625
+    },
+    "vaidyon": {
+      "f": 3625
+    },
+    "vaidypan": {
+      "f": 3625
+    },
+    "vaidyta": {
+      "f": 3625
+    },
+    "vaidyte": {
+      "f": 3625
+    },
+    "vaidyti": {
+      "f": 3625
+    },
+    "vaidyya": {
+      "f": 3625
+    },
+    "vaidyye": {
+      "f": 3625
+    },
+    "vaidyyi": {
+      "f": 3625
+    },
+    "vaikunth": {
+      "f": 3625
+    },
+    "vaisa": {
+      "f": 3625
+    },
+    "vaisaan": {
+      "f": 3625
+    },
+    "vaisaat": {
+      "f": 3625
+    },
+    "vaisae": {
+      "f": 3625
+    },
+    "vaisaega": {
+      "f": 3625
+    },
+    "vaisaegi": {
+      "f": 3625
+    },
+    "vaisaein": {
+      "f": 3625
+    },
+    "vaisaenge": {
+      "f": 3625
+    },
+    "vaisai": {
+      "f": 3625
+    },
+    "vaisao": {
+      "f": 3625
+    },
+    "vaisaon": {
+      "f": 3625
+    },
+    "vaisapan": {
+      "f": 3625
+    },
+    "vaise": {
+      "f": 3625
+    },
+    "vaisea": {
+      "f": 3625
+    },
+    "vaisean": {
+      "f": 3625
+    },
+    "vaiseao": {
+      "f": 3625
+    },
+    "vaiseat": {
+      "f": 3625
+    },
+    "vaisee": {
+      "f": 3625
+    },
+    "vaiseega": {
+      "f": 3625
+    },
+    "vaiseegi": {
+      "f": 3625
+    },
+    "vaiseein": {
+      "f": 3625
+    },
+    "vaiseenge": {
+      "f": 3625
+    },
+    "vaisei": {
+      "f": 3625
+    },
+    "vaisena": {
+      "f": 3625
+    },
+    "vaiseni": {
+      "f": 3625
+    },
+    "vaiseo": {
+      "f": 3625
+    },
+    "vaiseon": {
+      "f": 3625
+    },
+    "vaisepan": {
+      "f": 3625
+    },
+    "vaiseta": {
+      "f": 3625
+    },
+    "vaisete": {
+      "f": 3625
+    },
+    "vaiseti": {
+      "f": 3625
+    },
+    "vaiseya": {
+      "f": 3625
+    },
+    "vaiseye": {
+      "f": 3625
+    },
+    "vaiseyi": {
+      "f": 3625
+    },
+    "vaish": {
+      "f": 3625
+    },
+    "vaisha": {
+      "f": 3625
+    },
+    "vaishaan": {
+      "f": 3625
+    },
+    "vaishaat": {
+      "f": 3625
+    },
+    "vaishae": {
+      "f": 3625
+    },
+    "vaishaega": {
+      "f": 3625
+    },
+    "vaishaegi": {
+      "f": 3625
+    },
+    "vaishaein": {
+      "f": 3625
+    },
+    "vaishaenge": {
+      "f": 3625
+    },
+    "vaishai": {
+      "f": 3625
+    },
+    "vaishal": {
+      "f": 3625
+    },
+    "vaishala": {
+      "f": 3625
+    },
+    "vaishalan": {
+      "f": 3625
+    },
+    "vaishalao": {
+      "f": 3625
+    },
+    "vaishalat": {
+      "f": 3625
+    },
+    "vaishale": {
+      "f": 3625
+    },
+    "vaishalega": {
+      "f": 3625
+    },
+    "vaishalegi": {
+      "f": 3625
+    },
+    "vaishalein": {
+      "f": 3625
+    },
+    "vaishalenge": {
+      "f": 3625
+    },
+    "vaishali": {
+      "f": 3625
+    },
+    "vaishalia": {
+      "f": 3625
+    },
+    "vaishalian": {
+      "f": 3625
+    },
+    "vaishaliao": {
+      "f": 3625
+    },
+    "vaishaliat": {
+      "f": 3625
+    },
+    "vaishalie": {
+      "f": 3625
+    },
+    "vaishaliega": {
+      "f": 3625
+    },
+    "vaishaliegi": {
+      "f": 3625
+    },
+    "vaishaliein": {
+      "f": 3625
+    },
+    "vaishalienge": {
+      "f": 3625
+    },
+    "vaishalina": {
+      "f": 3625
+    },
+    "vaishalini": {
+      "f": 3625
+    },
+    "vaishalio": {
+      "f": 3625
+    },
+    "vaishalion": {
+      "f": 3625
+    },
+    "vaishalipan": {
+      "f": 3625
+    },
+    "vaishalita": {
+      "f": 3625
+    },
+    "vaishalite": {
+      "f": 3625
+    },
+    "vaishaliti": {
+      "f": 3625
+    },
+    "vaishaliya": {
+      "f": 3625
+    },
+    "vaishaliyi": {
+      "f": 3625
+    },
+    "vaishalna": {
+      "f": 3625
+    },
+    "vaishalni": {
+      "f": 3625
+    },
+    "vaishalo": {
+      "f": 3625
+    },
+    "vaishalon": {
+      "f": 3625
+    },
+    "vaishalpan": {
+      "f": 3625
+    },
+    "vaishalta": {
+      "f": 3625
+    },
+    "vaishalte": {
+      "f": 3625
+    },
+    "vaishalti": {
+      "f": 3625
+    },
+    "vaishalya": {
+      "f": 3625
+    },
+    "vaishalye": {
+      "f": 3625
+    },
+    "vaishalyi": {
+      "f": 3625
+    },
+    "vaishan": {
+      "f": 3625
+    },
+    "vaishanan": {
+      "f": 3625
+    },
+    "vaishanao": {
+      "f": 3625
+    },
+    "vaishanat": {
+      "f": 3625
+    },
+    "vaishanega": {
+      "f": 3625
+    },
+    "vaishanegi": {
+      "f": 3625
+    },
+    "vaishanein": {
+      "f": 3625
+    },
+    "vaishanenge": {
+      "f": 3625
+    },
+    "vaishanna": {
+      "f": 3625
+    },
+    "vaishanni": {
+      "f": 3625
+    },
+    "vaishano": {
+      "f": 3625
+    },
+    "vaishanon": {
+      "f": 3625
+    },
+    "vaishanpan": {
+      "f": 3625
+    },
+    "vaishanta": {
+      "f": 3625
+    },
+    "vaishante": {
+      "f": 3625
+    },
+    "vaishanti": {
+      "f": 3625
+    },
+    "vaishanya": {
+      "f": 3625
+    },
+    "vaishanye": {
+      "f": 3625
+    },
+    "vaishanyi": {
+      "f": 3625
+    },
+    "vaishao": {
+      "f": 3625
+    },
+    "vaishaon": {
+      "f": 3625
+    },
+    "vaishapan": {
+      "f": 3625
+    },
+    "vaishat": {
+      "f": 3625
+    },
+    "vaishe": {
+      "f": 3625
+    },
+    "vaishega": {
+      "f": 3625
+    },
+    "vaishegi": {
+      "f": 3625
+    },
+    "vaishein": {
+      "f": 3625
+    },
+    "vaishenge": {
+      "f": 3625
+    },
+    "vaishi": {
+      "f": 3625
+    },
+    "vaishna": {
+      "f": 3625
+    },
+    "vaishnav": {
+      "f": 3625
+    },
+    "vaishnava": {
+      "f": 3625
+    },
+    "vaishnavaan": {
+      "f": 3625
+    },
+    "vaishnavaat": {
+      "f": 3625
+    },
+    "vaishnavae": {
+      "f": 3625
+    },
+    "vaishnavaega": {
+      "f": 3625
+    },
+    "vaishnavaegi": {
+      "f": 3625
+    },
+    "vaishnavaein": {
+      "f": 3625
+    },
+    "vaishnavaenge": {
+      "f": 3625
+    },
+    "vaishnavai": {
+      "f": 3625
+    },
+    "vaishnavan": {
+      "f": 3625
+    },
+    "vaishnavao": {
+      "f": 3625
+    },
+    "vaishnavaon": {
+      "f": 3625
+    },
+    "vaishnavapan": {
+      "f": 3625
+    },
+    "vaishnavat": {
+      "f": 3625
+    },
+    "vaishnave": {
+      "f": 3625
+    },
+    "vaishnavega": {
+      "f": 3625
+    },
+    "vaishnavegi": {
+      "f": 3625
+    },
+    "vaishnavein": {
+      "f": 3625
+    },
+    "vaishnavenge": {
+      "f": 3625
+    },
+    "vaishnavi": {
+      "f": 3625
+    },
+    "vaishnavia": {
+      "f": 3625
+    },
+    "vaishnavian": {
+      "f": 3625
+    },
+    "vaishnaviao": {
+      "f": 3625
+    },
+    "vaishnaviat": {
+      "f": 3625
+    },
+    "vaishnavie": {
+      "f": 3625
+    },
+    "vaishnaviega": {
+      "f": 3625
+    },
+    "vaishnaviegi": {
+      "f": 3625
+    },
+    "vaishnaviein": {
+      "f": 3625
+    },
+    "vaishnavienge": {
+      "f": 3625
+    },
+    "vaishnavina": {
+      "f": 3625
+    },
+    "vaishnavini": {
+      "f": 3625
+    },
+    "vaishnavio": {
+      "f": 3625
+    },
+    "vaishnavion": {
+      "f": 3625
+    },
+    "vaishnavipan": {
+      "f": 3625
+    },
+    "vaishnavita": {
+      "f": 3625
+    },
+    "vaishnavite": {
+      "f": 3625
+    },
+    "vaishnaviti": {
+      "f": 3625
+    },
+    "vaishnaviya": {
+      "f": 3625
+    },
+    "vaishnaviye": {
+      "f": 3625
+    },
+    "vaishnaviyi": {
+      "f": 3625
+    },
+    "vaishnavna": {
+      "f": 3625
+    },
+    "vaishnavni": {
+      "f": 3625
+    },
+    "vaishnavo": {
+      "f": 3625
+    },
+    "vaishnavon": {
+      "f": 3625
+    },
+    "vaishnavpan": {
+      "f": 3625
+    },
+    "vaishnavta": {
+      "f": 3625
+    },
+    "vaishnavte": {
+      "f": 3625
+    },
+    "vaishnavti": {
+      "f": 3625
+    },
+    "vaishnavya": {
+      "f": 3625
+    },
+    "vaishnavye": {
+      "f": 3625
+    },
+    "vaishnavyi": {
+      "f": 3625
+    },
+    "vaishni": {
+      "f": 3625
+    },
+    "vaishno": {
+      "f": 3625
+    },
+    "vaisho": {
+      "f": 3625
+    },
+    "vaishon": {
+      "f": 3625
+    },
+    "vaishpan": {
+      "f": 3625
+    },
+    "vaishta": {
+      "f": 3625
+    },
+    "vaishte": {
+      "f": 3625
+    },
+    "vaishti": {
+      "f": 3625
+    },
+    "vaishya": {
+      "f": 3625
+    },
+    "vaishye": {
+      "f": 3625
+    },
+    "vaishyi": {
+      "f": 3625
+    },
+    "vakeel": {
+      "f": 3625
+    },
+    "vakil": {
+      "f": 3625
+    },
+    "vakta": {
+      "f": 3625
+    },
+    "vakttavya": {
+      "f": 3625
+    },
+    "val": {
+      "f": 3625
+    },
+    "vala": {
+      "f": 3625
+    },
+    "valaan": {
+      "f": 3625
+    },
+    "valaat": {
+      "f": 3625
+    },
+    "valae": {
+      "f": 3625
+    },
+    "valaega": {
+      "f": 3625
+    },
+    "valaegi": {
+      "f": 3625
+    },
+    "valaein": {
+      "f": 3625
+    },
+    "valaenge": {
+      "f": 3625
+    },
+    "valai": {
+      "f": 3625
+    },
+    "valan": {
+      "f": 3625
+    },
+    "valao": {
+      "f": 3625
+    },
+    "valaon": {
+      "f": 3625
+    },
+    "valapan": {
+      "f": 3625
+    },
+    "valat": {
+      "f": 3625
+    },
+    "valay": {
+      "f": 3625
+    },
+    "vale": {
+      "f": 3625
+    },
+    "valega": {
+      "f": 3625
+    },
+    "valegi": {
+      "f": 3625
+    },
+    "valein": {
+      "f": 3625
+    },
+    "valenge": {
+      "f": 3625
+    },
+    "vali": {
+      "f": 3625
+    },
+    "valna": {
+      "f": 3625
+    },
+    "valne": {
+      "f": 3625
+    },
+    "valni": {
+      "f": 3625
+    },
+    "valo": {
+      "f": 3625
+    },
+    "valon": {
+      "f": 3625
+    },
+    "valpan": {
+      "f": 3625
+    },
+    "valta": {
+      "f": 3625
+    },
+    "valte": {
+      "f": 3625
+    },
+    "valti": {
+      "f": 3625
+    },
+    "valvaana": {
+      "f": 3625
+    },
+    "valvaata": {
+      "f": 3625
+    },
+    "valvaate": {
+      "f": 3625
+    },
+    "valvaati": {
+      "f": 3625
+    },
+    "valvaaya": {
+      "f": 3625
+    },
+    "valvaaye": {
+      "f": 3625
+    },
+    "valya": {
+      "f": 3625
+    },
+    "valye": {
+      "f": 3625
+    },
+    "valyi": {
+      "f": 3625
+    },
+    "van": {
+      "f": 3625
+    },
+    "vanaspati": {
+      "f": 3625
+    },
+    "vandan": {
+      "f": 3625
+    },
+    "vandana": {
+      "f": 3625
+    },
+    "vandaniya": {
+      "f": 3625
+    },
+    "vande": {
+      "f": 3625
+    },
+    "vani": {
+      "f": 3625
+    },
+    "vania": {
+      "f": 3625
+    },
+    "vanian": {
+      "f": 3625
+    },
+    "vaniao": {
+      "f": 3625
+    },
+    "vaniat": {
+      "f": 3625
+    },
+    "vanie": {
+      "f": 3625
+    },
+    "vaniega": {
+      "f": 3625
+    },
+    "vaniegi": {
+      "f": 3625
+    },
+    "vaniein": {
+      "f": 3625
+    },
+    "vanienge": {
+      "f": 3625
+    },
+    "vanina": {
+      "f": 3625
+    },
+    "vanini": {
+      "f": 3625
+    },
+    "vanio": {
+      "f": 3625
+    },
+    "vanion": {
+      "f": 3625
+    },
+    "vanipan": {
+      "f": 3625
+    },
+    "vanita": {
+      "f": 3625
+    },
+    "vanite": {
+      "f": 3625
+    },
+    "vaniti": {
+      "f": 3625
+    },
+    "vaniya": {
+      "f": 3625
+    },
+    "vaniye": {
+      "f": 3625
+    },
+    "vaniyi": {
+      "f": 3625
+    },
+    "vanraaj": {
+      "f": 3625
+    },
+    "vanraj": {
+      "f": 3625
+    },
+    "vanya": {
+      "f": 3625
+    },
+    "vara": {
+      "f": 3625
+    },
+    "varan": {
+      "f": 3625
+    },
+    "varana": {
+      "f": 3625
+    },
+    "varanana": {
+      "f": 3625
+    },
+    "varanao": {
+      "f": 3625
+    },
+    "varanaya": {
+      "f": 3625
+    },
+    "varanaye": {
+      "f": 3625
+    },
+    "varanayi": {
+      "f": 3625
+    },
+    "varanega": {
+      "f": 3625
+    },
+    "varanegi": {
+      "f": 3625
+    },
+    "varanenge": {
+      "f": 3625
+    },
+    "varani": {
+      "f": 3625
+    },
+    "varaniye": {
+      "f": 3625
+    },
+    "varaniyega": {
+      "f": 3625
+    },
+    "varanna": {
+      "f": 3625
+    },
+    "varanni": {
+      "f": 3625
+    },
+    "varano": {
+      "f": 3625
+    },
+    "varanta": {
+      "f": 3625
+    },
+    "varante": {
+      "f": 3625
+    },
+    "varanti": {
+      "f": 3625
+    },
+    "varanunga": {
+      "f": 3625
+    },
+    "varanungi": {
+      "f": 3625
+    },
+    "vardaad": {
+      "f": 3625
+    },
+    "vardan": {
+      "f": 3625
+    },
+    "varg": {
+      "f": 3625
+    },
+    "varga": {
+      "f": 3625
+    },
+    "vargaakar": {
+      "f": 3625
+    },
+    "vari": {
+      "f": 3625
+    },
+    "varid": {
+      "f": 3625
+    },
+    "varsh": {
+      "f": 3625
+    },
+    "varsha": {
+      "f": 3625
+    },
+    "varshakal": {
+      "f": 3625
+    },
+    "vartmaan": {
+      "f": 3625
+    },
+    "varun": {
+      "f": 3625
+    },
+    "varuna": {
+      "f": 3625
+    },
+    "vasant": {
+      "f": 3625
+    },
+    "vasati": {
+      "f": 3625
+    },
+    "vasudha": {
+      "f": 3625
+    },
+    "vasundhara": {
+      "f": 3625
+    },
+    "vatah": {
+      "f": 3625
+    },
+    "vatan": {
+      "f": 3625
+    },
+    "vatana": {
+      "f": 3625
+    },
+    "vatanan": {
+      "f": 3625
+    },
+    "vatanao": {
+      "f": 3625
+    },
+    "vatanat": {
+      "f": 3625
+    },
+    "vatanega": {
+      "f": 3625
+    },
+    "vatanegi": {
+      "f": 3625
+    },
+    "vatanein": {
+      "f": 3625
+    },
+    "vatanenge": {
+      "f": 3625
+    },
+    "vatani": {
+      "f": 3625
+    },
+    "vatanna": {
+      "f": 3625
+    },
+    "vatanni": {
+      "f": 3625
+    },
+    "vatano": {
+      "f": 3625
+    },
+    "vatanon": {
+      "f": 3625
+    },
+    "vatanpan": {
+      "f": 3625
+    },
+    "vatanta": {
+      "f": 3625
+    },
+    "vatante": {
+      "f": 3625
+    },
+    "vatanti": {
+      "f": 3625
+    },
+    "vatanya": {
+      "f": 3625
+    },
+    "vatanye": {
+      "f": 3625
+    },
+    "vatanyi": {
+      "f": 3625
+    },
+    "vatsa": {
+      "f": 3625
+    },
+    "vatsala": {
+      "f": 3625
+    },
+    "vayu": {
+      "f": 3625
+    },
+    "ved": {
+      "f": 3625
+    },
+    "veda": {
+      "f": 3625
+    },
+    "vedant": {
+      "f": 3625
+    },
+    "vedic": {
+      "f": 3625
+    },
+    "veena": {
+      "f": 3625
+    },
+    "veer": {
+      "f": 3625
+    },
+    "veerangana": {
+      "f": 3625
+    },
+    "veerta": {
+      "f": 3625
+    },
+    "veg": {
+      "f": 3625
+    },
+    "veham": {
+      "f": 3625
+    },
+    "vichaar": {
+      "f": 3625
+    },
+    "vichar": {
+      "f": 3625
+    },
+    "vichara": {
+      "f": 3625
+    },
+    "vicharak": {
+      "f": 3625
+    },
+    "vicharan": {
+      "f": 3625
+    },
+    "vicharao": {
+      "f": 3625
+    },
+    "vicharat": {
+      "f": 3625
+    },
+    "vichardhara": {
+      "f": 3625
+    },
+    "vichare": {
+      "f": 3625
+    },
+    "vicharega": {
+      "f": 3625
+    },
+    "vicharegi": {
+      "f": 3625
+    },
+    "vicharein": {
+      "f": 3625
+    },
+    "vicharenge": {
+      "f": 3625
+    },
+    "vichari": {
+      "f": 3625
+    },
+    "vichariye": {
+      "f": 3625
+    },
+    "vicharna": {
+      "f": 3625
+    },
+    "vicharni": {
+      "f": 3625
+    },
+    "vicharo": {
+      "f": 3625
+    },
+    "vicharon": {
+      "f": 3625
+    },
+    "vicharpan": {
+      "f": 3625
+    },
+    "vicharta": {
+      "f": 3625
+    },
+    "vicharte": {
+      "f": 3625
+    },
+    "vicharti": {
+      "f": 3625
+    },
+    "vicharya": {
+      "f": 3625
+    },
+    "vicharye": {
+      "f": 3625
+    },
+    "vicharyi": {
+      "f": 3625
+    },
+    "vidaai": {
+      "f": 3625
+    },
+    "vidai": {
+      "f": 3625
+    },
+    "videha": {
+      "f": 3625
+    },
+    "videsh": {
+      "f": 3625
+    },
+    "videshi": {
+      "f": 3625
+    },
+    "vidhan": {
+      "f": 3625
+    },
+    "vidhansabha": {
+      "f": 3625
+    },
+    "vidhi": {
+      "f": 3625
+    },
+    "vidhwans": {
+      "f": 3625
+    },
+    "vidwan": {
+      "f": 3625
+    },
+    "vidya": {
+      "f": 3625
+    },
+    "vidyaan": {
+      "f": 3625
+    },
+    "vidyaat": {
+      "f": 3625
+    },
+    "vidyae": {
+      "f": 3625
+    },
+    "vidyaega": {
+      "f": 3625
+    },
+    "vidyaegi": {
+      "f": 3625
+    },
+    "vidyaein": {
+      "f": 3625
+    },
+    "vidyaenge": {
+      "f": 3625
+    },
+    "vidyai": {
+      "f": 3625
+    },
+    "vidyalay": {
+      "f": 3625
+    },
+    "vidyao": {
+      "f": 3625
+    },
+    "vidyaon": {
+      "f": 3625
+    },
+    "vidyapan": {
+      "f": 3625
+    },
+    "vidyarthi": {
+      "f": 3625
+    },
+    "vidyayalay": {
+      "f": 3625
+    },
+    "vighna": {
+      "f": 3625
+    },
+    "vigyan": {
+      "f": 3625
+    },
+    "vihang": {
+      "f": 3625
+    },
+    "vihara": {
+      "f": 3625
+    },
+    "vijay": {
+      "f": 3625
+    },
+    "vijaya": {
+      "f": 3625
+    },
+    "vijayan": {
+      "f": 3625
+    },
+    "vijayao": {
+      "f": 3625
+    },
+    "vijayat": {
+      "f": 3625
+    },
+    "vijaye": {
+      "f": 3625
+    },
+    "vijayega": {
+      "f": 3625
+    },
+    "vijayegi": {
+      "f": 3625
+    },
+    "vijayein": {
+      "f": 3625
+    },
+    "vijayenge": {
+      "f": 3625
+    },
+    "vijayi": {
+      "f": 3625
+    },
+    "vijayna": {
+      "f": 3625
+    },
+    "vijayni": {
+      "f": 3625
+    },
+    "vijayo": {
+      "f": 3625
+    },
+    "vijayon": {
+      "f": 3625
+    },
+    "vijaypan": {
+      "f": 3625
+    },
+    "vijayta": {
+      "f": 3625
+    },
+    "vijayte": {
+      "f": 3625
+    },
+    "vijayti": {
+      "f": 3625
+    },
+    "vijayya": {
+      "f": 3625
+    },
+    "vijayye": {
+      "f": 3625
+    },
+    "vijayyi": {
+      "f": 3625
+    },
+    "vijeta": {
+      "f": 3625
+    },
+    "vikalp": {
+      "f": 3625
+    },
+    "vikas": {
+      "f": 3625
+    },
+    "vikasa": {
+      "f": 3625
+    },
+    "vikasan": {
+      "f": 3625
+    },
+    "vikasao": {
+      "f": 3625
+    },
+    "vikasat": {
+      "f": 3625
+    },
+    "vikasega": {
+      "f": 3625
+    },
+    "vikasegi": {
+      "f": 3625
+    },
+    "vikasein": {
+      "f": 3625
+    },
+    "vikasenge": {
+      "f": 3625
+    },
+    "vikasi": {
+      "f": 3625
+    },
+    "vikasiye": {
+      "f": 3625
+    },
+    "vikasna": {
+      "f": 3625
+    },
+    "vikasni": {
+      "f": 3625
+    },
+    "vikaso": {
+      "f": 3625
+    },
+    "vikason": {
+      "f": 3625
+    },
+    "vikaspan": {
+      "f": 3625
+    },
+    "vikasta": {
+      "f": 3625
+    },
+    "vikaste": {
+      "f": 3625
+    },
+    "vikasti": {
+      "f": 3625
+    },
+    "vikasya": {
+      "f": 3625
+    },
+    "vikasye": {
+      "f": 3625
+    },
+    "vikasyi": {
+      "f": 3625
+    },
+    "vikram": {
+      "f": 3625
+    },
+    "vikrit": {
+      "f": 3625
+    },
+    "vikriti": {
+      "f": 3625
+    },
+    "vilamb": {
+      "f": 3625
+    },
+    "vilap": {
+      "f": 3625
+    },
+    "vilas": {
+      "f": 3625
+    },
+    "vilasa": {
+      "f": 3625
+    },
+    "vilay": {
+      "f": 3625
+    },
+    "vimal": {
+      "f": 3625
+    },
+    "vimala": {
+      "f": 3625
+    },
+    "viman": {
+      "f": 3625
+    },
+    "vimukti": {
+      "f": 3625
+    },
+    "vinamra": {
+      "f": 3625
+    },
+    "vinamrata": {
+      "f": 3625
+    },
+    "vinash": {
+      "f": 3625
+    },
+    "vinashi": {
+      "f": 3625
+    },
+    "vinay": {
+      "f": 3625
+    },
+    "vinod": {
+      "f": 3625
+    },
+    "vipatti": {
+      "f": 3625
+    },
+    "vipin": {
+      "f": 3625
+    },
+    "viplav": {
+      "f": 3625
+    },
+    "viplava": {
+      "f": 3625
+    },
+    "viprit": {
+      "f": 3625
+    },
+    "virah": {
+      "f": 3625
+    },
+    "viraha": {
+      "f": 3625
+    },
+    "virasat": {
+      "f": 3625
+    },
+    "virat": {
+      "f": 3625
+    },
+    "virata": {
+      "f": 3625
+    },
+    "virodh": {
+      "f": 3625
+    },
+    "virodhan": {
+      "f": 3625
+    },
+    "virodhi": {
+      "f": 3625
+    },
+    "vishleshana": {
+      "f": 3625
+    },
+    "vishnu": {
+      "f": 3625
+    },
+    "vishvaas": {
+      "f": 3625
+    },
+    "vishwa": {
+      "f": 3625
+    },
+    "vishwas": {
+      "f": 3625
+    },
+    "vishwasa": {
+      "f": 3625
+    },
+    "vishwasi": {
+      "f": 3625
+    },
+    "vishwavidyalay": {
+      "f": 3625
+    },
+    "vistar": {
+      "f": 3625
+    },
+    "vistara": {
+      "f": 3625
+    },
+    "vistarana": {
+      "f": 3625
+    },
+    "vistarao": {
+      "f": 3625
+    },
+    "vistaraya": {
+      "f": 3625
+    },
+    "vistaraye": {
+      "f": 3625
+    },
+    "vistarayi": {
+      "f": 3625
+    },
+    "vistare": {
+      "f": 3625
+    },
+    "vistarega": {
+      "f": 3625
+    },
+    "vistaregi": {
+      "f": 3625
+    },
+    "vistarenge": {
+      "f": 3625
+    },
+    "vistari": {
+      "f": 3625
+    },
+    "vistariye": {
+      "f": 3625
+    },
+    "vistariyega": {
+      "f": 3625
+    },
+    "vistarna": {
+      "f": 3625
+    },
+    "vistarni": {
+      "f": 3625
+    },
+    "vistaro": {
+      "f": 3625
+    },
+    "vistarta": {
+      "f": 3625
+    },
+    "vistarte": {
+      "f": 3625
+    },
+    "vistarti": {
+      "f": 3625
+    },
+    "vistarunga": {
+      "f": 3625
+    },
+    "vistarungi": {
+      "f": 3625
+    },
+    "vistrit": {
+      "f": 3625
+    },
+    "vithal": {
+      "f": 3625
+    },
+    "vithoba": {
+      "f": 3625
+    },
+    "vivah": {
+      "f": 3625
+    },
+    "vivaha": {
+      "f": 3625
+    },
+    "vividh": {
+      "f": 3625
+    },
+    "vividhta": {
+      "f": 3625
+    },
+    "vo": {
+      "f": 3625
+    },
+    "voa": {
+      "f": 3625
+    },
+    "voan": {
+      "f": 3625
+    },
+    "voana": {
+      "f": 3625
+    },
+    "voane": {
+      "f": 3625
+    },
+    "voani": {
+      "f": 3625
+    },
+    "voao": {
+      "f": 3625
+    },
+    "voat": {
+      "f": 3625
+    },
+    "voata": {
+      "f": 3625
+    },
+    "voate": {
+      "f": 3625
+    },
+    "voati": {
+      "f": 3625
+    },
+    "voaya": {
+      "f": 3625
+    },
+    "voaye": {
+      "f": 3625
+    },
+    "voayi": {
+      "f": 3625
+    },
+    "voe": {
+      "f": 3625
+    },
+    "voega": {
+      "f": 3625
+    },
+    "voegi": {
+      "f": 3625
+    },
+    "voein": {
+      "f": 3625
+    },
+    "voenge": {
+      "f": 3625
+    },
+    "vogiri": {
+      "f": 3625
+    },
+    "voi": {
+      "f": 3625
+    },
+    "vona": {
+      "f": 3625
+    },
+    "vone": {
+      "f": 3625
+    },
+    "voni": {
+      "f": 3625
+    },
+    "voon": {
+      "f": 3625
+    },
+    "vopan": {
+      "f": 3625
+    },
+    "vota": {
+      "f": 3625
+    },
+    "vote": {
+      "f": 3625
+    },
+    "voti": {
+      "f": 3625
+    },
+    "vounga": {
+      "f": 3625
+    },
+    "voungi": {
+      "f": 3625
+    },
+    "vovaana": {
+      "f": 3625
+    },
+    "vovaata": {
+      "f": 3625
+    },
+    "vovaate": {
+      "f": 3625
+    },
+    "vovaati": {
+      "f": 3625
+    },
+    "vovaaya": {
+      "f": 3625
+    },
+    "vovaaye": {
+      "f": 3625
+    },
+    "voya": {
+      "f": 3625
+    },
+    "voye": {
+      "f": 3625
+    },
+    "voyi": {
+      "f": 3625
+    },
+    "vrat": {
+      "f": 3625
+    },
+    "vriksh": {
+      "f": 3625
+    },
+    "vrishti": {
+      "f": 3625
+    },
+    "vyaakaran": {
+      "f": 3625
+    },
+    "vyaakool": {
+      "f": 3625
+    },
+    "vyaapak": {
+      "f": 3625
+    },
+    "vyaapari": {
+      "f": 3625
+    },
+    "vyaayaam": {
+      "f": 3625
+    },
+    "vyaghra": {
+      "f": 3625
+    },
+    "vyakt": {
+      "f": 3625
+    },
+    "vyakti": {
+      "f": 3625
+    },
+    "vyaktitva": {
+      "f": 3625
+    },
+    "vyapari": {
+      "f": 3625
+    },
+    "vyatha": {
+      "f": 3625
+    },
+    "vyavastha": {
+      "f": 3625
+    },
+    "vyavasthit": {
+      "f": 3625
+    },
+    "vyom": {
+      "f": 3625
+    }
+  }
+}

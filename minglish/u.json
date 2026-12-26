@@ -1,0 +1,883 @@
+{
+  "version": 1.1,
+  "letter": "u",
+  "count": 292,
+  "words": {
+    "ubha": {
+      "f": 9000
+    },
+    "ubhaat": {
+      "f": 8900
+    },
+    "ubhaatana": {
+      "f": 8900
+    },
+    "ubhaaycha": {
+      "f": 8900
+    },
+    "ubhaayche": {
+      "f": 8900
+    },
+    "ubhaaychi": {
+      "f": 8900
+    },
+    "ubhala": {
+      "f": 8900
+    },
+    "ubhale": {
+      "f": 8900
+    },
+    "ubhali": {
+      "f": 8900
+    },
+    "ubhalo": {
+      "f": 8900
+    },
+    "ubhanar": {
+      "f": 8900
+    },
+    "ubhane": {
+      "f": 8900
+    },
+    "ubhar": {
+      "f": 8800
+    },
+    "ubharat": {
+      "f": 8700
+    },
+    "ubharatana": {
+      "f": 8700
+    },
+    "ubharaycha": {
+      "f": 8700
+    },
+    "ubharayche": {
+      "f": 8700
+    },
+    "ubharaychi": {
+      "f": 8700
+    },
+    "ubharla": {
+      "f": 8700
+    },
+    "ubharle": {
+      "f": 8700
+    },
+    "ubharli": {
+      "f": 8700
+    },
+    "ubharlo": {
+      "f": 8700
+    },
+    "ubharnar": {
+      "f": 8700
+    },
+    "ubharne": {
+      "f": 8700
+    },
+    "ubharta": {
+      "f": 8700
+    },
+    "ubharte": {
+      "f": 8700
+    },
+    "ubharto": {
+      "f": 8700
+    },
+    "ubharun": {
+      "f": 8700
+    },
+    "ubhata": {
+      "f": 8900
+    },
+    "ubhate": {
+      "f": 8900
+    },
+    "ubhato": {
+      "f": 8900
+    },
+    "ubhaun": {
+      "f": 8900
+    },
+    "ud": {
+      "f": 8800
+    },
+    "udat": {
+      "f": 8700
+    },
+    "udatana": {
+      "f": 8700
+    },
+    "udaycha": {
+      "f": 8700
+    },
+    "udayche": {
+      "f": 8700
+    },
+    "udaychi": {
+      "f": 8700
+    },
+    "udla": {
+      "f": 8700
+    },
+    "udle": {
+      "f": 8700
+    },
+    "udli": {
+      "f": 8700
+    },
+    "udlo": {
+      "f": 8700
+    },
+    "udnar": {
+      "f": 8700
+    },
+    "udne": {
+      "f": 8700
+    },
+    "udta": {
+      "f": 8700
+    },
+    "udte": {
+      "f": 8700
+    },
+    "udto": {
+      "f": 8700
+    },
+    "udun": {
+      "f": 8700
+    },
+    "udya": {
+      "f": 9300
+    },
+    "udyaat": {
+      "f": 8800
+    },
+    "udyaatana": {
+      "f": 8800
+    },
+    "udyaaycha": {
+      "f": 8800
+    },
+    "udyaayche": {
+      "f": 8800
+    },
+    "udyaaychi": {
+      "f": 8800
+    },
+    "udyala": {
+      "f": 8800
+    },
+    "udyale": {
+      "f": 8800
+    },
+    "udyali": {
+      "f": 8800
+    },
+    "udyalo": {
+      "f": 8800
+    },
+    "udyanar": {
+      "f": 8800
+    },
+    "udyane": {
+      "f": 8800
+    },
+    "udyata": {
+      "f": 8800
+    },
+    "udyate": {
+      "f": 8800
+    },
+    "udyato": {
+      "f": 8800
+    },
+    "udyaun": {
+      "f": 8800
+    },
+    "udyog": {
+      "f": 9000
+    },
+    "udyogat": {
+      "f": 8800
+    },
+    "udyogatla": {
+      "f": 8800
+    },
+    "udyogatle": {
+      "f": 8800
+    },
+    "udyogatli": {
+      "f": 8800
+    },
+    "udyogatlya": {
+      "f": 8800
+    },
+    "udyogbhar": {
+      "f": 8800
+    },
+    "udyogcha": {
+      "f": 8800
+    },
+    "udyogche": {
+      "f": 8800
+    },
+    "udyogchi": {
+      "f": 8800
+    },
+    "udyogchya": {
+      "f": 8800
+    },
+    "udyoghun": {
+      "f": 8800
+    },
+    "udyogkade": {
+      "f": 8800
+    },
+    "udyogla": {
+      "f": 8800
+    },
+    "udyogna": {
+      "f": 8800
+    },
+    "udyogt": {
+      "f": 8800
+    },
+    "udyogvar": {
+      "f": 8800
+    },
+    "udás": {
+      "f": 8900
+    },
+    "udásat": {
+      "f": 8700
+    },
+    "udásatla": {
+      "f": 8700
+    },
+    "udásatle": {
+      "f": 8700
+    },
+    "udásatli": {
+      "f": 8700
+    },
+    "udásatlya": {
+      "f": 8700
+    },
+    "udásbhar": {
+      "f": 8700
+    },
+    "udáscha": {
+      "f": 8700
+    },
+    "udásche": {
+      "f": 8700
+    },
+    "udáschi": {
+      "f": 8700
+    },
+    "udáschya": {
+      "f": 8700
+    },
+    "udáshun": {
+      "f": 8700
+    },
+    "udáskade": {
+      "f": 8700
+    },
+    "udásla": {
+      "f": 8700
+    },
+    "udásna": {
+      "f": 8700
+    },
+    "udást": {
+      "f": 8700
+    },
+    "udásvar": {
+      "f": 8700
+    },
+    "ukal": {
+      "f": 8900
+    },
+    "ukalat": {
+      "f": 8800
+    },
+    "ukalatana": {
+      "f": 8800
+    },
+    "ukalaycha": {
+      "f": 8800
+    },
+    "ukalayche": {
+      "f": 8800
+    },
+    "ukalaychi": {
+      "f": 8800
+    },
+    "ukalla": {
+      "f": 8800
+    },
+    "ukalle": {
+      "f": 8800
+    },
+    "ukalli": {
+      "f": 8800
+    },
+    "ukallo": {
+      "f": 8800
+    },
+    "ukalnar": {
+      "f": 8800
+    },
+    "ukalne": {
+      "f": 8800
+    },
+    "ukalta": {
+      "f": 8800
+    },
+    "ukalte": {
+      "f": 8800
+    },
+    "ukalto": {
+      "f": 8800
+    },
+    "ukalun": {
+      "f": 8800
+    },
+    "un": {
+      "f": 7200
+    },
+    "unat": {
+      "f": 8900
+    },
+    "unatla": {
+      "f": 8900
+    },
+    "unatle": {
+      "f": 8900
+    },
+    "unatli": {
+      "f": 8900
+    },
+    "unatlya": {
+      "f": 8900
+    },
+    "unbhar": {
+      "f": 8900
+    },
+    "uncha": {
+      "f": 8900
+    },
+    "unche": {
+      "f": 8900
+    },
+    "unchi": {
+      "f": 8900
+    },
+    "unchya": {
+      "f": 8900
+    },
+    "unhun": {
+      "f": 8900
+    },
+    "unkade": {
+      "f": 8900
+    },
+    "unla": {
+      "f": 8900
+    },
+    "unna": {
+      "f": 8900
+    },
+    "unsala": {
+      "f": 9000
+    },
+    "unt": {
+      "f": 6300
+    },
+    "unvar": {
+      "f": 8900
+    },
+    "upahar": {
+      "f": 8900
+    },
+    "upaharat": {
+      "f": 8700
+    },
+    "upaharatla": {
+      "f": 8700
+    },
+    "upaharatle": {
+      "f": 8700
+    },
+    "upaharatli": {
+      "f": 8700
+    },
+    "upaharatlya": {
+      "f": 8700
+    },
+    "upaharbhar": {
+      "f": 8700
+    },
+    "upaharcha": {
+      "f": 8700
+    },
+    "upaharche": {
+      "f": 8700
+    },
+    "upaharchi": {
+      "f": 8700
+    },
+    "upaharchya": {
+      "f": 8700
+    },
+    "upaharhun": {
+      "f": 8700
+    },
+    "upaharkade": {
+      "f": 8700
+    },
+    "upaharla": {
+      "f": 8700
+    },
+    "upaharna": {
+      "f": 8700
+    },
+    "upahart": {
+      "f": 8700
+    },
+    "upaharvar": {
+      "f": 8700
+    },
+    "upay": {
+      "f": 9100
+    },
+    "upayat": {
+      "f": 8900
+    },
+    "upayatla": {
+      "f": 8900
+    },
+    "upayatle": {
+      "f": 8900
+    },
+    "upayatli": {
+      "f": 8900
+    },
+    "upayatlya": {
+      "f": 8900
+    },
+    "upaybhar": {
+      "f": 8900
+    },
+    "upaycha": {
+      "f": 8900
+    },
+    "upayche": {
+      "f": 8900
+    },
+    "upaychi": {
+      "f": 8900
+    },
+    "upaychya": {
+      "f": 8900
+    },
+    "upayhun": {
+      "f": 8900
+    },
+    "upaykade": {
+      "f": 8900
+    },
+    "upayla": {
+      "f": 8900
+    },
+    "upayna": {
+      "f": 8900
+    },
+    "upayt": {
+      "f": 8900
+    },
+    "upayvar": {
+      "f": 8900
+    },
+    "upma": {
+      "f": 9000
+    },
+    "ushna": {
+      "f": 8900
+    },
+    "ushnaat": {
+      "f": 8700
+    },
+    "ushnaatla": {
+      "f": 8700
+    },
+    "ushnaatle": {
+      "f": 8700
+    },
+    "ushnaatli": {
+      "f": 8700
+    },
+    "ushnaatlya": {
+      "f": 8700
+    },
+    "ushnabhar": {
+      "f": 8700
+    },
+    "ushnacha": {
+      "f": 8700
+    },
+    "ushnache": {
+      "f": 8700
+    },
+    "ushnachi": {
+      "f": 8700
+    },
+    "ushnachya": {
+      "f": 8700
+    },
+    "ushnahun": {
+      "f": 8700
+    },
+    "ushnakade": {
+      "f": 8700
+    },
+    "ushnala": {
+      "f": 8700
+    },
+    "ushnana": {
+      "f": 8700
+    },
+    "ushnat": {
+      "f": 8700
+    },
+    "ushnavar": {
+      "f": 8700
+    },
+    "usris": {
+      "f": 8800
+    },
+    "utara": {
+      "f": 8900
+    },
+    "utaraat": {
+      "f": 8800
+    },
+    "utaraatana": {
+      "f": 8800
+    },
+    "utaraaycha": {
+      "f": 8800
+    },
+    "utaraayche": {
+      "f": 8800
+    },
+    "utaraaychi": {
+      "f": 8800
+    },
+    "utarala": {
+      "f": 8800
+    },
+    "utarale": {
+      "f": 8800
+    },
+    "utarali": {
+      "f": 8800
+    },
+    "utaralo": {
+      "f": 8800
+    },
+    "utaranar": {
+      "f": 8800
+    },
+    "utarane": {
+      "f": 8800
+    },
+    "utarata": {
+      "f": 8800
+    },
+    "utarate": {
+      "f": 8800
+    },
+    "utarato": {
+      "f": 8800
+    },
+    "utaraun": {
+      "f": 8800
+    },
+    "uth": {
+      "f": 7100
+    },
+    "uthat": {
+      "f": 9000
+    },
+    "uthatana": {
+      "f": 9000
+    },
+    "uthave": {
+      "f": 6500
+    },
+    "uthaycha": {
+      "f": 6380
+    },
+    "uthayche": {
+      "f": 6400
+    },
+    "uthaychi": {
+      "f": 6400
+    },
+    "uthil": {
+      "f": 6350
+    },
+    "uthla": {
+      "f": 6400
+    },
+    "uthle": {
+      "f": 6420
+    },
+    "uthli": {
+      "f": 6420
+    },
+    "uthlo": {
+      "f": 6450
+    },
+    "uthlya": {
+      "f": 6500
+    },
+    "uthnar": {
+      "f": 6400
+    },
+    "uthne": {
+      "f": 9000
+    },
+    "uthrat": {
+      "f": 6300
+    },
+    "uthratana": {
+      "f": 6450
+    },
+    "uthta": {
+      "f": 6420
+    },
+    "uthtat": {
+      "f": 6450
+    },
+    "uthte": {
+      "f": 6400
+    },
+    "uthto": {
+      "f": 6400
+    },
+    "uthu": {
+      "f": 6400
+    },
+    "uthun": {
+      "f": 6500
+    },
+    "uthuy": {
+      "f": 6420
+    },
+    "utrav": {
+      "f": 8800
+    },
+    "utravat": {
+      "f": 8700
+    },
+    "utravatana": {
+      "f": 8700
+    },
+    "utravaycha": {
+      "f": 8700
+    },
+    "utravayche": {
+      "f": 8700
+    },
+    "utravaychi": {
+      "f": 8700
+    },
+    "utravla": {
+      "f": 8700
+    },
+    "utravle": {
+      "f": 8700
+    },
+    "utravli": {
+      "f": 8700
+    },
+    "utravlo": {
+      "f": 8700
+    },
+    "utravnar": {
+      "f": 8700
+    },
+    "utravne": {
+      "f": 8700
+    },
+    "utravta": {
+      "f": 8700
+    },
+    "utravte": {
+      "f": 8700
+    },
+    "utravto": {
+      "f": 8700
+    },
+    "utravun": {
+      "f": 8700
+    },
+    "utsaah": {
+      "f": 9000
+    },
+    "utsaahat": {
+      "f": 8800
+    },
+    "utsaahatla": {
+      "f": 8800
+    },
+    "utsaahatle": {
+      "f": 8800
+    },
+    "utsaahatli": {
+      "f": 8800
+    },
+    "utsaahatlya": {
+      "f": 8800
+    },
+    "utsaahbhar": {
+      "f": 8800
+    },
+    "utsaahcha": {
+      "f": 8800
+    },
+    "utsaahche": {
+      "f": 8800
+    },
+    "utsaahchi": {
+      "f": 8800
+    },
+    "utsaahchya": {
+      "f": 8800
+    },
+    "utsaahhun": {
+      "f": 8800
+    },
+    "utsaahkade": {
+      "f": 8800
+    },
+    "utsaahla": {
+      "f": 8800
+    },
+    "utsaahna": {
+      "f": 8800
+    },
+    "utsaaht": {
+      "f": 8800
+    },
+    "utsaahvar": {
+      "f": 8800
+    },
+    "utsav": {
+      "f": 9200
+    },
+    "utsavat": {
+      "f": 9000
+    },
+    "utsavatla": {
+      "f": 9000
+    },
+    "utsavatle": {
+      "f": 9000
+    },
+    "utsavatli": {
+      "f": 9000
+    },
+    "utsavatlya": {
+      "f": 9000
+    },
+    "utsavbhar": {
+      "f": 9000
+    },
+    "utsavcha": {
+      "f": 9000
+    },
+    "utsavche": {
+      "f": 9000
+    },
+    "utsavchi": {
+      "f": 9000
+    },
+    "utsavchya": {
+      "f": 9000
+    },
+    "utsavhun": {
+      "f": 9000
+    },
+    "utsavkade": {
+      "f": 9000
+    },
+    "utsavla": {
+      "f": 9000
+    },
+    "utsavna": {
+      "f": 9000
+    },
+    "utsavt": {
+      "f": 9000
+    },
+    "utsavvar": {
+      "f": 9000
+    },
+    "uttar": {
+      "f": 7300
+    },
+    "uttarat": {
+      "f": 9100
+    },
+    "uttaratla": {
+      "f": 9100
+    },
+    "uttaratle": {
+      "f": 9100
+    },
+    "uttaratli": {
+      "f": 9100
+    },
+    "uttaratlya": {
+      "f": 9100
+    },
+    "uttarbhar": {
+      "f": 9100
+    },
+    "uttarcha": {
+      "f": 9100
+    },
+    "uttarche": {
+      "f": 9100
+    },
+    "uttarchi": {
+      "f": 9100
+    },
+    "uttarchya": {
+      "f": 9100
+    },
+    "uttarhun": {
+      "f": 9100
+    },
+    "uttarkade": {
+      "f": 9100
+    },
+    "uttarla": {
+      "f": 9100
+    },
+    "uttarna": {
+      "f": 9100
+    },
+    "uttart": {
+      "f": 6400
+    },
+    "uttarvar": {
+      "f": 9100
+    }
+  }
+}

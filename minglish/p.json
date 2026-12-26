@@ -1,0 +1,2569 @@
+{
+  "version": 1.1,
+  "letter": "p",
+  "count": 854,
+  "words": {
+    "paanch": {
+      "f": 9400
+    },
+    "paani": {
+      "f": 7800
+    },
+    "paaniat": {
+      "f": 9400
+    },
+    "paaniatla": {
+      "f": 9400
+    },
+    "paaniatle": {
+      "f": 9400
+    },
+    "paaniatli": {
+      "f": 9400
+    },
+    "paaniatlya": {
+      "f": 9400
+    },
+    "paanibhar": {
+      "f": 9400
+    },
+    "paanicha": {
+      "f": 9400
+    },
+    "paaniche": {
+      "f": 9400
+    },
+    "paanichi": {
+      "f": 9400
+    },
+    "paanichya": {
+      "f": 9400
+    },
+    "paanihun": {
+      "f": 9400
+    },
+    "paanikade": {
+      "f": 9400
+    },
+    "paanila": {
+      "f": 9400
+    },
+    "paanina": {
+      "f": 9400
+    },
+    "paanit": {
+      "f": 6900
+    },
+    "paanivar": {
+      "f": 9400
+    },
+    "paath": {
+      "f": 9000
+    },
+    "paathat": {
+      "f": 8800
+    },
+    "paathatla": {
+      "f": 8800
+    },
+    "paathatle": {
+      "f": 8800
+    },
+    "paathatli": {
+      "f": 8800
+    },
+    "paathatlya": {
+      "f": 8800
+    },
+    "paathbhar": {
+      "f": 8800
+    },
+    "paathcha": {
+      "f": 8800
+    },
+    "paathche": {
+      "f": 8800
+    },
+    "paathchi": {
+      "f": 8800
+    },
+    "paathchya": {
+      "f": 8800
+    },
+    "paathhun": {
+      "f": 8800
+    },
+    "paathkade": {
+      "f": 8800
+    },
+    "paathla": {
+      "f": 8800
+    },
+    "paathna": {
+      "f": 8800
+    },
+    "paatht": {
+      "f": 8800
+    },
+    "paathvar": {
+      "f": 8800
+    },
+    "paay": {
+      "f": 7400
+    },
+    "paayat": {
+      "f": 9000
+    },
+    "paayatla": {
+      "f": 9000
+    },
+    "paayatle": {
+      "f": 9000
+    },
+    "paayatli": {
+      "f": 9000
+    },
+    "paayatlya": {
+      "f": 9000
+    },
+    "paaybhar": {
+      "f": 9000
+    },
+    "paaycha": {
+      "f": 9000
+    },
+    "paayche": {
+      "f": 9000
+    },
+    "paaychi": {
+      "f": 9000
+    },
+    "paaychya": {
+      "f": 9000
+    },
+    "paayhun": {
+      "f": 9000
+    },
+    "paaykade": {
+      "f": 9000
+    },
+    "paayla": {
+      "f": 9000
+    },
+    "paayna": {
+      "f": 9000
+    },
+    "paayt": {
+      "f": 6500
+    },
+    "paayvar": {
+      "f": 9000
+    },
+    "pabbas": {
+      "f": 8900
+    },
+    "paha": {
+      "f": 9100
+    },
+    "pahaat": {
+      "f": 9000
+    },
+    "pahaatana": {
+      "f": 9000
+    },
+    "pahaaycha": {
+      "f": 9000
+    },
+    "pahaayche": {
+      "f": 9000
+    },
+    "pahaaychi": {
+      "f": 9000
+    },
+    "pahala": {
+      "f": 9000
+    },
+    "pahale": {
+      "f": 9000
+    },
+    "pahali": {
+      "f": 9000
+    },
+    "pahalo": {
+      "f": 9000
+    },
+    "pahanar": {
+      "f": 9000
+    },
+    "pahane": {
+      "f": 9000
+    },
+    "pahata": {
+      "f": 9000
+    },
+    "pahate": {
+      "f": 9000
+    },
+    "pahato": {
+      "f": 9000
+    },
+    "pahaun": {
+      "f": 9000
+    },
+    "pahije": {
+      "f": 9250
+    },
+    "paisa": {
+      "f": 7500
+    },
+    "paisat": {
+      "f": 6600
+    },
+    "paise": {
+      "f": 9500
+    },
+    "paiseat": {
+      "f": 9300
+    },
+    "paiseatla": {
+      "f": 9300
+    },
+    "paiseatle": {
+      "f": 9300
+    },
+    "paiseatli": {
+      "f": 9300
+    },
+    "paiseatlya": {
+      "f": 9300
+    },
+    "paisebhar": {
+      "f": 9300
+    },
+    "paisecha": {
+      "f": 9300
+    },
+    "paiseche": {
+      "f": 9300
+    },
+    "paisechi": {
+      "f": 9300
+    },
+    "paisechya": {
+      "f": 9300
+    },
+    "paisehun": {
+      "f": 9300
+    },
+    "paisekade": {
+      "f": 9300
+    },
+    "paisela": {
+      "f": 9300
+    },
+    "paisena": {
+      "f": 9300
+    },
+    "paiset": {
+      "f": 9300
+    },
+    "paisevar": {
+      "f": 9300
+    },
+    "pakad": {
+      "f": 7100
+    },
+    "pakadat": {
+      "f": 8900
+    },
+    "pakadatana": {
+      "f": 8900
+    },
+    "pakadave": {
+      "f": 6500
+    },
+    "pakadaycha": {
+      "f": 6380
+    },
+    "pakadayche": {
+      "f": 6400
+    },
+    "pakadaychi": {
+      "f": 6400
+    },
+    "pakadil": {
+      "f": 6350
+    },
+    "pakadla": {
+      "f": 6400
+    },
+    "pakadle": {
+      "f": 6420
+    },
+    "pakadli": {
+      "f": 6420
+    },
+    "pakadlo": {
+      "f": 6450
+    },
+    "pakadlya": {
+      "f": 6500
+    },
+    "pakadnar": {
+      "f": 6400
+    },
+    "pakadne": {
+      "f": 8900
+    },
+    "pakadrat": {
+      "f": 6300
+    },
+    "pakadratana": {
+      "f": 6450
+    },
+    "pakadta": {
+      "f": 6420
+    },
+    "pakadtat": {
+      "f": 6450
+    },
+    "pakadte": {
+      "f": 6400
+    },
+    "pakadto": {
+      "f": 6400
+    },
+    "pakadu": {
+      "f": 6400
+    },
+    "pakadun": {
+      "f": 6500
+    },
+    "pakaduy": {
+      "f": 6420
+    },
+    "pakshi": {
+      "f": 9100
+    },
+    "pal": {
+      "f": 8800
+    },
+    "palak": {
+      "f": 9000
+    },
+    "palakat": {
+      "f": 8800
+    },
+    "palakatla": {
+      "f": 8800
+    },
+    "palakatle": {
+      "f": 8800
+    },
+    "palakatli": {
+      "f": 8800
+    },
+    "palakatlya": {
+      "f": 8800
+    },
+    "palakbhar": {
+      "f": 8800
+    },
+    "palakcha": {
+      "f": 8800
+    },
+    "palakche": {
+      "f": 8800
+    },
+    "palakchi": {
+      "f": 8800
+    },
+    "palakchya": {
+      "f": 8800
+    },
+    "palakhun": {
+      "f": 8800
+    },
+    "palakkade": {
+      "f": 8800
+    },
+    "palakla": {
+      "f": 8800
+    },
+    "palakna": {
+      "f": 8800
+    },
+    "palakt": {
+      "f": 8800
+    },
+    "palakvar": {
+      "f": 8800
+    },
+    "palat": {
+      "f": 8700
+    },
+    "palatana": {
+      "f": 8700
+    },
+    "palaycha": {
+      "f": 8700
+    },
+    "palayche": {
+      "f": 8700
+    },
+    "palaychi": {
+      "f": 8700
+    },
+    "palla": {
+      "f": 8700
+    },
+    "palle": {
+      "f": 8700
+    },
+    "palli": {
+      "f": 8700
+    },
+    "pallo": {
+      "f": 8700
+    },
+    "palnar": {
+      "f": 8700
+    },
+    "palne": {
+      "f": 8700
+    },
+    "palta": {
+      "f": 8700
+    },
+    "palte": {
+      "f": 8700
+    },
+    "palto": {
+      "f": 8700
+    },
+    "palun": {
+      "f": 8700
+    },
+    "pan": {
+      "f": 9400
+    },
+    "pandhra": {
+      "f": 9100
+    },
+    "pani": {
+      "f": 9600
+    },
+    "pankha": {
+      "f": 9100
+    },
+    "pankhaat": {
+      "f": 8900
+    },
+    "pankhaatla": {
+      "f": 8900
+    },
+    "pankhaatle": {
+      "f": 8900
+    },
+    "pankhaatli": {
+      "f": 8900
+    },
+    "pankhaatlya": {
+      "f": 8900
+    },
+    "pankhabhar": {
+      "f": 8900
+    },
+    "pankhacha": {
+      "f": 8900
+    },
+    "pankhache": {
+      "f": 8900
+    },
+    "pankhachi": {
+      "f": 8900
+    },
+    "pankhachya": {
+      "f": 8900
+    },
+    "pankhahun": {
+      "f": 8900
+    },
+    "pankhakade": {
+      "f": 8900
+    },
+    "pankhala": {
+      "f": 8900
+    },
+    "pankhana": {
+      "f": 8900
+    },
+    "pankhat": {
+      "f": 8900
+    },
+    "pankhavar": {
+      "f": 8900
+    },
+    "pap": {
+      "f": 9000
+    },
+    "papad": {
+      "f": 9000
+    },
+    "papat": {
+      "f": 8800
+    },
+    "papatla": {
+      "f": 8800
+    },
+    "papatle": {
+      "f": 8800
+    },
+    "papatli": {
+      "f": 8800
+    },
+    "papatlya": {
+      "f": 8800
+    },
+    "papaya": {
+      "f": 9000
+    },
+    "papayaat": {
+      "f": 8800
+    },
+    "papayaatla": {
+      "f": 8800
+    },
+    "papayaatle": {
+      "f": 8800
+    },
+    "papayaatli": {
+      "f": 8800
+    },
+    "papayaatlya": {
+      "f": 8800
+    },
+    "papayabhar": {
+      "f": 8800
+    },
+    "papayacha": {
+      "f": 8800
+    },
+    "papayache": {
+      "f": 8800
+    },
+    "papayachi": {
+      "f": 8800
+    },
+    "papayachya": {
+      "f": 8800
+    },
+    "papayahun": {
+      "f": 8800
+    },
+    "papayakade": {
+      "f": 8800
+    },
+    "papayala": {
+      "f": 8800
+    },
+    "papayana": {
+      "f": 8800
+    },
+    "papayat": {
+      "f": 8800
+    },
+    "papayavar": {
+      "f": 8800
+    },
+    "papbhar": {
+      "f": 8800
+    },
+    "papcha": {
+      "f": 8800
+    },
+    "papche": {
+      "f": 8800
+    },
+    "papchi": {
+      "f": 8800
+    },
+    "papchya": {
+      "f": 8800
+    },
+    "paper": {
+      "f": 9200
+    },
+    "paperat": {
+      "f": 9000
+    },
+    "paperatla": {
+      "f": 9000
+    },
+    "paperatle": {
+      "f": 9000
+    },
+    "paperatli": {
+      "f": 9000
+    },
+    "paperatlya": {
+      "f": 9000
+    },
+    "paperbhar": {
+      "f": 9000
+    },
+    "papercha": {
+      "f": 9000
+    },
+    "paperche": {
+      "f": 9000
+    },
+    "paperchi": {
+      "f": 9000
+    },
+    "paperchya": {
+      "f": 9000
+    },
+    "paperhun": {
+      "f": 9000
+    },
+    "paperkade": {
+      "f": 9000
+    },
+    "paperla": {
+      "f": 9000
+    },
+    "paperna": {
+      "f": 9000
+    },
+    "papert": {
+      "f": 9000
+    },
+    "papervar": {
+      "f": 9000
+    },
+    "paphun": {
+      "f": 8800
+    },
+    "papkade": {
+      "f": 8800
+    },
+    "papla": {
+      "f": 8800
+    },
+    "papna": {
+      "f": 8800
+    },
+    "papt": {
+      "f": 8800
+    },
+    "papvar": {
+      "f": 8800
+    },
+    "par": {
+      "f": 8900
+    },
+    "parajay": {
+      "f": 8900
+    },
+    "parajayat": {
+      "f": 8700
+    },
+    "parajayatla": {
+      "f": 8700
+    },
+    "parajayatle": {
+      "f": 8700
+    },
+    "parajayatli": {
+      "f": 8700
+    },
+    "parajayatlya": {
+      "f": 8700
+    },
+    "parajaybhar": {
+      "f": 8700
+    },
+    "parajaycha": {
+      "f": 8700
+    },
+    "parajayche": {
+      "f": 8700
+    },
+    "parajaychi": {
+      "f": 8700
+    },
+    "parajaychya": {
+      "f": 8700
+    },
+    "parajayhun": {
+      "f": 8700
+    },
+    "parajaykade": {
+      "f": 8700
+    },
+    "parajayla": {
+      "f": 8700
+    },
+    "parajayna": {
+      "f": 8700
+    },
+    "parajayt": {
+      "f": 8700
+    },
+    "parajayvar": {
+      "f": 8700
+    },
+    "parat": {
+      "f": 8800
+    },
+    "paratana": {
+      "f": 8800
+    },
+    "paraycha": {
+      "f": 8800
+    },
+    "parayche": {
+      "f": 8800
+    },
+    "paraychi": {
+      "f": 8800
+    },
+    "pariksha": {
+      "f": 9200
+    },
+    "parikshaat": {
+      "f": 9000
+    },
+    "parikshaatla": {
+      "f": 9000
+    },
+    "parikshaatle": {
+      "f": 9000
+    },
+    "parikshaatli": {
+      "f": 9000
+    },
+    "parikshabhar": {
+      "f": 9000
+    },
+    "parikshacha": {
+      "f": 9000
+    },
+    "parikshache": {
+      "f": 9000
+    },
+    "parikshachi": {
+      "f": 9000
+    },
+    "parikshachya": {
+      "f": 9000
+    },
+    "parikshahun": {
+      "f": 9000
+    },
+    "parikshakade": {
+      "f": 9000
+    },
+    "parikshala": {
+      "f": 9000
+    },
+    "parikshana": {
+      "f": 9000
+    },
+    "parikshat": {
+      "f": 9000
+    },
+    "parikshavar": {
+      "f": 9000
+    },
+    "paritoshik": {
+      "f": 8900
+    },
+    "paritoshikat": {
+      "f": 8700
+    },
+    "paritoshikla": {
+      "f": 8700
+    },
+    "paritoshikna": {
+      "f": 8700
+    },
+    "paritoshikt": {
+      "f": 8700
+    },
+    "parivartan": {
+      "f": 8900
+    },
+    "parivartanat": {
+      "f": 8700
+    },
+    "parivartanla": {
+      "f": 8700
+    },
+    "parivartanna": {
+      "f": 8700
+    },
+    "parivartant": {
+      "f": 8700
+    },
+    "parla": {
+      "f": 8800
+    },
+    "parle": {
+      "f": 8800
+    },
+    "parli": {
+      "f": 8800
+    },
+    "parlo": {
+      "f": 8800
+    },
+    "parnar": {
+      "f": 8800
+    },
+    "parne": {
+      "f": 8800
+    },
+    "parta": {
+      "f": 8800
+    },
+    "parte": {
+      "f": 8800
+    },
+    "parto": {
+      "f": 8800
+    },
+    "parun": {
+      "f": 8800
+    },
+    "pathav": {
+      "f": 9200
+    },
+    "pathavat": {
+      "f": 9100
+    },
+    "pathavatana": {
+      "f": 9100
+    },
+    "pathavaycha": {
+      "f": 9100
+    },
+    "pathavayche": {
+      "f": 9100
+    },
+    "pathavaychi": {
+      "f": 9100
+    },
+    "pathavla": {
+      "f": 9100
+    },
+    "pathavle": {
+      "f": 9100
+    },
+    "pathavli": {
+      "f": 9100
+    },
+    "pathavlo": {
+      "f": 9100
+    },
+    "pathavnar": {
+      "f": 9100
+    },
+    "pathavne": {
+      "f": 9100
+    },
+    "pathavta": {
+      "f": 9100
+    },
+    "pathavte": {
+      "f": 9100
+    },
+    "pathavto": {
+      "f": 9100
+    },
+    "pathavun": {
+      "f": 9100
+    },
+    "patil": {
+      "f": 9100
+    },
+    "patilat": {
+      "f": 8900
+    },
+    "patilatla": {
+      "f": 8900
+    },
+    "patilatle": {
+      "f": 8900
+    },
+    "patilatli": {
+      "f": 8900
+    },
+    "patilatlya": {
+      "f": 8900
+    },
+    "patilbhar": {
+      "f": 8900
+    },
+    "patilcha": {
+      "f": 8900
+    },
+    "patilche": {
+      "f": 8900
+    },
+    "patilchi": {
+      "f": 8900
+    },
+    "patilchya": {
+      "f": 8900
+    },
+    "patilhun": {
+      "f": 8900
+    },
+    "patilkade": {
+      "f": 8900
+    },
+    "patilla": {
+      "f": 8900
+    },
+    "patilna": {
+      "f": 8900
+    },
+    "patilt": {
+      "f": 8900
+    },
+    "patilvar": {
+      "f": 8900
+    },
+    "patra": {
+      "f": 9100
+    },
+    "patraat": {
+      "f": 8900
+    },
+    "patraatla": {
+      "f": 8900
+    },
+    "patraatle": {
+      "f": 8900
+    },
+    "patraatli": {
+      "f": 8900
+    },
+    "patraatlya": {
+      "f": 8900
+    },
+    "patrabhar": {
+      "f": 8900
+    },
+    "patracha": {
+      "f": 8900
+    },
+    "patrache": {
+      "f": 8900
+    },
+    "patrachi": {
+      "f": 8900
+    },
+    "patrachya": {
+      "f": 8900
+    },
+    "patrahun": {
+      "f": 8900
+    },
+    "patrakade": {
+      "f": 8900
+    },
+    "patrakar": {
+      "f": 9000
+    },
+    "patrakarat": {
+      "f": 8800
+    },
+    "patrakaratla": {
+      "f": 8800
+    },
+    "patrakaratle": {
+      "f": 8800
+    },
+    "patrakaratli": {
+      "f": 8800
+    },
+    "patrakarbhar": {
+      "f": 8800
+    },
+    "patrakarcha": {
+      "f": 8800
+    },
+    "patrakarche": {
+      "f": 8800
+    },
+    "patrakarchi": {
+      "f": 8800
+    },
+    "patrakarchya": {
+      "f": 8800
+    },
+    "patrakarhun": {
+      "f": 8800
+    },
+    "patrakarkade": {
+      "f": 8800
+    },
+    "patrakarla": {
+      "f": 8800
+    },
+    "patrakarna": {
+      "f": 8800
+    },
+    "patrakart": {
+      "f": 8800
+    },
+    "patrakarvar": {
+      "f": 8800
+    },
+    "patrala": {
+      "f": 8900
+    },
+    "patrana": {
+      "f": 8900
+    },
+    "patrat": {
+      "f": 8900
+    },
+    "patravar": {
+      "f": 8900
+    },
+    "paus": {
+      "f": 7300
+    },
+    "pausat": {
+      "f": 9100
+    },
+    "pausatla": {
+      "f": 9100
+    },
+    "pausatle": {
+      "f": 9100
+    },
+    "pausatli": {
+      "f": 9100
+    },
+    "pausatlya": {
+      "f": 9100
+    },
+    "pausbhar": {
+      "f": 9100
+    },
+    "pauscha": {
+      "f": 9100
+    },
+    "pausche": {
+      "f": 9100
+    },
+    "pauschi": {
+      "f": 9100
+    },
+    "pauschya": {
+      "f": 9100
+    },
+    "paushun": {
+      "f": 9100
+    },
+    "pauskade": {
+      "f": 9100
+    },
+    "pausla": {
+      "f": 9100
+    },
+    "pausna": {
+      "f": 9100
+    },
+    "paust": {
+      "f": 6400
+    },
+    "pausvar": {
+      "f": 9100
+    },
+    "pav": {
+      "f": 9300
+    },
+    "pavitra": {
+      "f": 9100
+    },
+    "pavitraat": {
+      "f": 8900
+    },
+    "pavitraatla": {
+      "f": 8900
+    },
+    "pavitraatle": {
+      "f": 8900
+    },
+    "pavitraatli": {
+      "f": 8900
+    },
+    "pavitraatlya": {
+      "f": 8900
+    },
+    "pavitrabhar": {
+      "f": 8900
+    },
+    "pavitracha": {
+      "f": 8900
+    },
+    "pavitrache": {
+      "f": 8900
+    },
+    "pavitrachi": {
+      "f": 8900
+    },
+    "pavitrachya": {
+      "f": 8900
+    },
+    "pavitrahun": {
+      "f": 8900
+    },
+    "pavitrakade": {
+      "f": 8900
+    },
+    "pavitrala": {
+      "f": 8900
+    },
+    "pavitrana": {
+      "f": 8900
+    },
+    "pavitrat": {
+      "f": 8900
+    },
+    "pavitravar": {
+      "f": 8900
+    },
+    "pavsala": {
+      "f": 9100
+    },
+    "pee": {
+      "f": 9200
+    },
+    "peeat": {
+      "f": 9100
+    },
+    "peeatana": {
+      "f": 9100
+    },
+    "peeaycha": {
+      "f": 9100
+    },
+    "peeayche": {
+      "f": 9100
+    },
+    "peeaychi": {
+      "f": 9100
+    },
+    "peela": {
+      "f": 9100
+    },
+    "peele": {
+      "f": 9100
+    },
+    "peeli": {
+      "f": 9100
+    },
+    "peelo": {
+      "f": 9100
+    },
+    "peenar": {
+      "f": 8900
+    },
+    "peene": {
+      "f": 9100
+    },
+    "peeta": {
+      "f": 9100
+    },
+    "peete": {
+      "f": 9000
+    },
+    "peeto": {
+      "f": 9000
+    },
+    "peeun": {
+      "f": 8800
+    },
+    "pen": {
+      "f": 9100
+    },
+    "penat": {
+      "f": 8900
+    },
+    "penatla": {
+      "f": 8900
+    },
+    "penatle": {
+      "f": 8900
+    },
+    "penatli": {
+      "f": 8900
+    },
+    "penatlya": {
+      "f": 8900
+    },
+    "penbhar": {
+      "f": 8900
+    },
+    "pencha": {
+      "f": 8900
+    },
+    "penche": {
+      "f": 8900
+    },
+    "penchi": {
+      "f": 8900
+    },
+    "penchya": {
+      "f": 8900
+    },
+    "penhun": {
+      "f": 8900
+    },
+    "penkade": {
+      "f": 8900
+    },
+    "penla": {
+      "f": 8900
+    },
+    "penna": {
+      "f": 8900
+    },
+    "pent": {
+      "f": 8900
+    },
+    "penvar": {
+      "f": 8900
+    },
+    "per": {
+      "f": 8700
+    },
+    "perat": {
+      "f": 8600
+    },
+    "peratana": {
+      "f": 8600
+    },
+    "peraycha": {
+      "f": 8600
+    },
+    "perayche": {
+      "f": 8600
+    },
+    "peraychi": {
+      "f": 8600
+    },
+    "perla": {
+      "f": 8600
+    },
+    "perle": {
+      "f": 8600
+    },
+    "perli": {
+      "f": 8600
+    },
+    "perlo": {
+      "f": 8600
+    },
+    "pernar": {
+      "f": 8600
+    },
+    "perne": {
+      "f": 8600
+    },
+    "perta": {
+      "f": 8600
+    },
+    "perte": {
+      "f": 8600
+    },
+    "perto": {
+      "f": 8600
+    },
+    "peru": {
+      "f": 9000
+    },
+    "peruat": {
+      "f": 8800
+    },
+    "peruatla": {
+      "f": 8800
+    },
+    "peruatle": {
+      "f": 8800
+    },
+    "peruatli": {
+      "f": 8800
+    },
+    "peruatlya": {
+      "f": 8800
+    },
+    "perubhar": {
+      "f": 8800
+    },
+    "perucha": {
+      "f": 8800
+    },
+    "peruche": {
+      "f": 8800
+    },
+    "peruchi": {
+      "f": 8800
+    },
+    "peruchya": {
+      "f": 8800
+    },
+    "peruhun": {
+      "f": 8800
+    },
+    "perukade": {
+      "f": 8800
+    },
+    "perula": {
+      "f": 8800
+    },
+    "perun": {
+      "f": 8600
+    },
+    "peruna": {
+      "f": 8800
+    },
+    "perut": {
+      "f": 8800
+    },
+    "peruvar": {
+      "f": 8800
+    },
+    "peti": {
+      "f": 8900
+    },
+    "phakta": {
+      "f": 9200
+    },
+    "phala": {
+      "f": 7100
+    },
+    "phalaat": {
+      "f": 8700
+    },
+    "phalaatla": {
+      "f": 8700
+    },
+    "phalaatle": {
+      "f": 8700
+    },
+    "phalaatli": {
+      "f": 8700
+    },
+    "phalaatlya": {
+      "f": 8700
+    },
+    "phalabhar": {
+      "f": 8700
+    },
+    "phalacha": {
+      "f": 8700
+    },
+    "phalache": {
+      "f": 8700
+    },
+    "phalachi": {
+      "f": 8700
+    },
+    "phalachya": {
+      "f": 8700
+    },
+    "phalahun": {
+      "f": 8700
+    },
+    "phalakade": {
+      "f": 8700
+    },
+    "phalala": {
+      "f": 8700
+    },
+    "phalana": {
+      "f": 8700
+    },
+    "phalat": {
+      "f": 8700
+    },
+    "phalavar": {
+      "f": 8700
+    },
+    "phat": {
+      "f": 8800
+    },
+    "phatat": {
+      "f": 8700
+    },
+    "phatatana": {
+      "f": 8700
+    },
+    "phataycha": {
+      "f": 8700
+    },
+    "phatayche": {
+      "f": 8700
+    },
+    "phataychi": {
+      "f": 8700
+    },
+    "phatla": {
+      "f": 8700
+    },
+    "phatle": {
+      "f": 8700
+    },
+    "phatli": {
+      "f": 8700
+    },
+    "phatlo": {
+      "f": 8700
+    },
+    "phatnar": {
+      "f": 8700
+    },
+    "phatne": {
+      "f": 8700
+    },
+    "phatta": {
+      "f": 8700
+    },
+    "phatte": {
+      "f": 8700
+    },
+    "phatto": {
+      "f": 8700
+    },
+    "phatun": {
+      "f": 8700
+    },
+    "phel": {
+      "f": 8800
+    },
+    "phelat": {
+      "f": 8700
+    },
+    "phelatana": {
+      "f": 8700
+    },
+    "phelaycha": {
+      "f": 8700
+    },
+    "phelayche": {
+      "f": 8700
+    },
+    "phelaychi": {
+      "f": 8700
+    },
+    "phella": {
+      "f": 8700
+    },
+    "phelle": {
+      "f": 8700
+    },
+    "phelli": {
+      "f": 8700
+    },
+    "phello": {
+      "f": 8700
+    },
+    "phelnar": {
+      "f": 8700
+    },
+    "phelne": {
+      "f": 8700
+    },
+    "phelta": {
+      "f": 8700
+    },
+    "phelte": {
+      "f": 8700
+    },
+    "phelto": {
+      "f": 8700
+    },
+    "phelun": {
+      "f": 8700
+    },
+    "phir": {
+      "f": 7200
+    },
+    "phirave": {
+      "f": 6600
+    },
+    "phiraycha": {
+      "f": 6480
+    },
+    "phirayche": {
+      "f": 6500
+    },
+    "phiraychi": {
+      "f": 6500
+    },
+    "phiril": {
+      "f": 6450
+    },
+    "phirla": {
+      "f": 6500
+    },
+    "phirle": {
+      "f": 6520
+    },
+    "phirli": {
+      "f": 6520
+    },
+    "phirlo": {
+      "f": 6550
+    },
+    "phirlya": {
+      "f": 6600
+    },
+    "phirnar": {
+      "f": 6500
+    },
+    "phirrat": {
+      "f": 6400
+    },
+    "phirratana": {
+      "f": 6550
+    },
+    "phirta": {
+      "f": 6520
+    },
+    "phirtat": {
+      "f": 6550
+    },
+    "phirte": {
+      "f": 6500
+    },
+    "phirto": {
+      "f": 6500
+    },
+    "phiru": {
+      "f": 6500
+    },
+    "phirun": {
+      "f": 6600
+    },
+    "phiruy": {
+      "f": 6520
+    },
+    "pi": {
+      "f": 7300
+    },
+    "piave": {
+      "f": 6700
+    },
+    "piaycha": {
+      "f": 6580
+    },
+    "piayche": {
+      "f": 6600
+    },
+    "piaychi": {
+      "f": 6600
+    },
+    "piil": {
+      "f": 6550
+    },
+    "pila": {
+      "f": 6600
+    },
+    "pile": {
+      "f": 6620
+    },
+    "pili": {
+      "f": 6620
+    },
+    "pilo": {
+      "f": 6650
+    },
+    "pilya": {
+      "f": 6700
+    },
+    "pinar": {
+      "f": 6600
+    },
+    "pine": {
+      "f": 9100
+    },
+    "pirat": {
+      "f": 6500
+    },
+    "piratana": {
+      "f": 6650
+    },
+    "pista": {
+      "f": 9000
+    },
+    "pistaat": {
+      "f": 8800
+    },
+    "pistaatla": {
+      "f": 8800
+    },
+    "pistaatle": {
+      "f": 8800
+    },
+    "pistaatli": {
+      "f": 8800
+    },
+    "pistaatlya": {
+      "f": 8800
+    },
+    "pistabhar": {
+      "f": 8800
+    },
+    "pistacha": {
+      "f": 8800
+    },
+    "pistache": {
+      "f": 8800
+    },
+    "pistachi": {
+      "f": 8800
+    },
+    "pistachya": {
+      "f": 8800
+    },
+    "pistahun": {
+      "f": 8800
+    },
+    "pistakade": {
+      "f": 8800
+    },
+    "pistala": {
+      "f": 8800
+    },
+    "pistana": {
+      "f": 8800
+    },
+    "pistat": {
+      "f": 8800
+    },
+    "pistavar": {
+      "f": 8800
+    },
+    "pit": {
+      "f": 8800
+    },
+    "pita": {
+      "f": 6620
+    },
+    "pitat": {
+      "f": 6650
+    },
+    "pitatana": {
+      "f": 8700
+    },
+    "pitaycha": {
+      "f": 8700
+    },
+    "pitayche": {
+      "f": 8700
+    },
+    "pitaychi": {
+      "f": 8700
+    },
+    "pite": {
+      "f": 6600
+    },
+    "pith": {
+      "f": 8900
+    },
+    "pitla": {
+      "f": 8700
+    },
+    "pitle": {
+      "f": 8700
+    },
+    "pitli": {
+      "f": 8700
+    },
+    "pitlo": {
+      "f": 8700
+    },
+    "pitnar": {
+      "f": 8700
+    },
+    "pitne": {
+      "f": 8700
+    },
+    "pito": {
+      "f": 6600
+    },
+    "pitta": {
+      "f": 8700
+    },
+    "pitte": {
+      "f": 8700
+    },
+    "pitto": {
+      "f": 8700
+    },
+    "pitun": {
+      "f": 8700
+    },
+    "piu": {
+      "f": 6600
+    },
+    "piun": {
+      "f": 6700
+    },
+    "piuy": {
+      "f": 6620
+    },
+    "pivla": {
+      "f": 9000
+    },
+    "pn": {
+      "f": 9300
+    },
+    "poch": {
+      "f": 9100
+    },
+    "pochat": {
+      "f": 9000
+    },
+    "pochatana": {
+      "f": 9000
+    },
+    "pochaycha": {
+      "f": 9000
+    },
+    "pochayche": {
+      "f": 9000
+    },
+    "pochaychi": {
+      "f": 9000
+    },
+    "pochla": {
+      "f": 9000
+    },
+    "pochle": {
+      "f": 9000
+    },
+    "pochli": {
+      "f": 9000
+    },
+    "pochlo": {
+      "f": 9000
+    },
+    "pochnar": {
+      "f": 9000
+    },
+    "pochne": {
+      "f": 9000
+    },
+    "pochta": {
+      "f": 9000
+    },
+    "pochte": {
+      "f": 9000
+    },
+    "pochto": {
+      "f": 9000
+    },
+    "pochun": {
+      "f": 9000
+    },
+    "poh": {
+      "f": 8700
+    },
+    "poha": {
+      "f": 9200
+    },
+    "pohat": {
+      "f": 8600
+    },
+    "pohatana": {
+      "f": 8600
+    },
+    "pohaycha": {
+      "f": 8600
+    },
+    "pohayche": {
+      "f": 8600
+    },
+    "pohaychi": {
+      "f": 8600
+    },
+    "pohla": {
+      "f": 8600
+    },
+    "pohle": {
+      "f": 8600
+    },
+    "pohli": {
+      "f": 8600
+    },
+    "pohlo": {
+      "f": 8600
+    },
+    "pohnar": {
+      "f": 8600
+    },
+    "pohne": {
+      "f": 8600
+    },
+    "pohta": {
+      "f": 8600
+    },
+    "pohte": {
+      "f": 8600
+    },
+    "pohto": {
+      "f": 8600
+    },
+    "pohun": {
+      "f": 8600
+    },
+    "poli": {
+      "f": 7400
+    },
+    "polit": {
+      "f": 6500
+    },
+    "pooja": {
+      "f": 9200
+    },
+    "poojaatla": {
+      "f": 9000
+    },
+    "poojaatle": {
+      "f": 9000
+    },
+    "poojaatli": {
+      "f": 9000
+    },
+    "poojaatlya": {
+      "f": 9000
+    },
+    "poojabhar": {
+      "f": 9000
+    },
+    "poojacha": {
+      "f": 9000
+    },
+    "poojache": {
+      "f": 9000
+    },
+    "poojachi": {
+      "f": 9000
+    },
+    "poojachya": {
+      "f": 9000
+    },
+    "poojahun": {
+      "f": 9000
+    },
+    "poojakade": {
+      "f": 9000
+    },
+    "poojala": {
+      "f": 9000
+    },
+    "poojana": {
+      "f": 9000
+    },
+    "poojat": {
+      "f": 9000
+    },
+    "poojavar": {
+      "f": 9000
+    },
+    "popat": {
+      "f": 9000
+    },
+    "porga": {
+      "f": 7100
+    },
+    "porgat": {
+      "f": 6200
+    },
+    "porgi": {
+      "f": 7000
+    },
+    "porgit": {
+      "f": 6100
+    },
+    "posh": {
+      "f": 8800
+    },
+    "poshat": {
+      "f": 8700
+    },
+    "poshatana": {
+      "f": 8700
+    },
+    "poshaycha": {
+      "f": 8700
+    },
+    "poshayche": {
+      "f": 8700
+    },
+    "poshaychi": {
+      "f": 8700
+    },
+    "poshla": {
+      "f": 8700
+    },
+    "poshle": {
+      "f": 8700
+    },
+    "poshli": {
+      "f": 8700
+    },
+    "poshlo": {
+      "f": 8700
+    },
+    "poshnar": {
+      "f": 8700
+    },
+    "poshne": {
+      "f": 8700
+    },
+    "poshta": {
+      "f": 8700
+    },
+    "poshte": {
+      "f": 8700
+    },
+    "poshto": {
+      "f": 8700
+    },
+    "poshun": {
+      "f": 8700
+    },
+    "pot": {
+      "f": 7200
+    },
+    "potat": {
+      "f": 8900
+    },
+    "potatla": {
+      "f": 8900
+    },
+    "potatle": {
+      "f": 8900
+    },
+    "potatli": {
+      "f": 8900
+    },
+    "potatlya": {
+      "f": 8900
+    },
+    "potbhar": {
+      "f": 8900
+    },
+    "potcha": {
+      "f": 8900
+    },
+    "potche": {
+      "f": 8900
+    },
+    "potchi": {
+      "f": 8900
+    },
+    "potchya": {
+      "f": 8900
+    },
+    "pothun": {
+      "f": 8900
+    },
+    "potkade": {
+      "f": 8900
+    },
+    "potla": {
+      "f": 8900
+    },
+    "potna": {
+      "f": 8900
+    },
+    "pott": {
+      "f": 6300
+    },
+    "potvar": {
+      "f": 8900
+    },
+    "pradhan": {
+      "f": 9000
+    },
+    "pradhanat": {
+      "f": 8800
+    },
+    "pradhanatla": {
+      "f": 8800
+    },
+    "pradhanatle": {
+      "f": 8800
+    },
+    "pradhanatli": {
+      "f": 8800
+    },
+    "pradhanatlya": {
+      "f": 8800
+    },
+    "pradhanbhar": {
+      "f": 8800
+    },
+    "pradhancha": {
+      "f": 8800
+    },
+    "pradhanche": {
+      "f": 8800
+    },
+    "pradhanchi": {
+      "f": 8800
+    },
+    "pradhanchya": {
+      "f": 8800
+    },
+    "pradhanhun": {
+      "f": 8800
+    },
+    "pradhankade": {
+      "f": 8800
+    },
+    "pradhanla": {
+      "f": 8800
+    },
+    "pradhanna": {
+      "f": 8800
+    },
+    "pradhant": {
+      "f": 8800
+    },
+    "pradhanvar": {
+      "f": 8800
+    },
+    "praja": {
+      "f": 8900
+    },
+    "prajaat": {
+      "f": 8700
+    },
+    "prajaatla": {
+      "f": 8700
+    },
+    "prajaatle": {
+      "f": 8700
+    },
+    "prajaatli": {
+      "f": 8700
+    },
+    "prajaatlya": {
+      "f": 8700
+    },
+    "prajabhar": {
+      "f": 8700
+    },
+    "prajacha": {
+      "f": 8700
+    },
+    "prajache": {
+      "f": 8700
+    },
+    "prajachi": {
+      "f": 8700
+    },
+    "prajachya": {
+      "f": 8700
+    },
+    "prajahun": {
+      "f": 8700
+    },
+    "prajakade": {
+      "f": 8700
+    },
+    "prajala": {
+      "f": 8700
+    },
+    "prajana": {
+      "f": 8700
+    },
+    "prajat": {
+      "f": 8700
+    },
+    "prajavar": {
+      "f": 8700
+    },
+    "prakalpa": {
+      "f": 9000
+    },
+    "prakalpaat": {
+      "f": 8800
+    },
+    "prakalpaatla": {
+      "f": 8800
+    },
+    "prakalpaatle": {
+      "f": 8800
+    },
+    "prakalpaatli": {
+      "f": 8800
+    },
+    "prakalpabhar": {
+      "f": 8800
+    },
+    "prakalpacha": {
+      "f": 8800
+    },
+    "prakalpache": {
+      "f": 8800
+    },
+    "prakalpachi": {
+      "f": 8800
+    },
+    "prakalpachya": {
+      "f": 8800
+    },
+    "prakalpahun": {
+      "f": 8800
+    },
+    "prakalpakade": {
+      "f": 8800
+    },
+    "prakalpala": {
+      "f": 8800
+    },
+    "prakalpana": {
+      "f": 8800
+    },
+    "prakalpat": {
+      "f": 8800
+    },
+    "prakalpavar": {
+      "f": 8800
+    },
+    "pramanik": {
+      "f": 9100
+    },
+    "pramanikat": {
+      "f": 8900
+    },
+    "pramanikatla": {
+      "f": 8900
+    },
+    "pramanikatle": {
+      "f": 8900
+    },
+    "pramanikatli": {
+      "f": 8900
+    },
+    "pramanikbhar": {
+      "f": 8900
+    },
+    "pramanikcha": {
+      "f": 8900
+    },
+    "pramanikche": {
+      "f": 8900
+    },
+    "pramanikchi": {
+      "f": 8900
+    },
+    "pramanikchya": {
+      "f": 8900
+    },
+    "pramanikhun": {
+      "f": 8900
+    },
+    "pramanikkade": {
+      "f": 8900
+    },
+    "pramanikla": {
+      "f": 8900
+    },
+    "pramanikna": {
+      "f": 8900
+    },
+    "pramanikt": {
+      "f": 8900
+    },
+    "pramanikvar": {
+      "f": 8900
+    },
+    "prashna": {
+      "f": 7400
+    },
+    "prashnaat": {
+      "f": 9100
+    },
+    "prashnaatla": {
+      "f": 9100
+    },
+    "prashnaatle": {
+      "f": 9100
+    },
+    "prashnaatli": {
+      "f": 9100
+    },
+    "prashnaatlya": {
+      "f": 9100
+    },
+    "prashnabhar": {
+      "f": 9100
+    },
+    "prashnacha": {
+      "f": 9100
+    },
+    "prashnache": {
+      "f": 9100
+    },
+    "prashnachi": {
+      "f": 9100
+    },
+    "prashnachya": {
+      "f": 9100
+    },
+    "prashnahun": {
+      "f": 9100
+    },
+    "prashnakade": {
+      "f": 9100
+    },
+    "prashnala": {
+      "f": 9100
+    },
+    "prashnana": {
+      "f": 9100
+    },
+    "prashnat": {
+      "f": 9100
+    },
+    "prashnavar": {
+      "f": 9100
+    },
+    "prasiddhi": {
+      "f": 8900
+    },
+    "prasiddhiat": {
+      "f": 8700
+    },
+    "prasiddhicha": {
+      "f": 8700
+    },
+    "prasiddhiche": {
+      "f": 8700
+    },
+    "prasiddhichi": {
+      "f": 8700
+    },
+    "prasiddhihun": {
+      "f": 8700
+    },
+    "prasiddhila": {
+      "f": 8700
+    },
+    "prasiddhina": {
+      "f": 8700
+    },
+    "prasiddhit": {
+      "f": 8700
+    },
+    "prasiddhivar": {
+      "f": 8700
+    },
+    "prem": {
+      "f": 9400
+    },
+    "premacha": {
+      "f": 9000
+    },
+    "premache": {
+      "f": 9000
+    },
+    "premachi": {
+      "f": 9000
+    },
+    "premat": {
+      "f": 9200
+    },
+    "prematla": {
+      "f": 9200
+    },
+    "prematle": {
+      "f": 9200
+    },
+    "prematli": {
+      "f": 9200
+    },
+    "prematlya": {
+      "f": 9200
+    },
+    "prembhar": {
+      "f": 9200
+    },
+    "premcha": {
+      "f": 9200
+    },
+    "premche": {
+      "f": 9200
+    },
+    "premchi": {
+      "f": 9200
+    },
+    "premchya": {
+      "f": 9200
+    },
+    "premhun": {
+      "f": 9200
+    },
+    "premkade": {
+      "f": 9200
+    },
+    "premla": {
+      "f": 9200
+    },
+    "premna": {
+      "f": 9200
+    },
+    "premt": {
+      "f": 9200
+    },
+    "premvar": {
+      "f": 9200
+    },
+    "pudhe": {
+      "f": 9200
+    },
+    "pulpakharu": {
+      "f": 9000
+    },
+    "pulpakharuat": {
+      "f": 8800
+    },
+    "pulpakharula": {
+      "f": 8800
+    },
+    "pulpakharuna": {
+      "f": 8800
+    },
+    "pulpakharut": {
+      "f": 8800
+    },
+    "punha": {
+      "f": 7100
+    },
+    "punya": {
+      "f": 9100
+    },
+    "punyaat": {
+      "f": 8900
+    },
+    "punyaatla": {
+      "f": 8900
+    },
+    "punyaatle": {
+      "f": 8900
+    },
+    "punyaatli": {
+      "f": 8900
+    },
+    "punyaatlya": {
+      "f": 8900
+    },
+    "punyabhar": {
+      "f": 8900
+    },
+    "punyacha": {
+      "f": 8900
+    },
+    "punyache": {
+      "f": 8900
+    },
+    "punyachi": {
+      "f": 8900
+    },
+    "punyachya": {
+      "f": 8900
+    },
+    "punyahun": {
+      "f": 8900
+    },
+    "punyakade": {
+      "f": 8900
+    },
+    "punyala": {
+      "f": 8900
+    },
+    "punyana": {
+      "f": 8900
+    },
+    "punyat": {
+      "f": 8900
+    },
+    "punyavar": {
+      "f": 8900
+    },
+    "puranpoli": {
+      "f": 9100
+    },
+    "puraskar": {
+      "f": 9000
+    },
+    "puraskarat": {
+      "f": 8800
+    },
+    "puraskaratla": {
+      "f": 8800
+    },
+    "puraskaratle": {
+      "f": 8800
+    },
+    "puraskaratli": {
+      "f": 8800
+    },
+    "puraskarbhar": {
+      "f": 8800
+    },
+    "puraskarcha": {
+      "f": 8800
+    },
+    "puraskarche": {
+      "f": 8800
+    },
+    "puraskarchi": {
+      "f": 8800
+    },
+    "puraskarchya": {
+      "f": 8800
+    },
+    "puraskarhun": {
+      "f": 8800
+    },
+    "puraskarkade": {
+      "f": 8800
+    },
+    "puraskarla": {
+      "f": 8800
+    },
+    "puraskarna": {
+      "f": 8800
+    },
+    "puraskart": {
+      "f": 8800
+    },
+    "puraskarvar": {
+      "f": 8800
+    },
+    "pus": {
+      "f": 8700
+    },
+    "pusat": {
+      "f": 8600
+    },
+    "pusatana": {
+      "f": 8600
+    },
+    "pusaycha": {
+      "f": 8600
+    },
+    "pusayche": {
+      "f": 8600
+    },
+    "pusaychi": {
+      "f": 8600
+    },
+    "pusla": {
+      "f": 8600
+    },
+    "pusle": {
+      "f": 8600
+    },
+    "pusli": {
+      "f": 8600
+    },
+    "puslo": {
+      "f": 8600
+    },
+    "pusnar": {
+      "f": 8600
+    },
+    "pusne": {
+      "f": 8600
+    },
+    "pusta": {
+      "f": 8600
+    },
+    "pustak": {
+      "f": 7400
+    },
+    "pustakat": {
+      "f": 9000
+    },
+    "pustakatla": {
+      "f": 9000
+    },
+    "pustakatle": {
+      "f": 9000
+    },
+    "pustakatli": {
+      "f": 9000
+    },
+    "pustakatlya": {
+      "f": 9000
+    },
+    "pustakbhar": {
+      "f": 9000
+    },
+    "pustakcha": {
+      "f": 9000
+    },
+    "pustakche": {
+      "f": 9000
+    },
+    "pustakchi": {
+      "f": 9000
+    },
+    "pustakchya": {
+      "f": 9000
+    },
+    "pustakhun": {
+      "f": 9000
+    },
+    "pustakkade": {
+      "f": 9000
+    },
+    "pustakla": {
+      "f": 9000
+    },
+    "pustakna": {
+      "f": 9000
+    },
+    "pustakt": {
+      "f": 6500
+    },
+    "pustakvar": {
+      "f": 9000
+    },
+    "puste": {
+      "f": 8600
+    },
+    "pusto": {
+      "f": 8600
+    },
+    "pusun": {
+      "f": 8600
+    },
+    "pyala": {
+      "f": 9100
+    },
+    "pyale": {
+      "f": 9100
+    },
+    "pyali": {
+      "f": 9100
+    }
+  }
+}

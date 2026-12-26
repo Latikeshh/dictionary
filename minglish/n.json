@@ -1,0 +1,1210 @@
+{
+  "version": 1.1,
+  "letter": "n",
+  "count": 401,
+  "words": {
+    "na": {
+      "f": 9600
+    },
+    "naach": {
+      "f": 7000
+    },
+    "naachave": {
+      "f": 6400
+    },
+    "naachaycha": {
+      "f": 6280
+    },
+    "naachayche": {
+      "f": 6300
+    },
+    "naachaychi": {
+      "f": 6300
+    },
+    "naachil": {
+      "f": 6250
+    },
+    "naachla": {
+      "f": 6300
+    },
+    "naachle": {
+      "f": 6320
+    },
+    "naachli": {
+      "f": 6320
+    },
+    "naachlo": {
+      "f": 6350
+    },
+    "naachlya": {
+      "f": 6400
+    },
+    "naachnar": {
+      "f": 6300
+    },
+    "naachrat": {
+      "f": 6200
+    },
+    "naachratana": {
+      "f": 6350
+    },
+    "naachta": {
+      "f": 6320
+    },
+    "naachtat": {
+      "f": 6350
+    },
+    "naachte": {
+      "f": 6300
+    },
+    "naachto": {
+      "f": 6300
+    },
+    "naachu": {
+      "f": 6300
+    },
+    "naachun": {
+      "f": 6400
+    },
+    "naachuy": {
+      "f": 6320
+    },
+    "naak": {
+      "f": 9100
+    },
+    "naakat": {
+      "f": 8900
+    },
+    "naakatla": {
+      "f": 8900
+    },
+    "naakatle": {
+      "f": 8900
+    },
+    "naakatli": {
+      "f": 8900
+    },
+    "naakatlya": {
+      "f": 8900
+    },
+    "naakbhar": {
+      "f": 8900
+    },
+    "naakcha": {
+      "f": 8900
+    },
+    "naakche": {
+      "f": 8900
+    },
+    "naakchi": {
+      "f": 8900
+    },
+    "naakchya": {
+      "f": 8900
+    },
+    "naakhun": {
+      "f": 8900
+    },
+    "naakkade": {
+      "f": 8900
+    },
+    "naakla": {
+      "f": 8900
+    },
+    "naakna": {
+      "f": 8900
+    },
+    "naakt": {
+      "f": 8900
+    },
+    "naakvar": {
+      "f": 8900
+    },
+    "naatak": {
+      "f": 9000
+    },
+    "naatakat": {
+      "f": 8800
+    },
+    "naatakatla": {
+      "f": 8800
+    },
+    "naatakatle": {
+      "f": 8800
+    },
+    "naatakatli": {
+      "f": 8800
+    },
+    "naatakatlya": {
+      "f": 8800
+    },
+    "naatakbhar": {
+      "f": 8800
+    },
+    "naatakcha": {
+      "f": 8800
+    },
+    "naatakche": {
+      "f": 8800
+    },
+    "naatakchi": {
+      "f": 8800
+    },
+    "naatakchya": {
+      "f": 8800
+    },
+    "naatakhun": {
+      "f": 8800
+    },
+    "naatakkade": {
+      "f": 8800
+    },
+    "naatakla": {
+      "f": 8800
+    },
+    "naatakna": {
+      "f": 8800
+    },
+    "naatakt": {
+      "f": 8800
+    },
+    "naatakvar": {
+      "f": 8800
+    },
+    "naau": {
+      "f": 9200
+    },
+    "nach": {
+      "f": 9000
+    },
+    "nachat": {
+      "f": 8900
+    },
+    "nachatana": {
+      "f": 8900
+    },
+    "nachav": {
+      "f": 8700
+    },
+    "nachavat": {
+      "f": 8600
+    },
+    "nachavatana": {
+      "f": 8600
+    },
+    "nachavaycha": {
+      "f": 8600
+    },
+    "nachavayche": {
+      "f": 8600
+    },
+    "nachavaychi": {
+      "f": 8600
+    },
+    "nachavla": {
+      "f": 8600
+    },
+    "nachavle": {
+      "f": 8600
+    },
+    "nachavli": {
+      "f": 8600
+    },
+    "nachavlo": {
+      "f": 8600
+    },
+    "nachavnar": {
+      "f": 8600
+    },
+    "nachavne": {
+      "f": 8600
+    },
+    "nachavta": {
+      "f": 8600
+    },
+    "nachavte": {
+      "f": 8600
+    },
+    "nachavto": {
+      "f": 8600
+    },
+    "nachavun": {
+      "f": 8600
+    },
+    "nachaycha": {
+      "f": 8900
+    },
+    "nachayche": {
+      "f": 8900
+    },
+    "nachaychi": {
+      "f": 8900
+    },
+    "nachla": {
+      "f": 8900
+    },
+    "nachle": {
+      "f": 8900
+    },
+    "nachli": {
+      "f": 8900
+    },
+    "nachlo": {
+      "f": 8900
+    },
+    "nachnar": {
+      "f": 8900
+    },
+    "nachne": {
+      "f": 8900
+    },
+    "nachta": {
+      "f": 8900
+    },
+    "nachte": {
+      "f": 8900
+    },
+    "nachto": {
+      "f": 8900
+    },
+    "nachun": {
+      "f": 8900
+    },
+    "nadi": {
+      "f": 7200
+    },
+    "nadiat": {
+      "f": 8900
+    },
+    "nadiatla": {
+      "f": 8900
+    },
+    "nadiatle": {
+      "f": 8900
+    },
+    "nadiatli": {
+      "f": 8900
+    },
+    "nadiatlya": {
+      "f": 8900
+    },
+    "nadibhar": {
+      "f": 8900
+    },
+    "nadicha": {
+      "f": 8900
+    },
+    "nadiche": {
+      "f": 8900
+    },
+    "nadichi": {
+      "f": 8900
+    },
+    "nadichya": {
+      "f": 8900
+    },
+    "nadihun": {
+      "f": 8900
+    },
+    "nadikade": {
+      "f": 8900
+    },
+    "nadila": {
+      "f": 8900
+    },
+    "nadina": {
+      "f": 8900
+    },
+    "nadit": {
+      "f": 6300
+    },
+    "nadivar": {
+      "f": 8900
+    },
+    "nagar": {
+      "f": 9000
+    },
+    "nagarat": {
+      "f": 8800
+    },
+    "nagaratla": {
+      "f": 8800
+    },
+    "nagaratle": {
+      "f": 8800
+    },
+    "nagaratli": {
+      "f": 8800
+    },
+    "nagaratlya": {
+      "f": 8800
+    },
+    "nagarbhar": {
+      "f": 8800
+    },
+    "nagarcha": {
+      "f": 8800
+    },
+    "nagarche": {
+      "f": 8800
+    },
+    "nagarchi": {
+      "f": 8800
+    },
+    "nagarchya": {
+      "f": 8800
+    },
+    "nagarhun": {
+      "f": 8800
+    },
+    "nagarkade": {
+      "f": 8800
+    },
+    "nagarla": {
+      "f": 8800
+    },
+    "nagarna": {
+      "f": 8800
+    },
+    "nagart": {
+      "f": 8800
+    },
+    "nagarvar": {
+      "f": 8800
+    },
+    "nahi": {
+      "f": 9500
+    },
+    "nahin": {
+      "f": 9600
+    },
+    "nakha": {
+      "f": 8900
+    },
+    "nakhaat": {
+      "f": 8700
+    },
+    "nakhaatla": {
+      "f": 8700
+    },
+    "nakhaatle": {
+      "f": 8700
+    },
+    "nakhaatli": {
+      "f": 8700
+    },
+    "nakhaatlya": {
+      "f": 8700
+    },
+    "nakhabhar": {
+      "f": 8700
+    },
+    "nakhacha": {
+      "f": 8700
+    },
+    "nakhache": {
+      "f": 8700
+    },
+    "nakhachi": {
+      "f": 8700
+    },
+    "nakhachya": {
+      "f": 8700
+    },
+    "nakhahun": {
+      "f": 8700
+    },
+    "nakhakade": {
+      "f": 8700
+    },
+    "nakhala": {
+      "f": 8700
+    },
+    "nakhana": {
+      "f": 8700
+    },
+    "nakhat": {
+      "f": 8700
+    },
+    "nakhavar": {
+      "f": 8700
+    },
+    "nakki": {
+      "f": 9300
+    },
+    "nako": {
+      "f": 9300
+    },
+    "namaskar": {
+      "f": 9400
+    },
+    "namaste": {
+      "f": 9300
+    },
+    "nantar": {
+      "f": 7500
+    },
+    "narak": {
+      "f": 8900
+    },
+    "narakat": {
+      "f": 8700
+    },
+    "narakatla": {
+      "f": 8700
+    },
+    "narakatle": {
+      "f": 8700
+    },
+    "narakatli": {
+      "f": 8700
+    },
+    "narakatlya": {
+      "f": 8700
+    },
+    "narakbhar": {
+      "f": 8700
+    },
+    "narakcha": {
+      "f": 8700
+    },
+    "narakche": {
+      "f": 8700
+    },
+    "narakchi": {
+      "f": 8700
+    },
+    "narakchya": {
+      "f": 8700
+    },
+    "narakhun": {
+      "f": 8700
+    },
+    "narakkade": {
+      "f": 8700
+    },
+    "narakla": {
+      "f": 8700
+    },
+    "narakna": {
+      "f": 8700
+    },
+    "narakt": {
+      "f": 8700
+    },
+    "narakvar": {
+      "f": 8700
+    },
+    "nartak": {
+      "f": 8900
+    },
+    "nartakat": {
+      "f": 8700
+    },
+    "nartakatla": {
+      "f": 8700
+    },
+    "nartakatle": {
+      "f": 8700
+    },
+    "nartakatli": {
+      "f": 8700
+    },
+    "nartakatlya": {
+      "f": 8700
+    },
+    "nartakbhar": {
+      "f": 8700
+    },
+    "nartakcha": {
+      "f": 8700
+    },
+    "nartakche": {
+      "f": 8700
+    },
+    "nartakchi": {
+      "f": 8700
+    },
+    "nartakchya": {
+      "f": 8700
+    },
+    "nartakhun": {
+      "f": 8700
+    },
+    "nartakkade": {
+      "f": 8700
+    },
+    "nartakla": {
+      "f": 8700
+    },
+    "nartakna": {
+      "f": 8700
+    },
+    "nartakt": {
+      "f": 8700
+    },
+    "nartakvar": {
+      "f": 8700
+    },
+    "natya": {
+      "f": 9000
+    },
+    "natyaat": {
+      "f": 8800
+    },
+    "natyaatla": {
+      "f": 8800
+    },
+    "natyaatle": {
+      "f": 8800
+    },
+    "natyaatli": {
+      "f": 8800
+    },
+    "natyaatlya": {
+      "f": 8800
+    },
+    "natyabhar": {
+      "f": 8800
+    },
+    "natyacha": {
+      "f": 8800
+    },
+    "natyache": {
+      "f": 8800
+    },
+    "natyachi": {
+      "f": 8800
+    },
+    "natyachya": {
+      "f": 8800
+    },
+    "natyahun": {
+      "f": 8800
+    },
+    "natyakade": {
+      "f": 8800
+    },
+    "natyala": {
+      "f": 8800
+    },
+    "natyana": {
+      "f": 8800
+    },
+    "natyat": {
+      "f": 8800
+    },
+    "natyavar": {
+      "f": 8800
+    },
+    "nava": {
+      "f": 9300
+    },
+    "nave": {
+      "f": 9300
+    },
+    "navi": {
+      "f": 9300
+    },
+    "navra": {
+      "f": 7200
+    },
+    "navrat": {
+      "f": 6300
+    },
+    "neta": {
+      "f": 9100
+    },
+    "netaat": {
+      "f": 8900
+    },
+    "netaatla": {
+      "f": 8900
+    },
+    "netaatle": {
+      "f": 8900
+    },
+    "netaatli": {
+      "f": 8900
+    },
+    "netaatlya": {
+      "f": 8900
+    },
+    "netabhar": {
+      "f": 8900
+    },
+    "netacha": {
+      "f": 8900
+    },
+    "netache": {
+      "f": 8900
+    },
+    "netachi": {
+      "f": 8900
+    },
+    "netachya": {
+      "f": 8900
+    },
+    "netahun": {
+      "f": 8900
+    },
+    "netakade": {
+      "f": 8900
+    },
+    "netala": {
+      "f": 8900
+    },
+    "netana": {
+      "f": 8900
+    },
+    "netat": {
+      "f": 8900
+    },
+    "netavar": {
+      "f": 8900
+    },
+    "nila": {
+      "f": 9000
+    },
+    "niraasha": {
+      "f": 8900
+    },
+    "niraashaat": {
+      "f": 8700
+    },
+    "niraashaatla": {
+      "f": 8700
+    },
+    "niraashaatle": {
+      "f": 8700
+    },
+    "niraashaatli": {
+      "f": 8700
+    },
+    "niraashabhar": {
+      "f": 8700
+    },
+    "niraashacha": {
+      "f": 8700
+    },
+    "niraashache": {
+      "f": 8700
+    },
+    "niraashachi": {
+      "f": 8700
+    },
+    "niraashachya": {
+      "f": 8700
+    },
+    "niraashahun": {
+      "f": 8700
+    },
+    "niraashakade": {
+      "f": 8700
+    },
+    "niraashala": {
+      "f": 8700
+    },
+    "niraashana": {
+      "f": 8700
+    },
+    "niraashat": {
+      "f": 8700
+    },
+    "niraashavar": {
+      "f": 8700
+    },
+    "nirdhar": {
+      "f": 8800
+    },
+    "nirdharat": {
+      "f": 8700
+    },
+    "nirdharatana": {
+      "f": 8700
+    },
+    "nirdharaycha": {
+      "f": 8700
+    },
+    "nirdharayche": {
+      "f": 8700
+    },
+    "nirdharaychi": {
+      "f": 8700
+    },
+    "nirdharla": {
+      "f": 8700
+    },
+    "nirdharle": {
+      "f": 8700
+    },
+    "nirdharli": {
+      "f": 8700
+    },
+    "nirdharlo": {
+      "f": 8700
+    },
+    "nirdharnar": {
+      "f": 8700
+    },
+    "nirdharne": {
+      "f": 8700
+    },
+    "nirdharta": {
+      "f": 8700
+    },
+    "nirdharte": {
+      "f": 8700
+    },
+    "nirdharto": {
+      "f": 8700
+    },
+    "nirdharun": {
+      "f": 8700
+    },
+    "nirmal": {
+      "f": 9000
+    },
+    "nirmalat": {
+      "f": 8800
+    },
+    "nirmalatla": {
+      "f": 8800
+    },
+    "nirmalatle": {
+      "f": 8800
+    },
+    "nirmalatli": {
+      "f": 8800
+    },
+    "nirmalatlya": {
+      "f": 8800
+    },
+    "nirmalbhar": {
+      "f": 8800
+    },
+    "nirmalcha": {
+      "f": 8800
+    },
+    "nirmalche": {
+      "f": 8800
+    },
+    "nirmalchi": {
+      "f": 8800
+    },
+    "nirmalchya": {
+      "f": 8800
+    },
+    "nirmalhun": {
+      "f": 8800
+    },
+    "nirmalkade": {
+      "f": 8800
+    },
+    "nirmalla": {
+      "f": 8800
+    },
+    "nirmalna": {
+      "f": 8800
+    },
+    "nirmalt": {
+      "f": 8800
+    },
+    "nirmalvar": {
+      "f": 8800
+    },
+    "nivar": {
+      "f": 8600
+    },
+    "nivarat": {
+      "f": 8500
+    },
+    "nivaratana": {
+      "f": 8500
+    },
+    "nivaraycha": {
+      "f": 8500
+    },
+    "nivarayche": {
+      "f": 8500
+    },
+    "nivaraychi": {
+      "f": 8500
+    },
+    "nivarla": {
+      "f": 8500
+    },
+    "nivarle": {
+      "f": 8500
+    },
+    "nivarli": {
+      "f": 8500
+    },
+    "nivarlo": {
+      "f": 8500
+    },
+    "nivarnar": {
+      "f": 8500
+    },
+    "nivarne": {
+      "f": 8500
+    },
+    "nivarta": {
+      "f": 8500
+    },
+    "nivarte": {
+      "f": 8500
+    },
+    "nivarto": {
+      "f": 8500
+    },
+    "nivarun": {
+      "f": 8500
+    },
+    "niyam": {
+      "f": 9100
+    },
+    "niyamat": {
+      "f": 8900
+    },
+    "niyamatla": {
+      "f": 8900
+    },
+    "niyamatle": {
+      "f": 8900
+    },
+    "niyamatli": {
+      "f": 8900
+    },
+    "niyamatlya": {
+      "f": 8900
+    },
+    "niyambhar": {
+      "f": 8900
+    },
+    "niyamcha": {
+      "f": 8900
+    },
+    "niyamche": {
+      "f": 8900
+    },
+    "niyamchi": {
+      "f": 8900
+    },
+    "niyamchya": {
+      "f": 8900
+    },
+    "niyamhun": {
+      "f": 8900
+    },
+    "niyamkade": {
+      "f": 8900
+    },
+    "niyamla": {
+      "f": 8900
+    },
+    "niyamna": {
+      "f": 8900
+    },
+    "niyamt": {
+      "f": 8900
+    },
+    "niyamvar": {
+      "f": 8900
+    },
+    "nokar": {
+      "f": 9000
+    },
+    "nokarat": {
+      "f": 8800
+    },
+    "nokaratla": {
+      "f": 8800
+    },
+    "nokaratle": {
+      "f": 8800
+    },
+    "nokaratli": {
+      "f": 8800
+    },
+    "nokaratlya": {
+      "f": 8800
+    },
+    "nokarbhar": {
+      "f": 8800
+    },
+    "nokarcha": {
+      "f": 8800
+    },
+    "nokarche": {
+      "f": 8800
+    },
+    "nokarchi": {
+      "f": 8800
+    },
+    "nokarchya": {
+      "f": 8800
+    },
+    "nokarhun": {
+      "f": 8800
+    },
+    "nokarkade": {
+      "f": 8800
+    },
+    "nokarla": {
+      "f": 8800
+    },
+    "nokarna": {
+      "f": 8800
+    },
+    "nokart": {
+      "f": 8800
+    },
+    "nokarvar": {
+      "f": 8800
+    },
+    "nond": {
+      "f": 9000
+    },
+    "nrutya": {
+      "f": 8900
+    },
+    "nrutyaat": {
+      "f": 8700
+    },
+    "nrutyaatla": {
+      "f": 8700
+    },
+    "nrutyaatle": {
+      "f": 8700
+    },
+    "nrutyaatli": {
+      "f": 8700
+    },
+    "nrutyaatlya": {
+      "f": 8700
+    },
+    "nrutyabhar": {
+      "f": 8700
+    },
+    "nrutyacha": {
+      "f": 8700
+    },
+    "nrutyache": {
+      "f": 8700
+    },
+    "nrutyachi": {
+      "f": 8700
+    },
+    "nrutyachya": {
+      "f": 8700
+    },
+    "nrutyahun": {
+      "f": 8700
+    },
+    "nrutyakade": {
+      "f": 8700
+    },
+    "nrutyala": {
+      "f": 8700
+    },
+    "nrutyana": {
+      "f": 8700
+    },
+    "nrutyat": {
+      "f": 8700
+    },
+    "nrutyavar": {
+      "f": 8700
+    },
+    "nyan": {
+      "f": 9000
+    },
+    "nyanat": {
+      "f": 8900
+    },
+    "nyanatana": {
+      "f": 8900
+    },
+    "nyanatla": {
+      "f": 8900
+    },
+    "nyanatle": {
+      "f": 8900
+    },
+    "nyanatli": {
+      "f": 8900
+    },
+    "nyanatlya": {
+      "f": 8900
+    },
+    "nyanaycha": {
+      "f": 8900
+    },
+    "nyanayche": {
+      "f": 8900
+    },
+    "nyanaychi": {
+      "f": 8900
+    },
+    "nyanbhar": {
+      "f": 8900
+    },
+    "nyancha": {
+      "f": 8900
+    },
+    "nyanche": {
+      "f": 8900
+    },
+    "nyanchi": {
+      "f": 8900
+    },
+    "nyanchya": {
+      "f": 8900
+    },
+    "nyanhun": {
+      "f": 8900
+    },
+    "nyankade": {
+      "f": 8900
+    },
+    "nyanla": {
+      "f": 8900
+    },
+    "nyanle": {
+      "f": 8900
+    },
+    "nyanli": {
+      "f": 8900
+    },
+    "nyanlo": {
+      "f": 8900
+    },
+    "nyanna": {
+      "f": 8900
+    },
+    "nyannar": {
+      "f": 8900
+    },
+    "nyanne": {
+      "f": 8900
+    },
+    "nyant": {
+      "f": 8900
+    },
+    "nyanta": {
+      "f": 8900
+    },
+    "nyante": {
+      "f": 8900
+    },
+    "nyanto": {
+      "f": 8900
+    },
+    "nyanun": {
+      "f": 8900
+    },
+    "nyanvar": {
+      "f": 8900
+    },
+    "nyay": {
+      "f": 9100
+    },
+    "nyayalay": {
+      "f": 9100
+    },
+    "nyayalayat": {
+      "f": 8900
+    },
+    "nyayalayatla": {
+      "f": 8900
+    },
+    "nyayalayatle": {
+      "f": 8900
+    },
+    "nyayalayatli": {
+      "f": 8900
+    },
+    "nyayalaybhar": {
+      "f": 8900
+    },
+    "nyayalaycha": {
+      "f": 8900
+    },
+    "nyayalayche": {
+      "f": 8900
+    },
+    "nyayalaychi": {
+      "f": 8900
+    },
+    "nyayalaychya": {
+      "f": 8900
+    },
+    "nyayalayhun": {
+      "f": 8900
+    },
+    "nyayalaykade": {
+      "f": 8900
+    },
+    "nyayalayla": {
+      "f": 8900
+    },
+    "nyayalayna": {
+      "f": 8900
+    },
+    "nyayalayt": {
+      "f": 8900
+    },
+    "nyayalayvar": {
+      "f": 8900
+    },
+    "nyayat": {
+      "f": 8900
+    },
+    "nyayatla": {
+      "f": 8900
+    },
+    "nyayatle": {
+      "f": 8900
+    },
+    "nyayatli": {
+      "f": 8900
+    },
+    "nyayatlya": {
+      "f": 8900
+    },
+    "nyaybhar": {
+      "f": 8900
+    },
+    "nyaycha": {
+      "f": 8900
+    },
+    "nyayche": {
+      "f": 8900
+    },
+    "nyaychi": {
+      "f": 8900
+    },
+    "nyaychya": {
+      "f": 8900
+    },
+    "nyayhun": {
+      "f": 8900
+    },
+    "nyaykade": {
+      "f": 8900
+    },
+    "nyayla": {
+      "f": 8900
+    },
+    "nyayna": {
+      "f": 8900
+    },
+    "nyayt": {
+      "f": 8900
+    },
+    "nyayvar": {
+      "f": 8900
+    }
+  }
+}

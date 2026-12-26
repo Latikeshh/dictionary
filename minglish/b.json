@@ -1,0 +1,2146 @@
+{
+  "version": 1.1,
+  "letter": "b",
+  "count": 713,
+  "words": {
+    "baatmya": {
+      "f": 9200
+    },
+    "baatmyaat": {
+      "f": 9000
+    },
+    "baatmyaatla": {
+      "f": 9000
+    },
+    "baatmyaatle": {
+      "f": 9000
+    },
+    "baatmyaatli": {
+      "f": 9000
+    },
+    "baatmyaatlya": {
+      "f": 9000
+    },
+    "baatmyabhar": {
+      "f": 9000
+    },
+    "baatmyacha": {
+      "f": 9000
+    },
+    "baatmyache": {
+      "f": 9000
+    },
+    "baatmyachi": {
+      "f": 9000
+    },
+    "baatmyachya": {
+      "f": 9000
+    },
+    "baatmyahun": {
+      "f": 9000
+    },
+    "baatmyakade": {
+      "f": 9000
+    },
+    "baatmyala": {
+      "f": 9000
+    },
+    "baatmyana": {
+      "f": 9000
+    },
+    "baatmyat": {
+      "f": 9000
+    },
+    "baatmyavar": {
+      "f": 9000
+    },
+    "baba": {
+      "f": 9500
+    },
+    "babaat": {
+      "f": 9400
+    },
+    "babaatla": {
+      "f": 9400
+    },
+    "babaatle": {
+      "f": 9400
+    },
+    "babaatli": {
+      "f": 9400
+    },
+    "babaatlya": {
+      "f": 9400
+    },
+    "bababhar": {
+      "f": 9400
+    },
+    "babacha": {
+      "f": 9400
+    },
+    "babache": {
+      "f": 9400
+    },
+    "babachi": {
+      "f": 9400
+    },
+    "babachya": {
+      "f": 9400
+    },
+    "babahun": {
+      "f": 9400
+    },
+    "babakade": {
+      "f": 9400
+    },
+    "babala": {
+      "f": 9400
+    },
+    "babana": {
+      "f": 9400
+    },
+    "babat": {
+      "f": 9400
+    },
+    "babavar": {
+      "f": 9400
+    },
+    "badal": {
+      "f": 8900
+    },
+    "badalat": {
+      "f": 8800
+    },
+    "badalatana": {
+      "f": 8800
+    },
+    "badalaycha": {
+      "f": 8800
+    },
+    "badalayche": {
+      "f": 8800
+    },
+    "badalaychi": {
+      "f": 8800
+    },
+    "badalla": {
+      "f": 8800
+    },
+    "badalle": {
+      "f": 8800
+    },
+    "badalli": {
+      "f": 8800
+    },
+    "badallo": {
+      "f": 8800
+    },
+    "badalnar": {
+      "f": 8800
+    },
+    "badalne": {
+      "f": 8800
+    },
+    "badalta": {
+      "f": 8800
+    },
+    "badalte": {
+      "f": 8800
+    },
+    "badalto": {
+      "f": 8800
+    },
+    "badalun": {
+      "f": 8800
+    },
+    "badam": {
+      "f": 9100
+    },
+    "badamat": {
+      "f": 8900
+    },
+    "badamatla": {
+      "f": 8900
+    },
+    "badamatle": {
+      "f": 8900
+    },
+    "badamatli": {
+      "f": 8900
+    },
+    "badamatlya": {
+      "f": 8900
+    },
+    "badambhar": {
+      "f": 8900
+    },
+    "badamcha": {
+      "f": 8900
+    },
+    "badamche": {
+      "f": 8900
+    },
+    "badamchi": {
+      "f": 8900
+    },
+    "badamchya": {
+      "f": 8900
+    },
+    "badamhun": {
+      "f": 8900
+    },
+    "badamkade": {
+      "f": 8900
+    },
+    "badamla": {
+      "f": 8900
+    },
+    "badamna": {
+      "f": 8900
+    },
+    "badamt": {
+      "f": 8900
+    },
+    "badamvar": {
+      "f": 8900
+    },
+    "bagh": {
+      "f": 9300
+    },
+    "baghat": {
+      "f": 9200
+    },
+    "baghatana": {
+      "f": 9200
+    },
+    "baghave": {
+      "f": 7200
+    },
+    "baghaycha": {
+      "f": 7080
+    },
+    "baghayche": {
+      "f": 7100
+    },
+    "baghaychi": {
+      "f": 7100
+    },
+    "baghil": {
+      "f": 7050
+    },
+    "baghitla": {
+      "f": 9300
+    },
+    "baghitle": {
+      "f": 9300
+    },
+    "baghitli": {
+      "f": 9300
+    },
+    "baghitlo": {
+      "f": 9200
+    },
+    "baghla": {
+      "f": 7100
+    },
+    "baghle": {
+      "f": 7120
+    },
+    "baghli": {
+      "f": 7120
+    },
+    "baghlo": {
+      "f": 7150
+    },
+    "baghlya": {
+      "f": 7200
+    },
+    "baghnar": {
+      "f": 7100
+    },
+    "baghne": {
+      "f": 9200
+    },
+    "baghrat": {
+      "f": 7000
+    },
+    "baghratana": {
+      "f": 7150
+    },
+    "baghta": {
+      "f": 7120
+    },
+    "baghtat": {
+      "f": 7150
+    },
+    "baghte": {
+      "f": 7100
+    },
+    "baghto": {
+      "f": 7100
+    },
+    "baghu": {
+      "f": 7100
+    },
+    "baghun": {
+      "f": 7200
+    },
+    "baghuy": {
+      "f": 7120
+    },
+    "baher": {
+      "f": 7300
+    },
+    "bahin": {
+      "f": 9400
+    },
+    "bahinat": {
+      "f": 9200
+    },
+    "bahinatla": {
+      "f": 9200
+    },
+    "bahinatle": {
+      "f": 9200
+    },
+    "bahinatli": {
+      "f": 9200
+    },
+    "bahinatlya": {
+      "f": 9200
+    },
+    "bahinbhar": {
+      "f": 9200
+    },
+    "bahincha": {
+      "f": 9200
+    },
+    "bahinche": {
+      "f": 9200
+    },
+    "bahinchi": {
+      "f": 9200
+    },
+    "bahinchya": {
+      "f": 9200
+    },
+    "bahinhun": {
+      "f": 9200
+    },
+    "bahinkade": {
+      "f": 9200
+    },
+    "bahinla": {
+      "f": 9200
+    },
+    "bahinna": {
+      "f": 9200
+    },
+    "bahint": {
+      "f": 9200
+    },
+    "bahinvar": {
+      "f": 9200
+    },
+    "baiko": {
+      "f": 7300
+    },
+    "baikot": {
+      "f": 6400
+    },
+    "bajar": {
+      "f": 9200
+    },
+    "bajarat": {
+      "f": 9000
+    },
+    "bajaratla": {
+      "f": 9000
+    },
+    "bajaratle": {
+      "f": 9000
+    },
+    "bajaratli": {
+      "f": 9000
+    },
+    "bajaratlya": {
+      "f": 9000
+    },
+    "bajarbhar": {
+      "f": 9000
+    },
+    "bajarcha": {
+      "f": 9000
+    },
+    "bajarche": {
+      "f": 9000
+    },
+    "bajarchi": {
+      "f": 9000
+    },
+    "bajarchya": {
+      "f": 9000
+    },
+    "bajarhun": {
+      "f": 9000
+    },
+    "bajarkade": {
+      "f": 9000
+    },
+    "bajarla": {
+      "f": 9000
+    },
+    "bajarna": {
+      "f": 9000
+    },
+    "bajart": {
+      "f": 9000
+    },
+    "bajarvar": {
+      "f": 9000
+    },
+    "bakri": {
+      "f": 9000
+    },
+    "balwan": {
+      "f": 9000
+    },
+    "balwanat": {
+      "f": 8800
+    },
+    "balwanatla": {
+      "f": 8800
+    },
+    "balwanatle": {
+      "f": 8800
+    },
+    "balwanatli": {
+      "f": 8800
+    },
+    "balwanatlya": {
+      "f": 8800
+    },
+    "balwanbhar": {
+      "f": 8800
+    },
+    "balwancha": {
+      "f": 8800
+    },
+    "balwanche": {
+      "f": 8800
+    },
+    "balwanchi": {
+      "f": 8800
+    },
+    "balwanchya": {
+      "f": 8800
+    },
+    "balwanhun": {
+      "f": 8800
+    },
+    "balwankade": {
+      "f": 8800
+    },
+    "balwanla": {
+      "f": 8800
+    },
+    "balwanna": {
+      "f": 8800
+    },
+    "balwant": {
+      "f": 8800
+    },
+    "balwanvar": {
+      "f": 8800
+    },
+    "band": {
+      "f": 9300
+    },
+    "bandat": {
+      "f": 9200
+    },
+    "bandatana": {
+      "f": 9200
+    },
+    "bandaycha": {
+      "f": 9200
+    },
+    "bandayche": {
+      "f": 9200
+    },
+    "bandaychi": {
+      "f": 9200
+    },
+    "bandla": {
+      "f": 9200
+    },
+    "bandle": {
+      "f": 9200
+    },
+    "bandli": {
+      "f": 9200
+    },
+    "bandlo": {
+      "f": 9200
+    },
+    "bandnar": {
+      "f": 9200
+    },
+    "bandne": {
+      "f": 9200
+    },
+    "bandta": {
+      "f": 9200
+    },
+    "bandte": {
+      "f": 9200
+    },
+    "bandto": {
+      "f": 9200
+    },
+    "bandun": {
+      "f": 9200
+    },
+    "bara": {
+      "f": 9300
+    },
+    "bare": {
+      "f": 9300
+    },
+    "barobar": {
+      "f": 7400
+    },
+    "barobhar": {
+      "f": 9200
+    },
+    "bas": {
+      "f": 7200
+    },
+    "basat": {
+      "f": 9000
+    },
+    "basatana": {
+      "f": 9000
+    },
+    "basave": {
+      "f": 6600
+    },
+    "basaycha": {
+      "f": 6480
+    },
+    "basayche": {
+      "f": 6500
+    },
+    "basaychi": {
+      "f": 6500
+    },
+    "basil": {
+      "f": 6450
+    },
+    "basla": {
+      "f": 6500
+    },
+    "basle": {
+      "f": 6520
+    },
+    "basli": {
+      "f": 6520
+    },
+    "baslo": {
+      "f": 6550
+    },
+    "baslya": {
+      "f": 6600
+    },
+    "basnar": {
+      "f": 6500
+    },
+    "basne": {
+      "f": 9000
+    },
+    "basrat": {
+      "f": 6400
+    },
+    "basratana": {
+      "f": 6550
+    },
+    "basta": {
+      "f": 6520
+    },
+    "bastat": {
+      "f": 6550
+    },
+    "baste": {
+      "f": 6500
+    },
+    "basto": {
+      "f": 6500
+    },
+    "basu": {
+      "f": 6500
+    },
+    "basun": {
+      "f": 6600
+    },
+    "basuy": {
+      "f": 6520
+    },
+    "batata": {
+      "f": 9200
+    },
+    "batataat": {
+      "f": 9000
+    },
+    "batataatla": {
+      "f": 9000
+    },
+    "batataatle": {
+      "f": 9000
+    },
+    "batataatli": {
+      "f": 9000
+    },
+    "batataatlya": {
+      "f": 9000
+    },
+    "batatabhar": {
+      "f": 9000
+    },
+    "batatacha": {
+      "f": 9000
+    },
+    "batatache": {
+      "f": 9000
+    },
+    "batatachi": {
+      "f": 9000
+    },
+    "batatachya": {
+      "f": 9000
+    },
+    "batatahun": {
+      "f": 9000
+    },
+    "batatakade": {
+      "f": 9000
+    },
+    "batatala": {
+      "f": 9000
+    },
+    "batatana": {
+      "f": 9000
+    },
+    "batatat": {
+      "f": 9000
+    },
+    "batatavar": {
+      "f": 9000
+    },
+    "baug": {
+      "f": 7100
+    },
+    "baugat": {
+      "f": 8800
+    },
+    "baugatla": {
+      "f": 8800
+    },
+    "baugatle": {
+      "f": 8800
+    },
+    "baugatli": {
+      "f": 8800
+    },
+    "baugatlya": {
+      "f": 8800
+    },
+    "baugbhar": {
+      "f": 8800
+    },
+    "baugcha": {
+      "f": 8800
+    },
+    "baugche": {
+      "f": 8800
+    },
+    "baugchi": {
+      "f": 8800
+    },
+    "baugchya": {
+      "f": 8800
+    },
+    "baughun": {
+      "f": 8800
+    },
+    "baugkade": {
+      "f": 8800
+    },
+    "baugla": {
+      "f": 8800
+    },
+    "baugna": {
+      "f": 8800
+    },
+    "baugt": {
+      "f": 6200
+    },
+    "baugvar": {
+      "f": 8800
+    },
+    "bgh": {
+      "f": 9250
+    },
+    "bghave": {
+      "f": 7150
+    },
+    "bghaycha": {
+      "f": 7030
+    },
+    "bghayche": {
+      "f": 7050
+    },
+    "bghaychi": {
+      "f": 7050
+    },
+    "bghil": {
+      "f": 7000
+    },
+    "bghla": {
+      "f": 7050
+    },
+    "bghle": {
+      "f": 7070
+    },
+    "bghli": {
+      "f": 7070
+    },
+    "bghlo": {
+      "f": 7100
+    },
+    "bghlya": {
+      "f": 7150
+    },
+    "bghnar": {
+      "f": 7050
+    },
+    "bghrat": {
+      "f": 6950
+    },
+    "bghratana": {
+      "f": 7100
+    },
+    "bghta": {
+      "f": 7070
+    },
+    "bghtat": {
+      "f": 7100
+    },
+    "bghte": {
+      "f": 7050
+    },
+    "bghto": {
+      "f": 7050
+    },
+    "bghu": {
+      "f": 7050
+    },
+    "bghun": {
+      "f": 7150
+    },
+    "bghuy": {
+      "f": 7070
+    },
+    "bhaat": {
+      "f": 7500
+    },
+    "bhaatt": {
+      "f": 6600
+    },
+    "bhad": {
+      "f": 8800
+    },
+    "bhadat": {
+      "f": 8700
+    },
+    "bhadatana": {
+      "f": 8700
+    },
+    "bhadaycha": {
+      "f": 8700
+    },
+    "bhadayche": {
+      "f": 8700
+    },
+    "bhadaychi": {
+      "f": 8700
+    },
+    "bhadla": {
+      "f": 8700
+    },
+    "bhadle": {
+      "f": 8700
+    },
+    "bhadli": {
+      "f": 8700
+    },
+    "bhadlo": {
+      "f": 8700
+    },
+    "bhadnar": {
+      "f": 8700
+    },
+    "bhadne": {
+      "f": 8700
+    },
+    "bhadta": {
+      "f": 8700
+    },
+    "bhadte": {
+      "f": 8700
+    },
+    "bhadto": {
+      "f": 8700
+    },
+    "bhadun": {
+      "f": 8700
+    },
+    "bhadur": {
+      "f": 9000
+    },
+    "bhadurat": {
+      "f": 8800
+    },
+    "bhaduratla": {
+      "f": 8800
+    },
+    "bhaduratle": {
+      "f": 8800
+    },
+    "bhaduratli": {
+      "f": 8800
+    },
+    "bhaduratlya": {
+      "f": 8800
+    },
+    "bhadurbhar": {
+      "f": 8800
+    },
+    "bhadurcha": {
+      "f": 8800
+    },
+    "bhadurche": {
+      "f": 8800
+    },
+    "bhadurchi": {
+      "f": 8800
+    },
+    "bhadurchya": {
+      "f": 8800
+    },
+    "bhadurhun": {
+      "f": 8800
+    },
+    "bhadurkade": {
+      "f": 8800
+    },
+    "bhadurla": {
+      "f": 8800
+    },
+    "bhadurna": {
+      "f": 8800
+    },
+    "bhadurt": {
+      "f": 8800
+    },
+    "bhadurvar": {
+      "f": 8800
+    },
+    "bhadya": {
+      "f": 8900
+    },
+    "bhajan": {
+      "f": 9100
+    },
+    "bhajanat": {
+      "f": 8900
+    },
+    "bhajanatla": {
+      "f": 8900
+    },
+    "bhajanatle": {
+      "f": 8900
+    },
+    "bhajanatli": {
+      "f": 8900
+    },
+    "bhajanatlya": {
+      "f": 8900
+    },
+    "bhajanbhar": {
+      "f": 8900
+    },
+    "bhajancha": {
+      "f": 8900
+    },
+    "bhajanche": {
+      "f": 8900
+    },
+    "bhajanchi": {
+      "f": 8900
+    },
+    "bhajanchya": {
+      "f": 8900
+    },
+    "bhajanhun": {
+      "f": 8900
+    },
+    "bhajankade": {
+      "f": 8900
+    },
+    "bhajanla": {
+      "f": 8900
+    },
+    "bhajanna": {
+      "f": 8900
+    },
+    "bhajant": {
+      "f": 8900
+    },
+    "bhajanvar": {
+      "f": 8900
+    },
+    "bhaji": {
+      "f": 7500
+    },
+    "bhajit": {
+      "f": 6600
+    },
+    "bhajiya": {
+      "f": 9100
+    },
+    "bhakri": {
+      "f": 9200
+    },
+    "bhande": {
+      "f": 9000
+    },
+    "bhar": {
+      "f": 7100
+    },
+    "bharat": {
+      "f": 9000
+    },
+    "bharatana": {
+      "f": 9000
+    },
+    "bharatat": {
+      "f": 9300
+    },
+    "bharatatla": {
+      "f": 9300
+    },
+    "bharatatle": {
+      "f": 9300
+    },
+    "bharatatli": {
+      "f": 9300
+    },
+    "bharatatlya": {
+      "f": 9300
+    },
+    "bharatbhar": {
+      "f": 9300
+    },
+    "bharatcha": {
+      "f": 9300
+    },
+    "bharatche": {
+      "f": 9300
+    },
+    "bharatchi": {
+      "f": 9300
+    },
+    "bharatchya": {
+      "f": 9300
+    },
+    "bharathun": {
+      "f": 9300
+    },
+    "bharatkade": {
+      "f": 9300
+    },
+    "bharatla": {
+      "f": 9300
+    },
+    "bharatna": {
+      "f": 9300
+    },
+    "bharatt": {
+      "f": 9300
+    },
+    "bharatvar": {
+      "f": 9300
+    },
+    "bharave": {
+      "f": 6500
+    },
+    "bharaycha": {
+      "f": 6380
+    },
+    "bharayche": {
+      "f": 6400
+    },
+    "bharaychi": {
+      "f": 6400
+    },
+    "bhari": {
+      "f": 9300
+    },
+    "bharil": {
+      "f": 6350
+    },
+    "bharla": {
+      "f": 6400
+    },
+    "bharle": {
+      "f": 6420
+    },
+    "bharli": {
+      "f": 6420
+    },
+    "bharlo": {
+      "f": 6450
+    },
+    "bharlya": {
+      "f": 6500
+    },
+    "bharnar": {
+      "f": 6400
+    },
+    "bharne": {
+      "f": 9000
+    },
+    "bharrat": {
+      "f": 6300
+    },
+    "bharratana": {
+      "f": 6450
+    },
+    "bharta": {
+      "f": 6420
+    },
+    "bhartat": {
+      "f": 6450
+    },
+    "bharte": {
+      "f": 6400
+    },
+    "bharto": {
+      "f": 6400
+    },
+    "bharu": {
+      "f": 6400
+    },
+    "bharun": {
+      "f": 6500
+    },
+    "bharuy": {
+      "f": 6420
+    },
+    "bhasha": {
+      "f": 7300
+    },
+    "bhashaat": {
+      "f": 9000
+    },
+    "bhashaatla": {
+      "f": 9000
+    },
+    "bhashaatle": {
+      "f": 9000
+    },
+    "bhashaatli": {
+      "f": 9000
+    },
+    "bhashaatlya": {
+      "f": 9000
+    },
+    "bhashabhar": {
+      "f": 9000
+    },
+    "bhashacha": {
+      "f": 9000
+    },
+    "bhashache": {
+      "f": 9000
+    },
+    "bhashachi": {
+      "f": 9000
+    },
+    "bhashachya": {
+      "f": 9000
+    },
+    "bhashahun": {
+      "f": 9000
+    },
+    "bhashakade": {
+      "f": 9000
+    },
+    "bhashala": {
+      "f": 9000
+    },
+    "bhashan": {
+      "f": 9000
+    },
+    "bhashana": {
+      "f": 9000
+    },
+    "bhashanat": {
+      "f": 8800
+    },
+    "bhashanatla": {
+      "f": 8800
+    },
+    "bhashanatle": {
+      "f": 8800
+    },
+    "bhashanatli": {
+      "f": 8800
+    },
+    "bhashanatlya": {
+      "f": 8800
+    },
+    "bhashanbhar": {
+      "f": 8800
+    },
+    "bhashancha": {
+      "f": 8800
+    },
+    "bhashanche": {
+      "f": 8800
+    },
+    "bhashanchi": {
+      "f": 8800
+    },
+    "bhashanchya": {
+      "f": 8800
+    },
+    "bhashanhun": {
+      "f": 8800
+    },
+    "bhashankade": {
+      "f": 8800
+    },
+    "bhashanla": {
+      "f": 8800
+    },
+    "bhashanna": {
+      "f": 8800
+    },
+    "bhashant": {
+      "f": 8800
+    },
+    "bhashanvar": {
+      "f": 8800
+    },
+    "bhashat": {
+      "f": 9000
+    },
+    "bhashavar": {
+      "f": 9000
+    },
+    "bhau": {
+      "f": 9400
+    },
+    "bhauat": {
+      "f": 9300
+    },
+    "bhauatla": {
+      "f": 9300
+    },
+    "bhauatle": {
+      "f": 9300
+    },
+    "bhauatli": {
+      "f": 9300
+    },
+    "bhauatlya": {
+      "f": 9300
+    },
+    "bhaubhar": {
+      "f": 9300
+    },
+    "bhaucha": {
+      "f": 9300
+    },
+    "bhauche": {
+      "f": 9300
+    },
+    "bhauchi": {
+      "f": 9300
+    },
+    "bhauchya": {
+      "f": 9300
+    },
+    "bhauhun": {
+      "f": 9300
+    },
+    "bhaukade": {
+      "f": 9300
+    },
+    "bhaula": {
+      "f": 9300
+    },
+    "bhauna": {
+      "f": 9300
+    },
+    "bhaut": {
+      "f": 9300
+    },
+    "bhauvar": {
+      "f": 9300
+    },
+    "bhav": {
+      "f": 9100
+    },
+    "bhavat": {
+      "f": 8900
+    },
+    "bhavatla": {
+      "f": 8900
+    },
+    "bhavatle": {
+      "f": 8900
+    },
+    "bhavatli": {
+      "f": 8900
+    },
+    "bhavatlya": {
+      "f": 8900
+    },
+    "bhavbhar": {
+      "f": 8900
+    },
+    "bhavcha": {
+      "f": 8900
+    },
+    "bhavche": {
+      "f": 8900
+    },
+    "bhavchi": {
+      "f": 8900
+    },
+    "bhavchya": {
+      "f": 8900
+    },
+    "bhavhun": {
+      "f": 8900
+    },
+    "bhavkade": {
+      "f": 8900
+    },
+    "bhavla": {
+      "f": 8900
+    },
+    "bhavna": {
+      "f": 9100
+    },
+    "bhavnaat": {
+      "f": 8900
+    },
+    "bhavnaatla": {
+      "f": 8900
+    },
+    "bhavnaatle": {
+      "f": 8900
+    },
+    "bhavnaatli": {
+      "f": 8900
+    },
+    "bhavnaatlya": {
+      "f": 8900
+    },
+    "bhavnabhar": {
+      "f": 8900
+    },
+    "bhavnacha": {
+      "f": 8900
+    },
+    "bhavnache": {
+      "f": 8900
+    },
+    "bhavnachi": {
+      "f": 8900
+    },
+    "bhavnachya": {
+      "f": 8900
+    },
+    "bhavnahun": {
+      "f": 8900
+    },
+    "bhavnakade": {
+      "f": 8900
+    },
+    "bhavnala": {
+      "f": 8900
+    },
+    "bhavnana": {
+      "f": 8900
+    },
+    "bhavnat": {
+      "f": 8900
+    },
+    "bhavnavar": {
+      "f": 8900
+    },
+    "bhavt": {
+      "f": 8900
+    },
+    "bhavvar": {
+      "f": 8900
+    },
+    "bhay": {
+      "f": 9000
+    },
+    "bhayat": {
+      "f": 8800
+    },
+    "bhayatla": {
+      "f": 8800
+    },
+    "bhayatle": {
+      "f": 8800
+    },
+    "bhayatli": {
+      "f": 8800
+    },
+    "bhayatlya": {
+      "f": 8800
+    },
+    "bhaybhar": {
+      "f": 8800
+    },
+    "bhaycha": {
+      "f": 8800
+    },
+    "bhayche": {
+      "f": 8800
+    },
+    "bhaychi": {
+      "f": 8800
+    },
+    "bhaychya": {
+      "f": 8800
+    },
+    "bhayhun": {
+      "f": 8800
+    },
+    "bhaykade": {
+      "f": 8800
+    },
+    "bhayla": {
+      "f": 8800
+    },
+    "bhayna": {
+      "f": 8800
+    },
+    "bhayt": {
+      "f": 8800
+    },
+    "bhayvar": {
+      "f": 8800
+    },
+    "bhed": {
+      "f": 8500
+    },
+    "bhedat": {
+      "f": 8400
+    },
+    "bhedatana": {
+      "f": 8400
+    },
+    "bhedaycha": {
+      "f": 8400
+    },
+    "bhedayche": {
+      "f": 8400
+    },
+    "bhedaychi": {
+      "f": 8400
+    },
+    "bhedla": {
+      "f": 8400
+    },
+    "bhedle": {
+      "f": 8400
+    },
+    "bhedli": {
+      "f": 8400
+    },
+    "bhedlo": {
+      "f": 8400
+    },
+    "bhednar": {
+      "f": 8400
+    },
+    "bhedne": {
+      "f": 8400
+    },
+    "bhedta": {
+      "f": 8400
+    },
+    "bhedte": {
+      "f": 8400
+    },
+    "bhedto": {
+      "f": 8400
+    },
+    "bhedun": {
+      "f": 8400
+    },
+    "bheeti": {
+      "f": 9000
+    },
+    "bhendi": {
+      "f": 9000
+    },
+    "bhendiat": {
+      "f": 8800
+    },
+    "bhendiatla": {
+      "f": 8800
+    },
+    "bhendiatle": {
+      "f": 8800
+    },
+    "bhendiatli": {
+      "f": 8800
+    },
+    "bhendiatlya": {
+      "f": 8800
+    },
+    "bhendibhar": {
+      "f": 8800
+    },
+    "bhendicha": {
+      "f": 8800
+    },
+    "bhendiche": {
+      "f": 8800
+    },
+    "bhendichi": {
+      "f": 8800
+    },
+    "bhendichya": {
+      "f": 8800
+    },
+    "bhendihun": {
+      "f": 8800
+    },
+    "bhendikade": {
+      "f": 8800
+    },
+    "bhendila": {
+      "f": 8800
+    },
+    "bhendina": {
+      "f": 8800
+    },
+    "bhendit": {
+      "f": 8800
+    },
+    "bhendivar": {
+      "f": 8800
+    },
+    "bhet": {
+      "f": 7400
+    },
+    "bhetat": {
+      "f": 9100
+    },
+    "bhetatana": {
+      "f": 9100
+    },
+    "bhetatla": {
+      "f": 9000
+    },
+    "bhetatle": {
+      "f": 9000
+    },
+    "bhetatli": {
+      "f": 9000
+    },
+    "bhetatlya": {
+      "f": 9000
+    },
+    "bhetave": {
+      "f": 6800
+    },
+    "bhetaycha": {
+      "f": 6680
+    },
+    "bhetayche": {
+      "f": 6700
+    },
+    "bhetaychi": {
+      "f": 6700
+    },
+    "bhetbhar": {
+      "f": 9000
+    },
+    "bhetcha": {
+      "f": 9000
+    },
+    "bhetche": {
+      "f": 9000
+    },
+    "bhetchi": {
+      "f": 9000
+    },
+    "bhetchya": {
+      "f": 9000
+    },
+    "bhethun": {
+      "f": 9000
+    },
+    "bhetil": {
+      "f": 6650
+    },
+    "bhetkade": {
+      "f": 9000
+    },
+    "bhetla": {
+      "f": 6700
+    },
+    "bhetle": {
+      "f": 6720
+    },
+    "bhetli": {
+      "f": 6720
+    },
+    "bhetlo": {
+      "f": 6750
+    },
+    "bhetlya": {
+      "f": 6800
+    },
+    "bhetna": {
+      "f": 9000
+    },
+    "bhetnar": {
+      "f": 6700
+    },
+    "bhetne": {
+      "f": 9100
+    },
+    "bhetrat": {
+      "f": 6600
+    },
+    "bhetratana": {
+      "f": 6750
+    },
+    "bhett": {
+      "f": 9000
+    },
+    "bhetta": {
+      "f": 6720
+    },
+    "bhettat": {
+      "f": 6750
+    },
+    "bhette": {
+      "f": 6700
+    },
+    "bhetto": {
+      "f": 6700
+    },
+    "bhetu": {
+      "f": 6700
+    },
+    "bhetun": {
+      "f": 6800
+    },
+    "bhetuy": {
+      "f": 6720
+    },
+    "bhetvar": {
+      "f": 9000
+    },
+    "bhij": {
+      "f": 8800
+    },
+    "bhijat": {
+      "f": 8700
+    },
+    "bhijatana": {
+      "f": 8700
+    },
+    "bhijaycha": {
+      "f": 8700
+    },
+    "bhijayche": {
+      "f": 8700
+    },
+    "bhijaychi": {
+      "f": 8700
+    },
+    "bhijla": {
+      "f": 8700
+    },
+    "bhijle": {
+      "f": 8700
+    },
+    "bhijli": {
+      "f": 8700
+    },
+    "bhijlo": {
+      "f": 8700
+    },
+    "bhijnar": {
+      "f": 8700
+    },
+    "bhijne": {
+      "f": 8700
+    },
+    "bhijta": {
+      "f": 8700
+    },
+    "bhijte": {
+      "f": 8700
+    },
+    "bhijto": {
+      "f": 8700
+    },
+    "bhijun": {
+      "f": 8700
+    },
+    "bhiti": {
+      "f": 9000
+    },
+    "bhitra": {
+      "f": 8800
+    },
+    "bhojan": {
+      "f": 9200
+    },
+    "bhojanat": {
+      "f": 9000
+    },
+    "bhojanatla": {
+      "f": 9000
+    },
+    "bhojanatle": {
+      "f": 9000
+    },
+    "bhojanatli": {
+      "f": 9000
+    },
+    "bhojanatlya": {
+      "f": 9000
+    },
+    "bhojanbhar": {
+      "f": 9000
+    },
+    "bhojancha": {
+      "f": 9000
+    },
+    "bhojanche": {
+      "f": 9000
+    },
+    "bhojanchi": {
+      "f": 9000
+    },
+    "bhojanchya": {
+      "f": 9000
+    },
+    "bhojanhun": {
+      "f": 9000
+    },
+    "bhojankade": {
+      "f": 9000
+    },
+    "bhojanla": {
+      "f": 9000
+    },
+    "bhojanna": {
+      "f": 9000
+    },
+    "bhojant": {
+      "f": 9000
+    },
+    "bhojanvar": {
+      "f": 9000
+    },
+    "bhoogol": {
+      "f": 8800
+    },
+    "bhoogolat": {
+      "f": 8600
+    },
+    "bhoogolatla": {
+      "f": 8600
+    },
+    "bhoogolatle": {
+      "f": 8600
+    },
+    "bhoogolatli": {
+      "f": 8600
+    },
+    "bhoogolatlya": {
+      "f": 8600
+    },
+    "bhoogolbhar": {
+      "f": 8600
+    },
+    "bhoogolcha": {
+      "f": 8600
+    },
+    "bhoogolche": {
+      "f": 8600
+    },
+    "bhoogolchi": {
+      "f": 8600
+    },
+    "bhoogolchya": {
+      "f": 8600
+    },
+    "bhoogolhun": {
+      "f": 8600
+    },
+    "bhoogolkade": {
+      "f": 8600
+    },
+    "bhoogolla": {
+      "f": 8600
+    },
+    "bhoogolna": {
+      "f": 8600
+    },
+    "bhoogolt": {
+      "f": 8600
+    },
+    "bhoogolvar": {
+      "f": 8600
+    },
+    "bodh": {
+      "f": 8900
+    },
+    "bodhat": {
+      "f": 8700
+    },
+    "bodhatla": {
+      "f": 8700
+    },
+    "bodhatle": {
+      "f": 8700
+    },
+    "bodhatli": {
+      "f": 8700
+    },
+    "bodhatlya": {
+      "f": 8700
+    },
+    "bodhbhar": {
+      "f": 8700
+    },
+    "bodhcha": {
+      "f": 8700
+    },
+    "bodhche": {
+      "f": 8700
+    },
+    "bodhchi": {
+      "f": 8700
+    },
+    "bodhchya": {
+      "f": 8700
+    },
+    "bodhhun": {
+      "f": 8700
+    },
+    "bodhkade": {
+      "f": 8700
+    },
+    "bodhla": {
+      "f": 8700
+    },
+    "bodhna": {
+      "f": 8700
+    },
+    "bodht": {
+      "f": 8700
+    },
+    "bodhvar": {
+      "f": 8700
+    },
+    "bol": {
+      "f": 9150
+    },
+    "bolat": {
+      "f": 9100
+    },
+    "bolatana": {
+      "f": 9100
+    },
+    "bolav": {
+      "f": 9100
+    },
+    "bolavat": {
+      "f": 9000
+    },
+    "bolavatana": {
+      "f": 9000
+    },
+    "bolavaycha": {
+      "f": 9000
+    },
+    "bolavayche": {
+      "f": 9000
+    },
+    "bolavaychi": {
+      "f": 9000
+    },
+    "bolave": {
+      "f": 7000
+    },
+    "bolavla": {
+      "f": 9000
+    },
+    "bolavle": {
+      "f": 9000
+    },
+    "bolavli": {
+      "f": 9000
+    },
+    "bolavlo": {
+      "f": 9000
+    },
+    "bolavnar": {
+      "f": 9000
+    },
+    "bolavne": {
+      "f": 9000
+    },
+    "bolavta": {
+      "f": 9000
+    },
+    "bolavte": {
+      "f": 9000
+    },
+    "bolavto": {
+      "f": 9000
+    },
+    "bolavun": {
+      "f": 9000
+    },
+    "bolaycha": {
+      "f": 6880
+    },
+    "bolayche": {
+      "f": 6900
+    },
+    "bolaychi": {
+      "f": 6900
+    },
+    "bolil": {
+      "f": 6850
+    },
+    "bolla": {
+      "f": 6900
+    },
+    "bolle": {
+      "f": 6920
+    },
+    "bolli": {
+      "f": 6920
+    },
+    "bollo": {
+      "f": 6950
+    },
+    "bollya": {
+      "f": 7000
+    },
+    "bolnar": {
+      "f": 6900
+    },
+    "bolne": {
+      "f": 9100
+    },
+    "bolrat": {
+      "f": 6800
+    },
+    "bolratana": {
+      "f": 6950
+    },
+    "bolta": {
+      "f": 6920
+    },
+    "boltat": {
+      "f": 6950
+    },
+    "bolte": {
+      "f": 6900
+    },
+    "bolto": {
+      "f": 6900
+    },
+    "bolu": {
+      "f": 6900
+    },
+    "bolun": {
+      "f": 7000
+    },
+    "boluy": {
+      "f": 6920
+    },
+    "bood": {
+      "f": 8700
+    },
+    "boodat": {
+      "f": 8600
+    },
+    "boodatana": {
+      "f": 8600
+    },
+    "boodaycha": {
+      "f": 8600
+    },
+    "boodayche": {
+      "f": 8600
+    },
+    "boodaychi": {
+      "f": 8600
+    },
+    "boodla": {
+      "f": 8600
+    },
+    "boodle": {
+      "f": 8600
+    },
+    "boodli": {
+      "f": 8600
+    },
+    "boodlo": {
+      "f": 8600
+    },
+    "boodnar": {
+      "f": 8600
+    },
+    "boodne": {
+      "f": 8600
+    },
+    "boodta": {
+      "f": 8600
+    },
+    "boodte": {
+      "f": 8600
+    },
+    "boodto": {
+      "f": 8600
+    },
+    "boodun": {
+      "f": 8600
+    },
+    "bor": {
+      "f": 8900
+    },
+    "borat": {
+      "f": 8700
+    },
+    "boratla": {
+      "f": 8700
+    },
+    "boratle": {
+      "f": 8700
+    },
+    "boratli": {
+      "f": 8700
+    },
+    "boratlya": {
+      "f": 8700
+    },
+    "borbhar": {
+      "f": 8700
+    },
+    "borcha": {
+      "f": 8700
+    },
+    "borche": {
+      "f": 8700
+    },
+    "borchi": {
+      "f": 8700
+    },
+    "borchya": {
+      "f": 8700
+    },
+    "borhun": {
+      "f": 8700
+    },
+    "borkade": {
+      "f": 8700
+    },
+    "borla": {
+      "f": 8700
+    },
+    "borna": {
+      "f": 8700
+    },
+    "bort": {
+      "f": 8700
+    },
+    "borvar": {
+      "f": 8700
+    },
+    "bota": {
+      "f": 9100
+    },
+    "botaat": {
+      "f": 8900
+    },
+    "botaatla": {
+      "f": 8900
+    },
+    "botaatle": {
+      "f": 8900
+    },
+    "botaatli": {
+      "f": 8900
+    },
+    "botaatlya": {
+      "f": 8900
+    },
+    "botabhar": {
+      "f": 8900
+    },
+    "botacha": {
+      "f": 8900
+    },
+    "botache": {
+      "f": 8900
+    },
+    "botachi": {
+      "f": 8900
+    },
+    "botachya": {
+      "f": 8900
+    },
+    "botahun": {
+      "f": 8900
+    },
+    "botakade": {
+      "f": 8900
+    },
+    "botala": {
+      "f": 8900
+    },
+    "botana": {
+      "f": 8900
+    },
+    "botat": {
+      "f": 8900
+    },
+    "botavar": {
+      "f": 8900
+    },
+    "budhvar": {
+      "f": 9200
+    },
+    "budhvarat": {
+      "f": 9000
+    },
+    "budhvaratla": {
+      "f": 9000
+    },
+    "budhvaratle": {
+      "f": 9000
+    },
+    "budhvaratli": {
+      "f": 9000
+    },
+    "budhvaratlya": {
+      "f": 9000
+    },
+    "budhvarbhar": {
+      "f": 9000
+    },
+    "budhvarcha": {
+      "f": 9000
+    },
+    "budhvarche": {
+      "f": 9000
+    },
+    "budhvarchi": {
+      "f": 9000
+    },
+    "budhvarchya": {
+      "f": 9000
+    },
+    "budhvarhun": {
+      "f": 9000
+    },
+    "budhvarkade": {
+      "f": 9000
+    },
+    "budhvarla": {
+      "f": 9000
+    },
+    "budhvarna": {
+      "f": 9000
+    },
+    "budhvart": {
+      "f": 9000
+    },
+    "budhvarvar": {
+      "f": 9000
+    },
+    "bujav": {
+      "f": 8600
+    },
+    "bujavat": {
+      "f": 8500
+    },
+    "bujavatana": {
+      "f": 8500
+    },
+    "bujavaycha": {
+      "f": 8500
+    },
+    "bujavayche": {
+      "f": 8500
+    },
+    "bujavaychi": {
+      "f": 8500
+    },
+    "bujavla": {
+      "f": 8500
+    },
+    "bujavle": {
+      "f": 8500
+    },
+    "bujavli": {
+      "f": 8500
+    },
+    "bujavlo": {
+      "f": 8500
+    },
+    "bujavnar": {
+      "f": 8500
+    },
+    "bujavne": {
+      "f": 8500
+    },
+    "bujavta": {
+      "f": 8500
+    },
+    "bujavte": {
+      "f": 8500
+    },
+    "bujavto": {
+      "f": 8500
+    },
+    "bujavun": {
+      "f": 8500
+    }
+  }
+}

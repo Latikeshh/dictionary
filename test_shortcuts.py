@@ -104,17 +104,20 @@ class TestShortcutsAndDatabase(unittest.TestCase):
         self.assertEqual(count_en_non_null, 0, "Non-shortcut entries should have NULL expansion.")
 
     def test_08_preserve_existing_dictionary_entries(self):
-        """8. Verify ordinary English and Hinglish dictionary queries continue working."""
+        """8. Verify ordinary English, Hinglish, and Minglish dictionary queries continue working."""
         conn = sqlite3.connect(self.db_path)
         cursor = conn.cursor()
         cursor.execute("SELECT frequency FROM dictionary WHERE word = 'the' AND lang = 'en'")
         the_row = cursor.fetchone()
         cursor.execute("SELECT frequency FROM dictionary WHERE word = 'kya' AND lang = 'hinglish'")
         kya_row = cursor.fetchone()
+        cursor.execute("SELECT frequency FROM dictionary WHERE word = 'mhanje' AND lang = 'minglish'")
+        minglish_row = cursor.fetchone()
         conn.close()
 
         self.assertIsNotNone(the_row)
         self.assertIsNotNone(kya_row)
+        self.assertIsNotNone(minglish_row)
 
     def test_09_rebuild_database_without_data_loss(self):
         """9. Verify rebuilding the database retains all shortcut expansions."""
@@ -132,6 +135,7 @@ class TestShortcutsAndDatabase(unittest.TestCase):
         self.assertTrue(check_uniqueness([os.path.join(self.repo_dir, "shortcuts")]))
         self.assertTrue(check_uniqueness([os.path.join(self.repo_dir, "hinglish")]))
         self.assertTrue(check_uniqueness([os.path.join(self.repo_dir, "names")]))
+        self.assertTrue(check_uniqueness([os.path.join(self.repo_dir, "minglish")]))
 
 
 if __name__ == "__main__":

@@ -45,6 +45,7 @@ def build_database():
     hinglish_count = 0
     names_count = 0
     shortcuts_count = 0
+    minglish_count = 0
 
     # 1. Process English JSON files
     en_dir = os.path.join(repo_dir, "en")
@@ -176,6 +177,38 @@ def build_database():
                     total_words += len(rows)
                     print(f"Loaded Shortcuts {fname}: {len(rows)} words")
 
+    # 5. Process Minglish (Roman Marathi) JSON files
+    minglish_dir = os.path.join(repo_dir, "minglish")
+    if os.path.exists(minglish_dir):
+        for fname in sorted(os.listdir(minglish_dir)):
+            if fname.endswith(".json") and not fname.startswith("core_"):
+                fpath = os.path.join(minglish_dir, fname)
+                with open(fpath, "r", encoding="utf-8") as f:
+                    data = json.load(f)
+                    words = data.get("words", {})
+                    rows = []
+                    for word, val in words.items():
+                        word_str = str(word).strip().lower()
+                        if not word_str:
+                            continue
+
+                        freq = 4500
+                        if isinstance(val, (int, float)):
+                            freq = int(val)
+                        elif isinstance(val, dict):
+                            freq = int(val.get("f", 4500))
+
+                        first_c = word_str[0]
+                        rows.append((word_str, freq, "minglish", first_c, None))
+
+                    cursor.executemany("""
+                        INSERT OR REPLACE INTO dictionary (word, frequency, lang, first_char, expansion)
+                        VALUES (?, ?, ?, ?, ?)
+                    """, rows)
+                    minglish_count += len(rows)
+                    total_words += len(rows)
+                    print(f"Loaded Minglish {fname}: {len(rows)} words")
+
     conn.commit()
 
     # Re-enable standard WAL/synchronous pragmas
@@ -194,7 +227,7 @@ def build_database():
     db_md5 = md5_hash.hexdigest()
 
     print(f"\nSuccessfully built dictionary.db!")
-    print(f"Total Words: {total_words} (EN: {en_count}, Hinglish: {hinglish_count}, Names: {names_count}, Shortcuts: {shortcuts_count})")
+    print(f"Total Words: {total_words} (EN: {en_count}, Hinglish: {hinglish_count}, Names: {names_count}, Shortcuts: {shortcuts_count}, Minglish: {minglish_count})")
     print(f"Database Size: {db_size_mb:.2f} MB ({db_size_bytes} bytes)")
     print(f"Database MD5: {db_md5}")
 
@@ -236,11 +269,13 @@ def build_database():
         new_manifest["total_hinglish_words"] = hinglish_count
         new_manifest["total_names_words"] = names_count
         new_manifest["total_shortcuts_words"] = shortcuts_count
+        new_manifest["total_minglish_words"] = minglish_count
 
         new_manifest["english"] = build_partition_metadata("english")
         new_manifest["hinglish"] = build_partition_metadata("hinglish")
         new_manifest["names"] = build_partition_metadata("names")
         new_manifest["shortcuts"] = build_partition_metadata("shortcuts")
+        new_manifest["minglish"] = build_partition_metadata("minglish")
 
         new_manifest["database"] = {
             "download_url": RELEASE_DOWNLOAD_URL,

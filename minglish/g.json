@@ -1,0 +1,1465 @@
+{
+  "version": 1.1,
+  "letter": "g",
+  "count": 486,
+  "words": {
+    "ga": {
+      "f": 9100
+    },
+    "gaadi": {
+      "f": 7500
+    },
+    "gaadiat": {
+      "f": 9100
+    },
+    "gaadiatla": {
+      "f": 9100
+    },
+    "gaadiatle": {
+      "f": 9100
+    },
+    "gaadiatli": {
+      "f": 9100
+    },
+    "gaadiatlya": {
+      "f": 9100
+    },
+    "gaadibhar": {
+      "f": 9100
+    },
+    "gaadicha": {
+      "f": 9100
+    },
+    "gaadiche": {
+      "f": 9100
+    },
+    "gaadichi": {
+      "f": 9100
+    },
+    "gaadichya": {
+      "f": 9100
+    },
+    "gaadihun": {
+      "f": 9100
+    },
+    "gaadikade": {
+      "f": 9100
+    },
+    "gaadila": {
+      "f": 9100
+    },
+    "gaadina": {
+      "f": 9100
+    },
+    "gaadit": {
+      "f": 6600
+    },
+    "gaadivar": {
+      "f": 9100
+    },
+    "gaal": {
+      "f": 8900
+    },
+    "gaalat": {
+      "f": 8700
+    },
+    "gaalatla": {
+      "f": 8700
+    },
+    "gaalatle": {
+      "f": 8700
+    },
+    "gaalatli": {
+      "f": 8700
+    },
+    "gaalatlya": {
+      "f": 8700
+    },
+    "gaalbhar": {
+      "f": 8700
+    },
+    "gaalcha": {
+      "f": 8700
+    },
+    "gaalche": {
+      "f": 8700
+    },
+    "gaalchi": {
+      "f": 8700
+    },
+    "gaalchya": {
+      "f": 8700
+    },
+    "gaalhun": {
+      "f": 8700
+    },
+    "gaalkade": {
+      "f": 8700
+    },
+    "gaalla": {
+      "f": 8700
+    },
+    "gaalna": {
+      "f": 8700
+    },
+    "gaalt": {
+      "f": 8700
+    },
+    "gaalvar": {
+      "f": 8700
+    },
+    "gaana": {
+      "f": 9200
+    },
+    "gaanaat": {
+      "f": 9000
+    },
+    "gaanaatla": {
+      "f": 9000
+    },
+    "gaanaatle": {
+      "f": 9000
+    },
+    "gaanaatli": {
+      "f": 9000
+    },
+    "gaanaatlya": {
+      "f": 9000
+    },
+    "gaanabhar": {
+      "f": 9000
+    },
+    "gaanacha": {
+      "f": 9000
+    },
+    "gaanache": {
+      "f": 9000
+    },
+    "gaanachi": {
+      "f": 9000
+    },
+    "gaanachya": {
+      "f": 9000
+    },
+    "gaanahun": {
+      "f": 9000
+    },
+    "gaanakade": {
+      "f": 9000
+    },
+    "gaanala": {
+      "f": 9000
+    },
+    "gaanana": {
+      "f": 9000
+    },
+    "gaanat": {
+      "f": 9000
+    },
+    "gaanavar": {
+      "f": 9000
+    },
+    "gaat": {
+      "f": 9000
+    },
+    "gaatana": {
+      "f": 9000
+    },
+    "gaav": {
+      "f": 7600
+    },
+    "gaavat": {
+      "f": 9200
+    },
+    "gaavatla": {
+      "f": 9200
+    },
+    "gaavatle": {
+      "f": 9200
+    },
+    "gaavatli": {
+      "f": 9200
+    },
+    "gaavatlya": {
+      "f": 9200
+    },
+    "gaavbhar": {
+      "f": 9200
+    },
+    "gaavcha": {
+      "f": 9200
+    },
+    "gaavche": {
+      "f": 9200
+    },
+    "gaavchi": {
+      "f": 9200
+    },
+    "gaavchya": {
+      "f": 9200
+    },
+    "gaave": {
+      "f": 6500
+    },
+    "gaavhun": {
+      "f": 9200
+    },
+    "gaavkade": {
+      "f": 9200
+    },
+    "gaavla": {
+      "f": 9200
+    },
+    "gaavna": {
+      "f": 9200
+    },
+    "gaavt": {
+      "f": 6700
+    },
+    "gaavvar": {
+      "f": 9200
+    },
+    "gaayak": {
+      "f": 9000
+    },
+    "gaayakat": {
+      "f": 8800
+    },
+    "gaayakatla": {
+      "f": 8800
+    },
+    "gaayakatle": {
+      "f": 8800
+    },
+    "gaayakatli": {
+      "f": 8800
+    },
+    "gaayakatlya": {
+      "f": 8800
+    },
+    "gaayakbhar": {
+      "f": 8800
+    },
+    "gaayakcha": {
+      "f": 8800
+    },
+    "gaayakche": {
+      "f": 8800
+    },
+    "gaayakchi": {
+      "f": 8800
+    },
+    "gaayakchya": {
+      "f": 8800
+    },
+    "gaayakhun": {
+      "f": 8800
+    },
+    "gaayakkade": {
+      "f": 8800
+    },
+    "gaayakla": {
+      "f": 8800
+    },
+    "gaayakna": {
+      "f": 8800
+    },
+    "gaayakt": {
+      "f": 8800
+    },
+    "gaayakvar": {
+      "f": 8800
+    },
+    "gaaycha": {
+      "f": 6380
+    },
+    "gaayche": {
+      "f": 6400
+    },
+    "gaaychi": {
+      "f": 6400
+    },
+    "gabhra": {
+      "f": 8900
+    },
+    "gabhraat": {
+      "f": 8800
+    },
+    "gabhraatana": {
+      "f": 8800
+    },
+    "gabhraaycha": {
+      "f": 8800
+    },
+    "gabhraayche": {
+      "f": 8800
+    },
+    "gabhraaychi": {
+      "f": 8800
+    },
+    "gabhrala": {
+      "f": 8800
+    },
+    "gabhrale": {
+      "f": 8800
+    },
+    "gabhrali": {
+      "f": 8800
+    },
+    "gabhralo": {
+      "f": 8800
+    },
+    "gabhranar": {
+      "f": 8800
+    },
+    "gabhrane": {
+      "f": 8800
+    },
+    "gabhrata": {
+      "f": 8800
+    },
+    "gabhrate": {
+      "f": 8800
+    },
+    "gabhrato": {
+      "f": 8800
+    },
+    "gabhraun": {
+      "f": 8800
+    },
+    "gadh": {
+      "f": 8600
+    },
+    "gadhat": {
+      "f": 8500
+    },
+    "gadhatana": {
+      "f": 8500
+    },
+    "gadhaycha": {
+      "f": 8500
+    },
+    "gadhayche": {
+      "f": 8500
+    },
+    "gadhaychi": {
+      "f": 8500
+    },
+    "gadhla": {
+      "f": 8500
+    },
+    "gadhle": {
+      "f": 8500
+    },
+    "gadhli": {
+      "f": 8500
+    },
+    "gadhlo": {
+      "f": 8500
+    },
+    "gadhnar": {
+      "f": 8500
+    },
+    "gadhne": {
+      "f": 8500
+    },
+    "gadhta": {
+      "f": 8500
+    },
+    "gadhte": {
+      "f": 8500
+    },
+    "gadhto": {
+      "f": 8500
+    },
+    "gadhun": {
+      "f": 8500
+    },
+    "gai": {
+      "f": 9200
+    },
+    "gail": {
+      "f": 6350
+    },
+    "gala": {
+      "f": 6400
+    },
+    "gale": {
+      "f": 6420
+    },
+    "gali": {
+      "f": 6420
+    },
+    "galo": {
+      "f": 6450
+    },
+    "galya": {
+      "f": 6500
+    },
+    "gambhir": {
+      "f": 9000
+    },
+    "gambhirat": {
+      "f": 8800
+    },
+    "gambhiratla": {
+      "f": 8800
+    },
+    "gambhiratle": {
+      "f": 8800
+    },
+    "gambhiratli": {
+      "f": 8800
+    },
+    "gambhiratlya": {
+      "f": 8800
+    },
+    "gambhirbhar": {
+      "f": 8800
+    },
+    "gambhircha": {
+      "f": 8800
+    },
+    "gambhirche": {
+      "f": 8800
+    },
+    "gambhirchi": {
+      "f": 8800
+    },
+    "gambhirchya": {
+      "f": 8800
+    },
+    "gambhirhun": {
+      "f": 8800
+    },
+    "gambhirkade": {
+      "f": 8800
+    },
+    "gambhirla": {
+      "f": 8800
+    },
+    "gambhirna": {
+      "f": 8800
+    },
+    "gambhirt": {
+      "f": 8800
+    },
+    "gambhirvar": {
+      "f": 8800
+    },
+    "ganar": {
+      "f": 6400
+    },
+    "gane": {
+      "f": 9000
+    },
+    "ganit": {
+      "f": 9000
+    },
+    "ganitat": {
+      "f": 8800
+    },
+    "ganitatla": {
+      "f": 8800
+    },
+    "ganitatle": {
+      "f": 8800
+    },
+    "ganitatli": {
+      "f": 8800
+    },
+    "ganitatlya": {
+      "f": 8800
+    },
+    "ganitbhar": {
+      "f": 8800
+    },
+    "ganitcha": {
+      "f": 8800
+    },
+    "ganitche": {
+      "f": 8800
+    },
+    "ganitchi": {
+      "f": 8800
+    },
+    "ganitchya": {
+      "f": 8800
+    },
+    "ganithun": {
+      "f": 8800
+    },
+    "ganitkade": {
+      "f": 8800
+    },
+    "ganitla": {
+      "f": 8800
+    },
+    "ganitna": {
+      "f": 8800
+    },
+    "ganitt": {
+      "f": 8800
+    },
+    "ganitvar": {
+      "f": 8800
+    },
+    "garam": {
+      "f": 9200
+    },
+    "garamat": {
+      "f": 9000
+    },
+    "garamatla": {
+      "f": 9000
+    },
+    "garamatle": {
+      "f": 9000
+    },
+    "garamatli": {
+      "f": 9000
+    },
+    "garamatlya": {
+      "f": 9000
+    },
+    "garambhar": {
+      "f": 9000
+    },
+    "garamcha": {
+      "f": 9000
+    },
+    "garamche": {
+      "f": 9000
+    },
+    "garamchi": {
+      "f": 9000
+    },
+    "garamchya": {
+      "f": 9000
+    },
+    "garamhun": {
+      "f": 9000
+    },
+    "garamkade": {
+      "f": 9000
+    },
+    "garamla": {
+      "f": 9000
+    },
+    "garamna": {
+      "f": 9000
+    },
+    "garamt": {
+      "f": 9000
+    },
+    "garamvar": {
+      "f": 9000
+    },
+    "garat": {
+      "f": 6300
+    },
+    "garatana": {
+      "f": 6450
+    },
+    "garib": {
+      "f": 7100
+    },
+    "garmi": {
+      "f": 9100
+    },
+    "garmiat": {
+      "f": 8900
+    },
+    "garmiatla": {
+      "f": 8900
+    },
+    "garmiatle": {
+      "f": 8900
+    },
+    "garmiatli": {
+      "f": 8900
+    },
+    "garmiatlya": {
+      "f": 8900
+    },
+    "garmibhar": {
+      "f": 8900
+    },
+    "garmicha": {
+      "f": 8900
+    },
+    "garmiche": {
+      "f": 8900
+    },
+    "garmichi": {
+      "f": 8900
+    },
+    "garmichya": {
+      "f": 8900
+    },
+    "garmihun": {
+      "f": 8900
+    },
+    "garmikade": {
+      "f": 8900
+    },
+    "garmila": {
+      "f": 8900
+    },
+    "garmina": {
+      "f": 8900
+    },
+    "garmit": {
+      "f": 8900
+    },
+    "garmivar": {
+      "f": 8900
+    },
+    "gata": {
+      "f": 6420
+    },
+    "gatat": {
+      "f": 6450
+    },
+    "gate": {
+      "f": 6400
+    },
+    "gato": {
+      "f": 6400
+    },
+    "gau": {
+      "f": 6400
+    },
+    "gaun": {
+      "f": 6500
+    },
+    "gauy": {
+      "f": 6420
+    },
+    "gavar": {
+      "f": 8800
+    },
+    "gavarat": {
+      "f": 8600
+    },
+    "gavaratla": {
+      "f": 8600
+    },
+    "gavaratle": {
+      "f": 8600
+    },
+    "gavaratli": {
+      "f": 8600
+    },
+    "gavaratlya": {
+      "f": 8600
+    },
+    "gavarbhar": {
+      "f": 8600
+    },
+    "gavarcha": {
+      "f": 8600
+    },
+    "gavarche": {
+      "f": 8600
+    },
+    "gavarchi": {
+      "f": 8600
+    },
+    "gavarchya": {
+      "f": 8600
+    },
+    "gavarhun": {
+      "f": 8600
+    },
+    "gavarkade": {
+      "f": 8600
+    },
+    "gavarla": {
+      "f": 8600
+    },
+    "gavarna": {
+      "f": 8600
+    },
+    "gavart": {
+      "f": 8600
+    },
+    "gavarvar": {
+      "f": 8600
+    },
+    "gela": {
+      "f": 9400
+    },
+    "gele": {
+      "f": 9400
+    },
+    "geli": {
+      "f": 9400
+    },
+    "gelo": {
+      "f": 9300
+    },
+    "ghanta": {
+      "f": 9000
+    },
+    "ghantaat": {
+      "f": 8800
+    },
+    "ghantaatla": {
+      "f": 8800
+    },
+    "ghantaatle": {
+      "f": 8800
+    },
+    "ghantaatli": {
+      "f": 8800
+    },
+    "ghantaatlya": {
+      "f": 8800
+    },
+    "ghantabhar": {
+      "f": 8800
+    },
+    "ghantacha": {
+      "f": 8800
+    },
+    "ghantache": {
+      "f": 8800
+    },
+    "ghantachi": {
+      "f": 8800
+    },
+    "ghantachya": {
+      "f": 8800
+    },
+    "ghantahun": {
+      "f": 8800
+    },
+    "ghantakade": {
+      "f": 8800
+    },
+    "ghantala": {
+      "f": 8800
+    },
+    "ghantana": {
+      "f": 8800
+    },
+    "ghantat": {
+      "f": 8800
+    },
+    "ghantavar": {
+      "f": 8800
+    },
+    "ghar": {
+      "f": 7900
+    },
+    "gharat": {
+      "f": 9400
+    },
+    "gharatla": {
+      "f": 9400
+    },
+    "gharatle": {
+      "f": 9400
+    },
+    "gharatli": {
+      "f": 9400
+    },
+    "gharatlya": {
+      "f": 9400
+    },
+    "gharbhar": {
+      "f": 9400
+    },
+    "gharcha": {
+      "f": 9400
+    },
+    "gharche": {
+      "f": 9400
+    },
+    "gharchi": {
+      "f": 9400
+    },
+    "gharchya": {
+      "f": 9400
+    },
+    "ghardhar": {
+      "f": 8700
+    },
+    "gharhun": {
+      "f": 9400
+    },
+    "gharkade": {
+      "f": 9400
+    },
+    "gharla": {
+      "f": 9400
+    },
+    "gharna": {
+      "f": 9400
+    },
+    "ghart": {
+      "f": 7000
+    },
+    "gharvar": {
+      "f": 9400
+    },
+    "ghe": {
+      "f": 7550
+    },
+    "gheat": {
+      "f": 9300
+    },
+    "gheatana": {
+      "f": 9300
+    },
+    "gheave": {
+      "f": 6950
+    },
+    "gheaycha": {
+      "f": 6830
+    },
+    "gheayche": {
+      "f": 6850
+    },
+    "gheaychi": {
+      "f": 6850
+    },
+    "gheil": {
+      "f": 6800
+    },
+    "ghela": {
+      "f": 6850
+    },
+    "ghele": {
+      "f": 6870
+    },
+    "gheli": {
+      "f": 6870
+    },
+    "ghelo": {
+      "f": 6900
+    },
+    "ghelya": {
+      "f": 6950
+    },
+    "ghenar": {
+      "f": 6850
+    },
+    "ghene": {
+      "f": 9300
+    },
+    "gherat": {
+      "f": 6750
+    },
+    "gheratana": {
+      "f": 6900
+    },
+    "gheta": {
+      "f": 6870
+    },
+    "ghetat": {
+      "f": 6900
+    },
+    "ghete": {
+      "f": 6850
+    },
+    "ghetla": {
+      "f": 9400
+    },
+    "ghetle": {
+      "f": 9400
+    },
+    "ghetli": {
+      "f": 9400
+    },
+    "ghetlo": {
+      "f": 9300
+    },
+    "gheto": {
+      "f": 6850
+    },
+    "gheu": {
+      "f": 6850
+    },
+    "gheun": {
+      "f": 6950
+    },
+    "gheuy": {
+      "f": 6870
+    },
+    "ghod": {
+      "f": 8800
+    },
+    "ghoda": {
+      "f": 9000
+    },
+    "ghodat": {
+      "f": 8700
+    },
+    "ghodatana": {
+      "f": 8700
+    },
+    "ghodaycha": {
+      "f": 8700
+    },
+    "ghodayche": {
+      "f": 8700
+    },
+    "ghodaychi": {
+      "f": 8700
+    },
+    "ghodla": {
+      "f": 8700
+    },
+    "ghodle": {
+      "f": 8700
+    },
+    "ghodli": {
+      "f": 8700
+    },
+    "ghodlo": {
+      "f": 8700
+    },
+    "ghodnar": {
+      "f": 8700
+    },
+    "ghodne": {
+      "f": 8700
+    },
+    "ghodta": {
+      "f": 8700
+    },
+    "ghodte": {
+      "f": 8700
+    },
+    "ghodto": {
+      "f": 8700
+    },
+    "ghodun": {
+      "f": 8700
+    },
+    "ghot": {
+      "f": 8800
+    },
+    "ghotat": {
+      "f": 8700
+    },
+    "ghotatana": {
+      "f": 8700
+    },
+    "ghotaycha": {
+      "f": 8700
+    },
+    "ghotayche": {
+      "f": 8700
+    },
+    "ghotaychi": {
+      "f": 8700
+    },
+    "ghotla": {
+      "f": 8700
+    },
+    "ghotle": {
+      "f": 8700
+    },
+    "ghotli": {
+      "f": 8700
+    },
+    "ghotlo": {
+      "f": 8700
+    },
+    "ghotnar": {
+      "f": 8700
+    },
+    "ghotne": {
+      "f": 8700
+    },
+    "ghotta": {
+      "f": 8700
+    },
+    "ghotte": {
+      "f": 8700
+    },
+    "ghotto": {
+      "f": 8700
+    },
+    "ghotun": {
+      "f": 8700
+    },
+    "ghusal": {
+      "f": 8700
+    },
+    "ghusalat": {
+      "f": 8600
+    },
+    "ghusalatana": {
+      "f": 8600
+    },
+    "ghusalaycha": {
+      "f": 8600
+    },
+    "ghusalayche": {
+      "f": 8600
+    },
+    "ghusalaychi": {
+      "f": 8600
+    },
+    "ghusalla": {
+      "f": 8600
+    },
+    "ghusalle": {
+      "f": 8600
+    },
+    "ghusalli": {
+      "f": 8600
+    },
+    "ghusallo": {
+      "f": 8600
+    },
+    "ghusalnar": {
+      "f": 8600
+    },
+    "ghusalne": {
+      "f": 8600
+    },
+    "ghusalta": {
+      "f": 8600
+    },
+    "ghusalte": {
+      "f": 8600
+    },
+    "ghusalto": {
+      "f": 8600
+    },
+    "ghusalun": {
+      "f": 8600
+    },
+    "ghya": {
+      "f": 7500
+    },
+    "ghyaave": {
+      "f": 6900
+    },
+    "ghyaaycha": {
+      "f": 6780
+    },
+    "ghyaayche": {
+      "f": 6800
+    },
+    "ghyaaychi": {
+      "f": 6800
+    },
+    "ghyail": {
+      "f": 6750
+    },
+    "ghyala": {
+      "f": 6800
+    },
+    "ghyale": {
+      "f": 6820
+    },
+    "ghyali": {
+      "f": 6820
+    },
+    "ghyalo": {
+      "f": 6850
+    },
+    "ghyalya": {
+      "f": 6900
+    },
+    "ghyanar": {
+      "f": 6800
+    },
+    "ghyarat": {
+      "f": 6700
+    },
+    "ghyaratana": {
+      "f": 6850
+    },
+    "ghyata": {
+      "f": 6820
+    },
+    "ghyatat": {
+      "f": 6850
+    },
+    "ghyate": {
+      "f": 6800
+    },
+    "ghyato": {
+      "f": 6800
+    },
+    "ghyau": {
+      "f": 6800
+    },
+    "ghyaun": {
+      "f": 6900
+    },
+    "ghyauy": {
+      "f": 6820
+    },
+    "gil": {
+      "f": 8700
+    },
+    "gilat": {
+      "f": 8600
+    },
+    "gilatana": {
+      "f": 8600
+    },
+    "gilaycha": {
+      "f": 8600
+    },
+    "gilayche": {
+      "f": 8600
+    },
+    "gilaychi": {
+      "f": 8600
+    },
+    "gilla": {
+      "f": 8600
+    },
+    "gille": {
+      "f": 8600
+    },
+    "gilli": {
+      "f": 8600
+    },
+    "gillo": {
+      "f": 8600
+    },
+    "gilnar": {
+      "f": 8600
+    },
+    "gilne": {
+      "f": 8600
+    },
+    "gilta": {
+      "f": 8600
+    },
+    "gilte": {
+      "f": 8600
+    },
+    "gilto": {
+      "f": 8600
+    },
+    "gilun": {
+      "f": 8600
+    },
+    "go": {
+      "f": 9400
+    },
+    "gosht": {
+      "f": 7600
+    },
+    "goshti": {
+      "f": 9200
+    },
+    "goshtt": {
+      "f": 6700
+    },
+    "grahak": {
+      "f": 9100
+    },
+    "grahakat": {
+      "f": 8900
+    },
+    "grahakatla": {
+      "f": 8900
+    },
+    "grahakatle": {
+      "f": 8900
+    },
+    "grahakatli": {
+      "f": 8900
+    },
+    "grahakatlya": {
+      "f": 8900
+    },
+    "grahakbhar": {
+      "f": 8900
+    },
+    "grahakcha": {
+      "f": 8900
+    },
+    "grahakche": {
+      "f": 8900
+    },
+    "grahakchi": {
+      "f": 8900
+    },
+    "grahakchya": {
+      "f": 8900
+    },
+    "grahakhun": {
+      "f": 8900
+    },
+    "grahakkade": {
+      "f": 8900
+    },
+    "grahakla": {
+      "f": 8900
+    },
+    "grahakna": {
+      "f": 8900
+    },
+    "grahakt": {
+      "f": 8900
+    },
+    "grahakvar": {
+      "f": 8900
+    },
+    "grahan": {
+      "f": 8800
+    },
+    "grahanat": {
+      "f": 8600
+    },
+    "grahanatla": {
+      "f": 8600
+    },
+    "grahanatle": {
+      "f": 8600
+    },
+    "grahanatli": {
+      "f": 8600
+    },
+    "grahanatlya": {
+      "f": 8600
+    },
+    "grahanbhar": {
+      "f": 8600
+    },
+    "grahancha": {
+      "f": 8600
+    },
+    "grahanche": {
+      "f": 8600
+    },
+    "grahanchi": {
+      "f": 8600
+    },
+    "grahanchya": {
+      "f": 8600
+    },
+    "grahanhun": {
+      "f": 8600
+    },
+    "grahankade": {
+      "f": 8600
+    },
+    "grahanla": {
+      "f": 8600
+    },
+    "grahanna": {
+      "f": 8600
+    },
+    "grahant": {
+      "f": 8600
+    },
+    "grahanvar": {
+      "f": 8600
+    },
+    "gramsevak": {
+      "f": 8900
+    },
+    "gramsevakat": {
+      "f": 8700
+    },
+    "gramsevakcha": {
+      "f": 8700
+    },
+    "gramsevakche": {
+      "f": 8700
+    },
+    "gramsevakchi": {
+      "f": 8700
+    },
+    "gramsevakhun": {
+      "f": 8700
+    },
+    "gramsevakla": {
+      "f": 8700
+    },
+    "gramsevakna": {
+      "f": 8700
+    },
+    "gramsevakt": {
+      "f": 8700
+    },
+    "gramsevakvar": {
+      "f": 8700
+    },
+    "granth": {
+      "f": 9000
+    },
+    "granthalay": {
+      "f": 8900
+    },
+    "granthalayat": {
+      "f": 8700
+    },
+    "granthalayla": {
+      "f": 8700
+    },
+    "granthalayna": {
+      "f": 8700
+    },
+    "granthalayt": {
+      "f": 8700
+    },
+    "granthat": {
+      "f": 8800
+    },
+    "granthatla": {
+      "f": 8800
+    },
+    "granthatle": {
+      "f": 8800
+    },
+    "granthatli": {
+      "f": 8800
+    },
+    "granthatlya": {
+      "f": 8800
+    },
+    "granthbhar": {
+      "f": 8800
+    },
+    "granthcha": {
+      "f": 8800
+    },
+    "granthche": {
+      "f": 8800
+    },
+    "granthchi": {
+      "f": 8800
+    },
+    "granthchya": {
+      "f": 8800
+    },
+    "granthhun": {
+      "f": 8800
+    },
+    "granthkade": {
+      "f": 8800
+    },
+    "granthla": {
+      "f": 8800
+    },
+    "granthna": {
+      "f": 8800
+    },
+    "grantht": {
+      "f": 8800
+    },
+    "granthvar": {
+      "f": 8800
+    },
+    "gulabi": {
+      "f": 9000
+    },
+    "guruvar": {
+      "f": 9200
+    },
+    "guruvarat": {
+      "f": 9000
+    },
+    "guruvaratla": {
+      "f": 9000
+    },
+    "guruvaratle": {
+      "f": 9000
+    },
+    "guruvaratli": {
+      "f": 9000
+    },
+    "guruvaratlya": {
+      "f": 9000
+    },
+    "guruvarbhar": {
+      "f": 9000
+    },
+    "guruvarcha": {
+      "f": 9000
+    },
+    "guruvarche": {
+      "f": 9000
+    },
+    "guruvarchi": {
+      "f": 9000
+    },
+    "guruvarchya": {
+      "f": 9000
+    },
+    "guruvarhun": {
+      "f": 9000
+    },
+    "guruvarkade": {
+      "f": 9000
+    },
+    "guruvarla": {
+      "f": 9000
+    },
+    "guruvarna": {
+      "f": 9000
+    },
+    "guruvart": {
+      "f": 9000
+    },
+    "guruvarvar": {
+      "f": 9000
+    },
+    "gyan": {
+      "f": 9100
+    },
+    "gyanat": {
+      "f": 8900
+    },
+    "gyanatla": {
+      "f": 8900
+    },
+    "gyanatle": {
+      "f": 8900
+    },
+    "gyanatli": {
+      "f": 8900
+    },
+    "gyanatlya": {
+      "f": 8900
+    },
+    "gyanbhar": {
+      "f": 8900
+    },
+    "gyancha": {
+      "f": 8900
+    },
+    "gyanche": {
+      "f": 8900
+    },
+    "gyanchi": {
+      "f": 8900
+    },
+    "gyanchya": {
+      "f": 8900
+    },
+    "gyanhun": {
+      "f": 8900
+    },
+    "gyankade": {
+      "f": 8900
+    },
+    "gyanla": {
+      "f": 8900
+    },
+    "gyanna": {
+      "f": 8900
+    },
+    "gyant": {
+      "f": 8900
+    },
+    "gyanvar": {
+      "f": 8900
+    }
+  }
+}

@@ -1,0 +1,646 @@
+{
+  "version": 1.1,
+  "letter": "h",
+  "count": 213,
+  "words": {
+    "ha": {
+      "f": 9200
+    },
+    "haad": {
+      "f": 8900
+    },
+    "haadat": {
+      "f": 8700
+    },
+    "haadatla": {
+      "f": 8700
+    },
+    "haadatle": {
+      "f": 8700
+    },
+    "haadatli": {
+      "f": 8700
+    },
+    "haadatlya": {
+      "f": 8700
+    },
+    "haadbhar": {
+      "f": 8700
+    },
+    "haadcha": {
+      "f": 8700
+    },
+    "haadche": {
+      "f": 8700
+    },
+    "haadchi": {
+      "f": 8700
+    },
+    "haadchya": {
+      "f": 8700
+    },
+    "haadhun": {
+      "f": 8700
+    },
+    "haadkade": {
+      "f": 8700
+    },
+    "haadla": {
+      "f": 8700
+    },
+    "haadna": {
+      "f": 8700
+    },
+    "haadt": {
+      "f": 8700
+    },
+    "haadvar": {
+      "f": 8700
+    },
+    "haat": {
+      "f": 7500
+    },
+    "haatat": {
+      "f": 9000
+    },
+    "haatatla": {
+      "f": 9000
+    },
+    "haatatle": {
+      "f": 9000
+    },
+    "haatatli": {
+      "f": 9000
+    },
+    "haatatlya": {
+      "f": 9000
+    },
+    "haatbhar": {
+      "f": 9000
+    },
+    "haatcha": {
+      "f": 9000
+    },
+    "haatche": {
+      "f": 9000
+    },
+    "haatchi": {
+      "f": 9000
+    },
+    "haatchya": {
+      "f": 9000
+    },
+    "haathun": {
+      "f": 9000
+    },
+    "haatkade": {
+      "f": 9000
+    },
+    "haatla": {
+      "f": 9000
+    },
+    "haatna": {
+      "f": 9000
+    },
+    "haatt": {
+      "f": 6600
+    },
+    "haatvar": {
+      "f": 9000
+    },
+    "hajaar": {
+      "f": 9200
+    },
+    "hakka": {
+      "f": 9100
+    },
+    "hakkaat": {
+      "f": 8900
+    },
+    "hakkaatla": {
+      "f": 8900
+    },
+    "hakkaatle": {
+      "f": 8900
+    },
+    "hakkaatli": {
+      "f": 8900
+    },
+    "hakkaatlya": {
+      "f": 8900
+    },
+    "hakkabhar": {
+      "f": 8900
+    },
+    "hakkacha": {
+      "f": 8900
+    },
+    "hakkache": {
+      "f": 8900
+    },
+    "hakkachi": {
+      "f": 8900
+    },
+    "hakkachya": {
+      "f": 8900
+    },
+    "hakkahun": {
+      "f": 8900
+    },
+    "hakkakade": {
+      "f": 8900
+    },
+    "hakkala": {
+      "f": 8900
+    },
+    "hakkana": {
+      "f": 8900
+    },
+    "hakkat": {
+      "f": 8900
+    },
+    "hakkavar": {
+      "f": 8900
+    },
+    "halad": {
+      "f": 9100
+    },
+    "haladat": {
+      "f": 8900
+    },
+    "haladatla": {
+      "f": 8900
+    },
+    "haladatle": {
+      "f": 8900
+    },
+    "haladatli": {
+      "f": 8900
+    },
+    "haladatlya": {
+      "f": 8900
+    },
+    "haladbhar": {
+      "f": 8900
+    },
+    "haladcha": {
+      "f": 8900
+    },
+    "haladche": {
+      "f": 8900
+    },
+    "haladchi": {
+      "f": 8900
+    },
+    "haladchya": {
+      "f": 8900
+    },
+    "haladhun": {
+      "f": 8900
+    },
+    "haladkade": {
+      "f": 8900
+    },
+    "haladla": {
+      "f": 8900
+    },
+    "haladna": {
+      "f": 8900
+    },
+    "haladt": {
+      "f": 8900
+    },
+    "haladvar": {
+      "f": 8900
+    },
+    "har": {
+      "f": 7000
+    },
+    "harat": {
+      "f": 8900
+    },
+    "haratana": {
+      "f": 8900
+    },
+    "harave": {
+      "f": 6400
+    },
+    "haraycha": {
+      "f": 6280
+    },
+    "harayche": {
+      "f": 6300
+    },
+    "haraychi": {
+      "f": 6300
+    },
+    "haril": {
+      "f": 6250
+    },
+    "harin": {
+      "f": 9000
+    },
+    "harinat": {
+      "f": 8800
+    },
+    "harinatla": {
+      "f": 8800
+    },
+    "harinatle": {
+      "f": 8800
+    },
+    "harinatli": {
+      "f": 8800
+    },
+    "harinatlya": {
+      "f": 8800
+    },
+    "harinbhar": {
+      "f": 8800
+    },
+    "harincha": {
+      "f": 8800
+    },
+    "harinche": {
+      "f": 8800
+    },
+    "harinchi": {
+      "f": 8800
+    },
+    "harinchya": {
+      "f": 8800
+    },
+    "harinhun": {
+      "f": 8800
+    },
+    "harinkade": {
+      "f": 8800
+    },
+    "harinla": {
+      "f": 8800
+    },
+    "harinna": {
+      "f": 8800
+    },
+    "harint": {
+      "f": 8800
+    },
+    "harinvar": {
+      "f": 8800
+    },
+    "harla": {
+      "f": 6300
+    },
+    "harle": {
+      "f": 6320
+    },
+    "harli": {
+      "f": 6320
+    },
+    "harlo": {
+      "f": 6350
+    },
+    "harlya": {
+      "f": 6400
+    },
+    "harnar": {
+      "f": 6300
+    },
+    "harne": {
+      "f": 8900
+    },
+    "harrat": {
+      "f": 6200
+    },
+    "harratana": {
+      "f": 6350
+    },
+    "harta": {
+      "f": 6320
+    },
+    "hartat": {
+      "f": 6350
+    },
+    "harte": {
+      "f": 6300
+    },
+    "harto": {
+      "f": 6300
+    },
+    "haru": {
+      "f": 6300
+    },
+    "harun": {
+      "f": 6400
+    },
+    "haruy": {
+      "f": 6320
+    },
+    "has": {
+      "f": 7200
+    },
+    "hasat": {
+      "f": 8900
+    },
+    "hasatana": {
+      "f": 8900
+    },
+    "hasav": {
+      "f": 8900
+    },
+    "hasavat": {
+      "f": 8800
+    },
+    "hasavatana": {
+      "f": 8800
+    },
+    "hasavaycha": {
+      "f": 8800
+    },
+    "hasavayche": {
+      "f": 8800
+    },
+    "hasavaychi": {
+      "f": 8800
+    },
+    "hasave": {
+      "f": 6600
+    },
+    "hasavla": {
+      "f": 8800
+    },
+    "hasavle": {
+      "f": 8800
+    },
+    "hasavli": {
+      "f": 8800
+    },
+    "hasavlo": {
+      "f": 8800
+    },
+    "hasavnar": {
+      "f": 8800
+    },
+    "hasavne": {
+      "f": 8800
+    },
+    "hasavta": {
+      "f": 8800
+    },
+    "hasavte": {
+      "f": 8800
+    },
+    "hasavto": {
+      "f": 8800
+    },
+    "hasavun": {
+      "f": 8800
+    },
+    "hasaycha": {
+      "f": 6480
+    },
+    "hasayche": {
+      "f": 6500
+    },
+    "hasaychi": {
+      "f": 6500
+    },
+    "hasil": {
+      "f": 6450
+    },
+    "hasla": {
+      "f": 6500
+    },
+    "hasle": {
+      "f": 6520
+    },
+    "hasli": {
+      "f": 6520
+    },
+    "haslo": {
+      "f": 6550
+    },
+    "haslya": {
+      "f": 6600
+    },
+    "hasnar": {
+      "f": 6500
+    },
+    "hasne": {
+      "f": 8900
+    },
+    "hasrat": {
+      "f": 6400
+    },
+    "hasratana": {
+      "f": 6550
+    },
+    "hasta": {
+      "f": 6520
+    },
+    "hastat": {
+      "f": 6550
+    },
+    "haste": {
+      "f": 6500
+    },
+    "hasto": {
+      "f": 6500
+    },
+    "hasu": {
+      "f": 6500
+    },
+    "hasun": {
+      "f": 6600
+    },
+    "hasuy": {
+      "f": 6520
+    },
+    "hathi": {
+      "f": 9100
+    },
+    "hava": {
+      "f": 9200
+    },
+    "havaat": {
+      "f": 9000
+    },
+    "havaatla": {
+      "f": 9000
+    },
+    "havaatle": {
+      "f": 9000
+    },
+    "havaatli": {
+      "f": 9000
+    },
+    "havaatlya": {
+      "f": 9000
+    },
+    "havabhar": {
+      "f": 9000
+    },
+    "havacha": {
+      "f": 9000
+    },
+    "havache": {
+      "f": 9000
+    },
+    "havachi": {
+      "f": 9000
+    },
+    "havachya": {
+      "f": 9000
+    },
+    "havahun": {
+      "f": 9000
+    },
+    "havakade": {
+      "f": 9000
+    },
+    "havala": {
+      "f": 9000
+    },
+    "havana": {
+      "f": 9000
+    },
+    "havat": {
+      "f": 9000
+    },
+    "havavar": {
+      "f": 9000
+    },
+    "he": {
+      "f": 9150
+    },
+    "hi": {
+      "f": 9100
+    },
+    "hikde": {
+      "f": 9300
+    },
+    "hing": {
+      "f": 8900
+    },
+    "hingat": {
+      "f": 8700
+    },
+    "hingatla": {
+      "f": 8700
+    },
+    "hingatle": {
+      "f": 8700
+    },
+    "hingatli": {
+      "f": 8700
+    },
+    "hingatlya": {
+      "f": 8700
+    },
+    "hingbhar": {
+      "f": 8700
+    },
+    "hingcha": {
+      "f": 8700
+    },
+    "hingche": {
+      "f": 8700
+    },
+    "hingchi": {
+      "f": 8700
+    },
+    "hingchya": {
+      "f": 8700
+    },
+    "hinghun": {
+      "f": 8700
+    },
+    "hingkade": {
+      "f": 8700
+    },
+    "hingla": {
+      "f": 8700
+    },
+    "hingna": {
+      "f": 8700
+    },
+    "hingt": {
+      "f": 8700
+    },
+    "hingvar": {
+      "f": 8700
+    },
+    "hira": {
+      "f": 9000
+    },
+    "hivala": {
+      "f": 9000
+    },
+    "ho": {
+      "f": 9700
+    },
+    "hoil": {
+      "f": 9200
+    },
+    "hruday": {
+      "f": 9100
+    },
+    "hrudayat": {
+      "f": 8900
+    },
+    "hrudayatla": {
+      "f": 8900
+    },
+    "hrudayatle": {
+      "f": 8900
+    },
+    "hrudayatli": {
+      "f": 8900
+    },
+    "hrudayatlya": {
+      "f": 8900
+    },
+    "hrudaybhar": {
+      "f": 8900
+    },
+    "hrudaycha": {
+      "f": 8900
+    },
+    "hrudayche": {
+      "f": 8900
+    },
+    "hrudaychi": {
+      "f": 8900
+    },
+    "hrudaychya": {
+      "f": 8900
+    },
+    "hrudayhun": {
+      "f": 8900
+    },
+    "hrudaykade": {
+      "f": 8900
+    },
+    "hrudayla": {
+      "f": 8900
+    },
+    "hrudayna": {
+      "f": 8900
+    },
+    "hrudayt": {
+      "f": 8900
+    },
+    "hrudayvar": {
+      "f": 8900
+    },
+    "hushar": {
+      "f": 9200
+    },
+    "hushari": {
+      "f": 8900
+    },
+    "hya": {
+      "f": 9100
+    }
+  }
+}
