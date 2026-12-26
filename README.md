@@ -91,7 +91,74 @@ dictionary/
 }
 ```
 
-### 2. Standard Letter JSON Schema (`shortcuts/i.json`)
+### 2. Languages Registry (`languages.json`)
+```json
+{
+  "version": 1.1,
+  "description": "Master Supported Languages & Dataset Partitions Registry",
+  "total_partitions": 5,
+  "total_repository_words": 466027,
+  "languages": [
+    {
+      "code": "en",
+      "name": "English",
+      "native_name": "English Vocabulary",
+      "type": "dictionary",
+      "total_words": 383455,
+      "core_file": "en/core_top10k.json",
+      "letters_dir": "en/",
+      "sql_filter": "lang = 'en'",
+      "description": "Derived from OpenSubtitles & Google Trillion Word Corpus."
+    },
+    {
+      "code": "hinglish",
+      "name": "Roman Hindi",
+      "native_name": "Hinglish (रोमन हिंदी)",
+      "type": "dictionary",
+      "total_words": 56332,
+      "core_file": "hinglish/core_hinglish.json",
+      "letters_dir": "hinglish/",
+      "sql_filter": "lang = 'hinglish'",
+      "description": "Pure Roman Hindi single vocabulary words across colloquial and cultural terms."
+    },
+    {
+      "code": "minglish",
+      "name": "Roman Marathi",
+      "native_name": "Minglish (रोमन मराठी)",
+      "type": "dictionary",
+      "total_words": 2819,
+      "core_file": "minglish/core_minglish.json",
+      "letters_dir": "minglish/",
+      "sql_filter": "lang = 'minglish'",
+      "description": "Verified Roman Marathi words covering daily conversation, verbs, and inflections."
+    },
+    {
+      "code": "names",
+      "name": "Indian Person Names",
+      "native_name": "Indian Names",
+      "type": "names",
+      "total_words": 22969,
+      "core_file": "names/core_names.json",
+      "letters_dir": "names/",
+      "sql_filter": "lang = 'names'",
+      "description": "Comprehensive collection of Indian given names and surnames."
+    },
+    {
+      "code": "shortcuts",
+      "name": "Chat Shortcuts",
+      "native_name": "Shortcuts & Acronyms",
+      "type": "shortcuts",
+      "total_words": 452,
+      "core_file": "shortcuts/core_shortcuts.json",
+      "letters_dir": "shortcuts/",
+      "sql_filter": "lang = 'shortcuts'",
+      "description": "High-frequency chat shortcuts, acronyms, and Roman Hindi/Marathi abbreviations with full expansions."
+    }
+  ]
+}
+```
+
+### 3. Standard Letter JSON Schema (`shortcuts/i.json`)
 ```json
 {
   "version": 1.1,

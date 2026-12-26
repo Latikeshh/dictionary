@@ -137,6 +137,16 @@ class TestShortcutsAndDatabase(unittest.TestCase):
         self.assertTrue(check_uniqueness([os.path.join(self.repo_dir, "names")]))
         self.assertTrue(check_uniqueness([os.path.join(self.repo_dir, "minglish")]))
 
+    def test_11_verify_languages_config(self):
+        """11. Verify languages.json configuration file and partition metadata."""
+        lang_path = os.path.join(self.repo_dir, "languages.json")
+        self.assertTrue(os.path.exists(lang_path))
+        with open(lang_path, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        self.assertEqual(data.get("total_partitions"), 5)
+        self.assertIn("languages", data)
+        self.assertEqual(len(data["languages"]), 5)
+
 
 if __name__ == "__main__":
     unittest.main()

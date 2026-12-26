@@ -2,6 +2,7 @@
   "name": "Open Dictionary Repository",
   "version": 1.1,
   "frequency_source": "HermitDave OpenSubtitles & Google Trillion Word Corpus",
+  "languages_config": "languages.json",
   "total_english_words": 383455,
   "total_hinglish_words": 33268,
   "total_names_words": 22969,

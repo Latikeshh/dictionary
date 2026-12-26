@@ -265,6 +265,7 @@ def build_database():
         new_manifest["name"] = "Open Dictionary Repository"
         new_manifest["version"] = 1.1
         new_manifest["frequency_source"] = "HermitDave OpenSubtitles & Google Trillion Word Corpus"
+        new_manifest["languages_config"] = "languages.json"
         new_manifest["total_english_words"] = en_count
         new_manifest["total_hinglish_words"] = hinglish_count
         new_manifest["total_names_words"] = names_count
@@ -289,6 +290,76 @@ def build_database():
         with open(manifest_path, "w", encoding="utf-8") as f:
             json.dump(new_manifest, f, indent=2, ensure_ascii=False)
         print("Updated manifest.json cleanly with database release URL.")
+
+    # Update languages.json cleanly with exact counts
+    languages_path = os.path.join(repo_dir, "languages.json")
+    if os.path.exists(languages_path):
+        lang_config = {
+            "version": 1.1,
+            "description": "Master Supported Languages & Dataset Partitions Registry",
+            "total_partitions": 5,
+            "total_repository_words": total_words,
+            "languages": [
+                {
+                    "code": "en",
+                    "name": "English",
+                    "native_name": "English Vocabulary",
+                    "type": "dictionary",
+                    "total_words": en_count,
+                    "core_file": "en/core_top10k.json",
+                    "letters_dir": "en/",
+                    "sql_filter": "lang = 'en'",
+                    "description": "Derived from OpenSubtitles & Google Trillion Word Corpus."
+                },
+                {
+                    "code": "hinglish",
+                    "name": "Roman Hindi",
+                    "native_name": "Hinglish (रोमन हिंदी)",
+                    "type": "dictionary",
+                    "total_words": hinglish_count,
+                    "core_file": "hinglish/core_hinglish.json",
+                    "letters_dir": "hinglish/",
+                    "sql_filter": "lang = 'hinglish'",
+                    "description": "Pure Roman Hindi single vocabulary words across colloquial and cultural terms."
+                },
+                {
+                    "code": "minglish",
+                    "name": "Roman Marathi",
+                    "native_name": "Minglish (रोमन मराठी)",
+                    "type": "dictionary",
+                    "total_words": minglish_count,
+                    "core_file": "minglish/core_minglish.json",
+                    "letters_dir": "minglish/",
+                    "sql_filter": "lang = 'minglish'",
+                    "description": "Verified Roman Marathi words covering daily conversation, verbs, and inflections."
+                },
+                {
+                    "code": "names",
+                    "name": "Indian Person Names",
+                    "native_name": "Indian Names",
+                    "type": "names",
+                    "total_words": names_count,
+                    "core_file": "names/core_names.json",
+                    "letters_dir": "names/",
+                    "sql_filter": "lang = 'names'",
+                    "description": "Comprehensive collection of Indian given names and surnames."
+                },
+                {
+                    "code": "shortcuts",
+                    "name": "Chat Shortcuts",
+                    "native_name": "Shortcuts & Acronyms",
+                    "type": "shortcuts",
+                    "total_words": shortcuts_count,
+                    "core_file": "shortcuts/core_shortcuts.json",
+                    "letters_dir": "shortcuts/",
+                    "sql_filter": "lang = 'shortcuts'",
+                    "description": "High-frequency chat shortcuts, acronyms, and Roman Hindi/Marathi abbreviations with full expansions."
+                }
+            ]
+        }
+        with open(languages_path, "w", encoding="utf-8") as f:
+            json.dump(lang_config, f, indent=2, ensure_ascii=False)
+        print("Updated languages.json cleanly with exact counts.")
 
     elapsed = time.time() - start_time
     print(f"Build completed in {elapsed:.2f} seconds.")
