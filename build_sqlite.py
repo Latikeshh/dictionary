@@ -28,10 +28,12 @@ def build_database():
 
     cursor.execute("""
         CREATE TABLE dictionary (
-            word TEXT NOT NULL PRIMARY KEY,
+            word TEXT NOT NULL,
             frequency INTEGER NOT NULL,
             lang TEXT NOT NULL,
-            first_char TEXT NOT NULL
+            first_char TEXT NOT NULL,
+            expansion TEXT,
+            PRIMARY KEY (word, lang)
         ) WITHOUT ROWID;
     """)
 
@@ -48,7 +50,7 @@ def build_database():
     en_dir = os.path.join(repo_dir, "en")
     if os.path.exists(en_dir):
         for fname in sorted(os.listdir(en_dir)):
-            if fname.endswith(".json"):
+            if fname.endswith(".json") and not fname.startswith("core_"):
                 fpath = os.path.join(en_dir, fname)
                 with open(fpath, "r", encoding="utf-8") as f:
                     data = json.load(f)
@@ -66,11 +68,11 @@ def build_database():
                             freq = int(val.get("f", 1))
 
                         first_c = word_str[0]
-                        rows.append((word_str, freq, "en", first_c))
+                        rows.append((word_str, freq, "en", first_c, None))
 
                     cursor.executemany("""
-                        INSERT OR REPLACE INTO dictionary (word, frequency, lang, first_char)
-                        VALUES (?, ?, ?, ?)
+                        INSERT OR REPLACE INTO dictionary (word, frequency, lang, first_char, expansion)
+                        VALUES (?, ?, ?, ?, ?)
                     """, rows)
                     en_count += len(rows)
                     total_words += len(rows)
@@ -80,7 +82,7 @@ def build_database():
     hinglish_dir = os.path.join(repo_dir, "hinglish")
     if os.path.exists(hinglish_dir):
         for fname in sorted(os.listdir(hinglish_dir)):
-            if fname.endswith(".json"):
+            if fname.endswith(".json") and not fname.startswith("core_"):
                 fpath = os.path.join(hinglish_dir, fname)
                 with open(fpath, "r", encoding="utf-8") as f:
                     data = json.load(f)
@@ -98,11 +100,11 @@ def build_database():
                             freq = int(val.get("f", 1))
 
                         first_c = word_str[0]
-                        rows.append((word_str, freq, "hinglish", first_c))
+                        rows.append((word_str, freq, "hinglish", first_c, None))
 
                     cursor.executemany("""
-                        INSERT OR REPLACE INTO dictionary (word, frequency, lang, first_char)
-                        VALUES (?, ?, ?, ?)
+                        INSERT OR REPLACE INTO dictionary (word, frequency, lang, first_char, expansion)
+                        VALUES (?, ?, ?, ?, ?)
                     """, rows)
                     hinglish_count += len(rows)
                     total_words += len(rows)
@@ -112,7 +114,7 @@ def build_database():
     names_dir = os.path.join(repo_dir, "names")
     if os.path.exists(names_dir):
         for fname in sorted(os.listdir(names_dir)):
-            if fname.endswith(".json"):
+            if fname.endswith(".json") and not fname.startswith("core_"):
                 fpath = os.path.join(names_dir, fname)
                 with open(fpath, "r", encoding="utf-8") as f:
                     data = json.load(f)
@@ -130,11 +132,11 @@ def build_database():
                             freq = int(val.get("f", 2500))
 
                         first_c = word_str[0]
-                        rows.append((word_str, freq, "names", first_c))
+                        rows.append((word_str, freq, "names", first_c, None))
 
                     cursor.executemany("""
-                        INSERT OR REPLACE INTO dictionary (word, frequency, lang, first_char)
-                        VALUES (?, ?, ?, ?)
+                        INSERT OR REPLACE INTO dictionary (word, frequency, lang, first_char, expansion)
+                        VALUES (?, ?, ?, ?, ?)
                     """, rows)
                     names_count += len(rows)
                     total_words += len(rows)
@@ -144,7 +146,7 @@ def build_database():
     shortcuts_dir = os.path.join(repo_dir, "shortcuts")
     if os.path.exists(shortcuts_dir):
         for fname in sorted(os.listdir(shortcuts_dir)):
-            if fname.endswith(".json"):
+            if fname.endswith(".json") and not fname.startswith("core_"):
                 fpath = os.path.join(shortcuts_dir, fname)
                 with open(fpath, "r", encoding="utf-8") as f:
                     data = json.load(f)
@@ -156,17 +158,19 @@ def build_database():
                             continue
 
                         freq = 4500
+                        expansion = None
                         if isinstance(val, (int, float)):
                             freq = int(val)
                         elif isinstance(val, dict):
                             freq = int(val.get("f", 4500))
+                            expansion = val.get("d")
 
                         first_c = word_str[0]
-                        rows.append((word_str, freq, "shortcuts", first_c))
+                        rows.append((word_str, freq, "shortcuts", first_c, expansion))
 
                     cursor.executemany("""
-                        INSERT OR REPLACE INTO dictionary (word, frequency, lang, first_char)
-                        VALUES (?, ?, ?, ?)
+                        INSERT OR REPLACE INTO dictionary (word, frequency, lang, first_char, expansion)
+                        VALUES (?, ?, ?, ?, ?)
                     """, rows)
                     shortcuts_count += len(rows)
                     total_words += len(rows)

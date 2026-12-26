@@ -112,10 +112,12 @@ Download the official release binary from [GitHub Releases Assets](https://githu
 
 ```sql
 CREATE TABLE dictionary (
-    word TEXT NOT NULL PRIMARY KEY,
+    word TEXT NOT NULL,
     frequency INTEGER NOT NULL,
     lang TEXT NOT NULL,         -- 'en', 'hinglish', 'names', 'shortcuts'
-    first_char TEXT NOT NULL
+    first_char TEXT NOT NULL,
+    expansion TEXT,             -- Full expansion for shortcuts (e.g., 'Be right back')
+    PRIMARY KEY (word, lang)
 ) WITHOUT ROWID;
 
 CREATE INDEX idx_first_char ON dictionary(first_char);
