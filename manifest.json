@@ -6,7 +6,7 @@
   "total_english_words": 383455,
   "total_hinglish_words": 33268,
   "total_names_words": 22969,
-  "total_shortcuts_words": 452,
+  "total_shortcuts_words": 139,
   "total_minglish_words": 10106,
   "english": {
     "core": "en/core_top10k.json",
@@ -418,133 +418,133 @@
     "letters": {
       "a": {
         "file": "shortcuts/a.json",
-        "count": 34,
-        "md5": "f2a452379da21f8da027adfe6417baf6"
+        "count": 10,
+        "md5": "04e4c7e3c1d91d4a5a67619ef709fafc"
       },
       "b": {
         "file": "shortcuts/b.json",
-        "count": 26,
-        "md5": "8eb435bf3653df8f3221422958553dda"
+        "count": 20,
+        "md5": "195c86c4b7798b90b3bc46fa067ed908"
       },
       "c": {
         "file": "shortcuts/c.json",
-        "count": 27,
-        "md5": "f9cfa2afa6aed9e7423f8c9029c5693c"
+        "count": 3,
+        "md5": "62079ab2b62ff2b3d7788265a127dfa1"
       },
       "d": {
         "file": "shortcuts/d.json",
-        "count": 24,
-        "md5": "8f394981ffd1d859928e42b80ab5f18d"
+        "count": 3,
+        "md5": "771e346168af3faf815cf3ed3abd6273"
       },
       "e": {
         "file": "shortcuts/e.json",
-        "count": 20,
-        "md5": "628c05d7779566c78a577f0914aaec08"
+        "count": 1,
+        "md5": "751a4c8675d5a967dac97d9fc0962e1c"
       },
       "f": {
         "file": "shortcuts/f.json",
-        "count": 22,
-        "md5": "a66a48e180f6c0cf4e84895c230dac31"
+        "count": 7,
+        "md5": "a55f2a7dfff3b19024659fb8df76dfbc"
       },
       "g": {
         "file": "shortcuts/g.json",
-        "count": 26,
-        "md5": "1693a41cf9b713a019606a90199ee489"
+        "count": 9,
+        "md5": "dc7957972785438c6786a7c980cd768c"
       },
       "h": {
         "file": "shortcuts/h.json",
-        "count": 21,
-        "md5": "fbf77b1c3270bfd3ba62e7911b309500"
+        "count": 10,
+        "md5": "7528d530d9515d2839856b1a9ea7f751"
       },
       "i": {
         "file": "shortcuts/i.json",
-        "count": 22,
-        "md5": "6616ec72bd0b5ec4090a1db580d270ce"
+        "count": 5,
+        "md5": "669eef03065ebd3f3d5a31045a45d15b"
       },
       "j": {
         "file": "shortcuts/j.json",
-        "count": 9,
-        "md5": "14cc7d738db17fd6e6099078087240e7"
+        "count": 1,
+        "md5": "d7c181884c0c5817834b635196202133"
       },
       "k": {
         "file": "shortcuts/k.json",
-        "count": 21,
-        "md5": "5b71c63252f775928672ff672bb846e5"
+        "count": 12,
+        "md5": "a90ad7104b891c36d44c63b935e10118"
       },
       "l": {
         "file": "shortcuts/l.json",
-        "count": 13,
-        "md5": "537d41240485eb3bc8166d2a44a102c3"
+        "count": 5,
+        "md5": "a3f63880aaaf6d1de71254e9b83e2f72"
       },
       "m": {
         "file": "shortcuts/m.json",
-        "count": 20,
-        "md5": "ab9c64f2e5cde38e0924a3b04cc62848"
+        "count": 5,
+        "md5": "d072a0cd995d1de2a3974a2d70f9e9d5"
       },
       "n": {
         "file": "shortcuts/n.json",
-        "count": 26,
-        "md5": "ae6c7a7836060c0478556bc21e7cf5f6"
+        "count": 7,
+        "md5": "eaf9e34527daaea6cc3affe7a6289194"
       },
       "o": {
         "file": "shortcuts/o.json",
-        "count": 12,
-        "md5": "342ffdcfdbb098e61595559f7ee13686"
+        "count": 5,
+        "md5": "868101412a1ae4297c4145b0cfdb86f7"
       },
       "p": {
         "file": "shortcuts/p.json",
-        "count": 24,
-        "md5": "149e927d2ddf5aec55362d3b712d6ae5"
+        "count": 6,
+        "md5": "0a07914238a49b5093b5e475135f3c0c"
       },
       "q": {
         "file": "shortcuts/q.json",
-        "count": 5,
-        "md5": "93d314d93168140cbd16e17ca359829d"
+        "count": 0,
+        "md5": "6ae9f4eb0fa08ee7faf180f4b781453e"
       },
       "r": {
         "file": "shortcuts/r.json",
-        "count": 16,
-        "md5": "3b038451a3efb7924e58be24224f9050"
+        "count": 5,
+        "md5": "a1e48ac818f98581dc41dccf24229423"
       },
       "s": {
         "file": "shortcuts/s.json",
-        "count": 19,
-        "md5": "2f4154ad37b0ea85ab473797c518cf25"
+        "count": 4,
+        "md5": "4fc131d60967d6244944ad43769b5731"
       },
       "t": {
         "file": "shortcuts/t.json",
-        "count": 25,
-        "md5": "3074083a6bcdb83cd59c145906d3cdf4"
+        "count": 14,
+        "md5": "becd7878a83f2f637822bd523bd375be"
       },
       "u": {
         "file": "shortcuts/u.json",
-        "count": 8,
-        "md5": "369181e9b343fb2af33f040eefc07428"
+        "count": 0,
+        "md5": "a419de5d2c06a707f48363d1ece6d643"
       },
       "v": {
         "file": "shortcuts/v.json",
-        "count": 8,
-        "md5": "e17a298f645773b835a252894aa0740b"
+        "count": 0,
+        "md5": "bb34fd48be50dc4b8f4e578118058565"
       },
       "w": {
         "file": "shortcuts/w.json",
-        "count": 11,
-        "md5": "77d2bbe460b2456e1ced5dee33a20d73"
+        "count": 5,
+        "md5": "dbafe3d09472f54a8f99e83bbbef0833"
       },
       "x": {
         "file": "shortcuts/x.json",
-        "count": 3,
-        "md5": "aa4afb6a070cc2b1c4c4713d271da229"
+        "count": 0,
+        "md5": "fb019f64baaf44fa2db3c44d09ef0598"
       },
       "y": {
         "file": "shortcuts/y.json",
-        "count": 6,
-        "md5": "a901352e776b205b6b28b2260746315d"
+        "count": 2,
+        "md5": "353aafc8fc79ccf35ee20ea456c11321"
       },
       "z": {
         "file": "shortcuts/z.json",
-        "count": 4,
-        "md5": "3d3bd38d53a34a750d275465542ae2a5"
+        "count": 0,
+        "md5": "a5ec59042d954b6a434a10eadb4dbe33"
       }
     }
   },
@@ -686,9 +686,9 @@
   "database": {
     "download_url": "https://github.com/Latikeshh/dictionary/releases/download/v1.1/dictionary.db",
     "file": "dictionary.db",
-    "size_bytes": 28577792,
-    "size_mb": 27.25,
-    "md5": "e703323aa78e8e77719f4a59f43dde83",
-    "total_words": 450250
+    "size_bytes": 28561408,
+    "size_mb": 27.24,
+    "md5": "a45dea44701387a6108dccacc13a7766",
+    "total_words": 449937
   }
 }

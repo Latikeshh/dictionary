@@ -66,19 +66,30 @@ class TestShortcutsAndDatabase(unittest.TestCase):
         cursor = conn.cursor()
         cursor.execute("SELECT word, frequency, lang, expansion FROM dictionary WHERE word = 'brb' AND lang = 'shortcuts'")
         row = cursor.fetchone()
+        cursor.execute("SELECT word, frequency, lang, expansion FROM dictionary WHERE word = 'ik' AND lang = 'shortcuts'")
+        ik_row = cursor.fetchone()
+        cursor.execute("SELECT word, frequency, lang, expansion FROM dictionary WHERE word = 'ikr' AND lang = 'shortcuts'")
+        ikr_row = cursor.fetchone()
+        cursor.execute("SELECT COUNT(*) FROM dictionary WHERE word IN ('yaml', 'upi', 'pin', 'otp') AND lang = 'shortcuts'")
+        tech_count = cursor.fetchone()[0]
         conn.close()
 
         self.assertIsNotNone(row)
-        word, freq, lang, expansion = row
-        self.assertEqual(word, "brb")
-        self.assertEqual(lang, "shortcuts")
-        self.assertEqual(expansion, "Be right back")
+        self.assertEqual(row[3], "Be right back")
+
+        self.assertIsNotNone(ik_row)
+        self.assertEqual(ik_row[3], "I know")
+
+        self.assertIsNotNone(ikr_row)
+        self.assertEqual(ikr_row[3], "I know, right")
+
+        self.assertEqual(tech_count, 0, "Technical acronyms must be completely purged from shortcuts.")
 
     def test_06_handle_duplicate_shortcuts_and_primary_key(self):
         """6. Verify composite primary key (word, lang) prevents shortcuts from overwriting English words."""
         conn = sqlite3.connect(self.db_path)
         cursor = conn.cursor()
-        cursor.execute("SELECT word, lang, expansion FROM dictionary WHERE word = 'bar'")
+        cursor.execute("SELECT word, lang, expansion FROM dictionary WHERE word = 'asap'")
         rows = cursor.fetchall()
         conn.close()
 
@@ -86,12 +97,11 @@ class TestShortcutsAndDatabase(unittest.TestCase):
         self.assertIn("en", langs)
         self.assertIn("shortcuts", langs)
 
-        # Ensure English bar entry has NULL expansion and shortcut bar entry has non-NULL expansion
         for word, lang, expansion in rows:
             if lang == "en":
                 self.assertIsNone(expansion)
             elif lang == "shortcuts":
-                self.assertEqual(expansion, "Barometer pressure unit")
+                self.assertEqual(expansion, "As soon as possible")
 
     def test_07_handle_missing_expansion_and_malformed_entries(self):
         """7. Verify missing expansions or malformed entries are handled safely."""
@@ -128,7 +138,7 @@ class TestShortcutsAndDatabase(unittest.TestCase):
         shortcuts_with_expansion = cursor.fetchone()[0]
         conn.close()
 
-        self.assertGreater(shortcuts_with_expansion, 400)
+        self.assertGreater(shortcuts_with_expansion, 100)
 
     def test_10_uniqueness_and_sync_check(self):
         """10. Verify dataset integrity using check_uniqueness tool."""

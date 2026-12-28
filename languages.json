@@ -2,7 +2,7 @@
   "version": 1.1,
   "description": "Master Supported Languages & Dataset Partitions Registry",
   "total_partitions": 5,
-  "total_repository_words": 450250,
+  "total_repository_words": 449937,
   "languages": [
     {
       "code": "en",
@@ -53,7 +53,7 @@
       "name": "Chat Shortcuts",
       "native_name": "Shortcuts & Acronyms",
       "type": "shortcuts",
-      "total_words": 452,
+      "total_words": 139,
       "core_file": "shortcuts/core_shortcuts.json",
       "letters_dir": "shortcuts/",
       "sql_filter": "lang = 'shortcuts'",
