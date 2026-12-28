@@ -84,7 +84,7 @@ dictionary/
 ```json
 {
   "name": "Open Dictionary Repository",
-  "version": 1,
+  "version": 3,
   "frequency_source": "HermitDave OpenSubtitles & Google Trillion Word Corpus",
   "languages_config": "languages.json",
   "total_english_words": 383455,
