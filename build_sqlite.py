@@ -5,7 +5,7 @@ import hashlib
 import time
 from collections import OrderedDict
 
-RELEASE_DOWNLOAD_URL = "https://github.com/Latikeshh/dictionary/releases/download/v1.1/dictionary.db"
+RELEASE_DOWNLOAD_URL = "https://github.com/Latikeshh/dictionary/releases/download/v1.2/dictionary.db"
 
 def build_database():
     start_time = time.time()
@@ -263,7 +263,7 @@ def build_database():
 
         new_manifest = OrderedDict()
         new_manifest["name"] = "Open Dictionary Repository"
-        new_manifest["version"] = 1.1
+        new_manifest["version"] = 1.2
         new_manifest["frequency_source"] = "HermitDave OpenSubtitles & Google Trillion Word Corpus"
         new_manifest["languages_config"] = "languages.json"
         new_manifest["total_english_words"] = en_count
@@ -295,7 +295,7 @@ def build_database():
     languages_path = os.path.join(repo_dir, "languages.json")
     if os.path.exists(languages_path):
         lang_config = {
-            "version": 1.1,
+            "version": 1.2,
             "description": "Master Supported Languages & Dataset Partitions Registry",
             "total_partitions": 5,
             "total_repository_words": total_words,

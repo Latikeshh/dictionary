@@ -1,13 +1,13 @@
 # 📚 Open Dictionary, Names & Chat Shortcuts Dataset
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Dataset Version](https://img.shields.io/badge/version-1.1-brightgreen.svg)](manifest.json)
+[![Dataset Version](https://img.shields.io/badge/version-1.2-brightgreen.svg)](manifest.json)
 [![English Words](https://img.shields.io/badge/English--Words-383%2C455-orange.svg)](en/a.json)
 [![Roman Hindi Words](https://img.shields.io/badge/Roman--Hindi-33%2C268-purple.svg)](hinglish/core_hinglish.json)
 [![Roman Marathi Words](https://img.shields.io/badge/Roman--Marathi-10%2C106-teal.svg)](minglish/core_minglish.json)
 [![Indian Names](https://img.shields.io/badge/Indian--Names-22%2C969-blue.svg)](names/core_names.json)
-[![Chat Shortcuts](https://img.shields.io/badge/Chat--Shortcuts-452-green.svg)](shortcuts/core_shortcuts.json)
-[![SQLite DB Release](https://img.shields.io/badge/SQLite--DB--Release-450%2C250--words-blueviolet.svg)](https://github.com/Latikeshh/dictionary/releases/download/v1.1/dictionary.db)
+[![Chat Shortcuts](https://img.shields.io/badge/Chat--Shortcuts-139-green.svg)](shortcuts/core_shortcuts.json)
+[![SQLite DB Release](https://img.shields.io/badge/SQLite--DB--Release-449%2C937--words-blueviolet.svg)](https://github.com/Latikeshh/dictionary/releases/download/v1.2/dictionary.db)
 
 A lightweight, high-performance, letter-partitioned **Open Dictionary, Indian Person Names, and Chat Shortcuts Dataset** engineered for Android/iOS keyboards, NLP applications, search auto-complete engines, spellcheckers, and linguistic research.
 

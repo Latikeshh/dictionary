@@ -31,15 +31,21 @@ jobs:
           python check_uniqueness.py hinglish/
           python check_uniqueness.py names/
           python check_uniqueness.py shortcuts/
+          python check_uniqueness.py minglish/
+
+      - name: Run Unit Tests
+        run: |
+          python test_shortcuts.py
 
       - name: Create or Update Release Asset
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v1.1
-          name: "Release v1.1"
+          tag_name: ${{ github.ref_type == 'tag' && github.ref_name || 'v1.2' }}
+          name: "Release ${{ github.ref_type == 'tag' && github.ref_name || 'v1.2' }}"
           files: |
             dictionary.db
             manifest.json
+            languages.json
           draft: false
           prerelease: false
         env:

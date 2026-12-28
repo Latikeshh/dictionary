@@ -1,6 +1,6 @@
 {
   "name": "Open Dictionary Repository",
-  "version": 1.1,
+  "version": 1.2,
   "frequency_source": "HermitDave OpenSubtitles & Google Trillion Word Corpus",
   "languages_config": "languages.json",
   "total_english_words": 383455,
@@ -684,7 +684,7 @@
     }
   },
   "database": {
-    "download_url": "https://github.com/Latikeshh/dictionary/releases/download/v1.1/dictionary.db",
+    "download_url": "https://github.com/Latikeshh/dictionary/releases/download/v1.2/dictionary.db",
     "file": "dictionary.db",
     "size_bytes": 28561408,
     "size_mb": 27.24,
