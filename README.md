@@ -28,6 +28,7 @@ This repository provides a modular, letter-partitioned collection of over **450,
 - 🗄️ **Hosted SQLite Database**: Download the pre-compiled [dictionary.db](https://github.com/Latikeshh/dictionary/releases/download/v1.0/dictionary.db) asset (27.24 MB) directly from GitHub Releases for instant SQL queries in mobile apps.
 - 📊 **Normalized Frequency Scoring**: Entries include normalized frequency weights (`10` .. `10,000`) for SymSpell and edit-distance auto-correct algorithms.
 - 💬 **Smart Phrase Expansion**: Chat shortcuts carry full phrase descriptions in `"d"` (e.g. `"idk"` ➔ `"d": "I don't know"`, `"nhi"` ➔ `"d": "nahi"`, `"ik"` ➔ `"d": "I know"`, `"ikr"` ➔ `"d": "I know, right"`) enabling keyboards to render phrase suggestions above the key bar.
+- 📖 **Developer Keyboard Guide**: See **[instruction.md](instruction.md)** for complete step-by-step code snippets (Kotlin, Java, Python, JavaScript) to load language codes and shortcut expansions in mobile keyboards.
 - 🤖 **Automated CI/CD Auto-Versioning Pipeline**: Every push to `main` automatically purges all previous releases, recreates Release `v1.0`, increments the dataset `"version"` integer, and publishes updated assets.
 - 📱 **Client-Friendly**: Zero API keys required — fetch directly via GitHub Raw URLs CDN or Release downloads.
 
@@ -49,7 +50,8 @@ Whenever code or dataset files are pushed to `main`, GitHub Actions (`.github/wo
 
 ```
 dictionary/
-├── README.md                      # Documentation & Integration Guide
+├── README.md                      # Documentation & Overview
+├── instruction.md                 # Complete Developer Keyboard Integration Guide
 ├── manifest.json                  # Master Index manifest with counts, checksums & file paths
 ├── languages.json                 # Master Supported Languages & Partition Registry
 ├── .gitignore                     # Git ignore rules (dictionary.db binary excluded from git)
@@ -207,18 +209,14 @@ Download the official release binary from [GitHub Releases Assets](https://githu
 
 ```sql
 CREATE TABLE dictionary (
-    _id INTEGER PRIMARY KEY AUTOINCREMENT,
-    word TEXT NOT NULL COLLATE NOCASE,  -- Case-insensitive matching for keyboard inputs ('BRB', 'IK')
+    word TEXT NOT NULL,
     frequency INTEGER NOT NULL,
-    lang TEXT NOT NULL,                  -- 'en', 'hinglish', 'names', 'shortcuts', 'minglish'
+    lang TEXT NOT NULL,         -- 'en', 'hinglish', 'names', 'shortcuts', 'minglish'
     first_char TEXT NOT NULL,
-    expansion TEXT,                      -- Full expansion for shortcuts (e.g. 'Be right back', 'nahi')
-    UNIQUE(word, lang)
-);
+    expansion TEXT,             -- Full expansion for shortcuts (e.g. 'Be right back', 'nahi')
+    PRIMARY KEY (word, lang)
+) WITHOUT ROWID;
 
-CREATE INDEX idx_word ON dictionary(word);
-CREATE INDEX idx_lang ON dictionary(lang);
-CREATE INDEX idx_word_lang ON dictionary(word, lang);
 CREATE INDEX idx_first_char_lang ON dictionary(first_char, lang);
 ```
 

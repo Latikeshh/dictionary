@@ -45,19 +45,15 @@ def build_database():
 
     cursor.execute("""
         CREATE TABLE dictionary (
-            _id INTEGER PRIMARY KEY AUTOINCREMENT,
-            word TEXT NOT NULL COLLATE NOCASE,
+            word TEXT NOT NULL,
             frequency INTEGER NOT NULL,
             lang TEXT NOT NULL,
             first_char TEXT NOT NULL,
             expansion TEXT,
-            UNIQUE(word, lang)
-        );
+            PRIMARY KEY (word, lang)
+        ) WITHOUT ROWID;
     """)
 
-    cursor.execute("CREATE INDEX idx_word ON dictionary(word);")
-    cursor.execute("CREATE INDEX idx_lang ON dictionary(lang);")
-    cursor.execute("CREATE INDEX idx_word_lang ON dictionary(word, lang);")
     cursor.execute("CREATE INDEX idx_first_char_lang ON dictionary(first_char, lang);")
 
     total_words = 0
