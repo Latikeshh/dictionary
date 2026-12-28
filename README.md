@@ -207,15 +207,18 @@ Download the official release binary from [GitHub Releases Assets](https://githu
 
 ```sql
 CREATE TABLE dictionary (
-    word TEXT NOT NULL,
+    _id INTEGER PRIMARY KEY AUTOINCREMENT,
+    word TEXT NOT NULL COLLATE NOCASE,  -- Case-insensitive matching for keyboard inputs ('BRB', 'IK')
     frequency INTEGER NOT NULL,
-    lang TEXT NOT NULL,         -- 'en', 'hinglish', 'names', 'shortcuts', 'minglish'
+    lang TEXT NOT NULL,                  -- 'en', 'hinglish', 'names', 'shortcuts', 'minglish'
     first_char TEXT NOT NULL,
-    expansion TEXT,             -- Full expansion for shortcuts (e.g. 'Be right back', 'nahi')
-    PRIMARY KEY (word, lang)
-) WITHOUT ROWID;
+    expansion TEXT,                      -- Full expansion for shortcuts (e.g. 'Be right back', 'nahi')
+    UNIQUE(word, lang)
+);
 
-CREATE INDEX idx_first_char ON dictionary(first_char);
+CREATE INDEX idx_word ON dictionary(word);
+CREATE INDEX idx_lang ON dictionary(lang);
+CREATE INDEX idx_word_lang ON dictionary(word, lang);
 CREATE INDEX idx_first_char_lang ON dictionary(first_char, lang);
 ```
 
