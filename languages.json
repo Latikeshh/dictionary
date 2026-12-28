@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "description": "Master Supported Languages & Dataset Partitions Registry",
   "total_partitions": 5,
   "total_repository_words": 450022,
