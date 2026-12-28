@@ -1,1 +1,1 @@
-{"version": 1.1, "letter": "c", "count": 3, "words": {"cya": {"f": 8100, "d": "See ya", "e": []}, "cu": {"f": 8000, "d": "See you", "e": []}, "cap": {"f": 8200, "d": "Lie / Fake statement", "e": []}}}
+{"version": 1.1, "letter": "c", "count": 5, "words": {"cya": {"f": 8100, "d": "See ya", "e": []}, "cu": {"f": 8000, "d": "See you", "e": []}, "cap": {"f": 8200, "d": "Lie / Fake statement", "e": []}, "cuz": {"f": 8500, "d": "because", "e": []}, "cos": {"f": 8400, "d": "because", "e": []}}}

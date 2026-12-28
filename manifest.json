@@ -1,12 +1,12 @@
 {
   "name": "Open Dictionary Repository",
-  "version": 1.2,
+  "version": 1,
   "frequency_source": "HermitDave OpenSubtitles & Google Trillion Word Corpus",
   "languages_config": "languages.json",
   "total_english_words": 383455,
   "total_hinglish_words": 33268,
   "total_names_words": 22969,
-  "total_shortcuts_words": 139,
+  "total_shortcuts_words": 224,
   "total_minglish_words": 10106,
   "english": {
     "core": "en/core_top10k.json",
@@ -418,23 +418,23 @@
     "letters": {
       "a": {
         "file": "shortcuts/a.json",
-        "count": 10,
-        "md5": "04e4c7e3c1d91d4a5a67619ef709fafc"
+        "count": 20,
+        "md5": "bace9ca9ca8769e3767e8b282af14fac"
       },
       "b": {
         "file": "shortcuts/b.json",
-        "count": 20,
-        "md5": "195c86c4b7798b90b3bc46fa067ed908"
+        "count": 22,
+        "md5": "467c24e5fc10252dbc02c12c1e2c1455"
       },
       "c": {
         "file": "shortcuts/c.json",
-        "count": 3,
-        "md5": "62079ab2b62ff2b3d7788265a127dfa1"
+        "count": 5,
+        "md5": "9c94d671f25d7e4c7303633365680662"
       },
       "d": {
         "file": "shortcuts/d.json",
-        "count": 3,
-        "md5": "771e346168af3faf815cf3ed3abd6273"
+        "count": 7,
+        "md5": "a8ce9a65099166aea4e0abf9c710d36f"
       },
       "e": {
         "file": "shortcuts/e.json",
@@ -443,13 +443,13 @@
       },
       "f": {
         "file": "shortcuts/f.json",
-        "count": 7,
-        "md5": "a55f2a7dfff3b19024659fb8df76dfbc"
+        "count": 8,
+        "md5": "3474695d5f58ca616a523d7a73a4b5b1"
       },
       "g": {
         "file": "shortcuts/g.json",
-        "count": 9,
-        "md5": "dc7957972785438c6786a7c980cd768c"
+        "count": 16,
+        "md5": "10b1ea45c3f443946f97af897dc33212"
       },
       "h": {
         "file": "shortcuts/h.json",
@@ -463,38 +463,38 @@
       },
       "j": {
         "file": "shortcuts/j.json",
-        "count": 1,
-        "md5": "d7c181884c0c5817834b635196202133"
+        "count": 4,
+        "md5": "2dbbe01ee5ed958201c3c1e8f41e265f"
       },
       "k": {
         "file": "shortcuts/k.json",
-        "count": 12,
-        "md5": "a90ad7104b891c36d44c63b935e10118"
+        "count": 38,
+        "md5": "98f4f6b95b6f22142ea5819cf02cde76"
       },
       "l": {
         "file": "shortcuts/l.json",
-        "count": 5,
-        "md5": "a3f63880aaaf6d1de71254e9b83e2f72"
+        "count": 7,
+        "md5": "b5390624d3f8c85c3100d62fe7fe732f"
       },
       "m": {
         "file": "shortcuts/m.json",
-        "count": 5,
-        "md5": "d072a0cd995d1de2a3974a2d70f9e9d5"
+        "count": 10,
+        "md5": "12e1779fe8b610412b96c63e9d935a71"
       },
       "n": {
         "file": "shortcuts/n.json",
-        "count": 7,
-        "md5": "eaf9e34527daaea6cc3affe7a6289194"
+        "count": 13,
+        "md5": "bf84b45c0a31f8f46b958693f1ae77d9"
       },
       "o": {
         "file": "shortcuts/o.json",
-        "count": 5,
-        "md5": "868101412a1ae4297c4145b0cfdb86f7"
+        "count": 6,
+        "md5": "974e5e38ac4555e09e9e2cd67e7bc621"
       },
       "p": {
         "file": "shortcuts/p.json",
-        "count": 6,
-        "md5": "0a07914238a49b5093b5e475135f3c0c"
+        "count": 9,
+        "md5": "62f9fb0e6d919fc26a8cb487bfa055c2"
       },
       "q": {
         "file": "shortcuts/q.json",
@@ -508,13 +508,13 @@
       },
       "s": {
         "file": "shortcuts/s.json",
-        "count": 4,
-        "md5": "4fc131d60967d6244944ad43769b5731"
+        "count": 11,
+        "md5": "777329016e931a52c23f36ffd79ccdc0"
       },
       "t": {
         "file": "shortcuts/t.json",
-        "count": 14,
-        "md5": "becd7878a83f2f637822bd523bd375be"
+        "count": 16,
+        "md5": "3b9d5ed6a6ced1691c1c61573e0423d3"
       },
       "u": {
         "file": "shortcuts/u.json",
@@ -528,8 +528,8 @@
       },
       "w": {
         "file": "shortcuts/w.json",
-        "count": 5,
-        "md5": "dbafe3d09472f54a8f99e83bbbef0833"
+        "count": 8,
+        "md5": "b7a48e2699a0eded60abdd9dcd81cc75"
       },
       "x": {
         "file": "shortcuts/x.json",
@@ -538,8 +538,8 @@
       },
       "y": {
         "file": "shortcuts/y.json",
-        "count": 2,
-        "md5": "353aafc8fc79ccf35ee20ea456c11321"
+        "count": 3,
+        "md5": "ffee3918fecd4e2bbe499c31f653be92"
       },
       "z": {
         "file": "shortcuts/z.json",
@@ -684,11 +684,11 @@
     }
   },
   "database": {
-    "download_url": "https://github.com/Latikeshh/dictionary/releases/download/v1.2/dictionary.db",
+    "download_url": "https://github.com/Latikeshh/dictionary/releases/download/v1.0/dictionary.db",
     "file": "dictionary.db",
     "size_bytes": 28561408,
     "size_mb": 27.24,
-    "md5": "a45dea44701387a6108dccacc13a7766",
-    "total_words": 449937
+    "md5": "d527a1cd4280876209d5348ed8d9a08c",
+    "total_words": 450022
   }
 }

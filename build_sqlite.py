@@ -5,13 +5,30 @@ import hashlib
 import time
 from collections import OrderedDict
 
-RELEASE_DOWNLOAD_URL = "https://github.com/Latikeshh/dictionary/releases/download/v1.2/dictionary.db"
+import sys
+
+RELEASE_DOWNLOAD_URL = "https://github.com/Latikeshh/dictionary/releases/download/v1.0/dictionary.db"
 
 def build_database():
     start_time = time.time()
     repo_dir = os.path.dirname(os.path.abspath(__file__))
     db_path = os.path.join(repo_dir, "dictionary.db")
     manifest_path = os.path.join(repo_dir, "manifest.json")
+
+    # Read current version from manifest.json
+    current_version = 1
+    if os.path.exists(manifest_path):
+        try:
+            with open(manifest_path, "r", encoding="utf-8") as mf:
+                old_m = json.load(mf)
+                v_val = old_m.get("version", 1)
+                current_version = int(v_val) if isinstance(v_val, (int, float)) else 1
+        except Exception:
+            current_version = 1
+
+    if "--increment-version" in sys.argv:
+        current_version += 1
+        print(f"Incremented build version to: {current_version}")
 
     # Remove existing DB if present
     if os.path.exists(db_path):
@@ -263,7 +280,7 @@ def build_database():
 
         new_manifest = OrderedDict()
         new_manifest["name"] = "Open Dictionary Repository"
-        new_manifest["version"] = 1.2
+        new_manifest["version"] = current_version
         new_manifest["frequency_source"] = "HermitDave OpenSubtitles & Google Trillion Word Corpus"
         new_manifest["languages_config"] = "languages.json"
         new_manifest["total_english_words"] = en_count
@@ -295,7 +312,7 @@ def build_database():
     languages_path = os.path.join(repo_dir, "languages.json")
     if os.path.exists(languages_path):
         lang_config = {
-            "version": 1.2,
+            "version": current_version,
             "description": "Master Supported Languages & Dataset Partitions Registry",
             "total_partitions": 5,
             "total_repository_words": total_words,

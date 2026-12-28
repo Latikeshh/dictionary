@@ -2,8 +2,6 @@ name: Build SQLite DB & Publish Release
 
 on:
   push:
-    tags:
-      - 'v*'
     branches:
       - main
 
@@ -16,15 +14,23 @@ jobs:
     steps:
       - name: Checkout Code
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Set up Python 3.10
         uses: actions/setup-python@v5
         with:
           python-version: '3.10'
 
-      - name: Build SQLite Database
+      - name: Delete ALL Previous GitHub Releases & Remote Tags
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          python build_sqlite.py
+          gh release list --limit 100 | awk '{print $1}' | xargs -I {} gh release delete {} --cleanup-tag -y || true
+
+      - name: Build SQLite Database & Increment Version
+        run: |
+          python build_sqlite.py --increment-version
 
       - name: Check Uniqueness Integrity
         run: |
@@ -37,11 +43,19 @@ jobs:
         run: |
           python test_shortcuts.py
 
-      - name: Create or Update Release Asset
+      - name: Commit Updated Manifest & Languages Registry Back to Main
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git add manifest.json languages.json
+          git diff-index --quiet HEAD || git commit -m "auto: increment dataset release version [skip ci]"
+          git push origin main || true
+
+      - name: Recreate Fresh v1.0 Release Asset
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: ${{ github.ref_type == 'tag' && github.ref_name || 'v1.2' }}
-          name: "Release ${{ github.ref_type == 'tag' && github.ref_name || 'v1.2' }}"
+          tag_name: v1.0
+          name: "Release v1.0"
           files: |
             dictionary.db
             manifest.json
